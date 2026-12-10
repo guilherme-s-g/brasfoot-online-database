@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Léo Jardim,GK,R,31,BRA,5,true,false,false,penalty-saving,reflexes
+Léo Jardim,GK,R,31,BRA,5,true,true,false,penalty-saving,reflexes
 Daniel Fuzato,GK,R,29,BRA,6,false,false,false,positioning,penalty-saving
 Pablo,GK,L,23,BRA,6,false,false,false,reflexes,rushing-out
 Robert Renan,CB,L,22,BRA,7,true,false,false,heading,tackling
@@ -8,7 +8,7 @@ Alan Saldivia,CB,R,24,URU,6,false,false,false,stamina,pace
 Lucas Freitas,CB,R,25,BRA,6,false,false,false,tackling,marking
 Walace Falcão,CB,R,21,BRA,8,false,false,false,heading,passing
 Cuiabano,FB,L,23,BRA,2,true,false,false,tackling,marking
-Lucas Piton,FB,R,25,ITA,6,true,false,false,passing,crossing
+Lucas Piton,FB,R,25,ITA,6,true,true,false,passing,crossing
 Riquelme,FB,L,23,BRA,5,false,false,false,tackling,marking
 Paulinho,FB,R,22,BRA,6,false,false,false,passing,crossing
 Paulo Henrique,FB,R,29,BRA,6,false,false,false,tackling,stamina

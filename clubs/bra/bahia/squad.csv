@@ -11,8 +11,8 @@ Luciano Juba,FB,L,27,BRA,7,true,false,false,crossing,passing
 Román Gómez,FB,R,22,ARG,6,true,false,false,pace,stamina
 Zé Guilherme,FB,R,21,BRA,6,false,false,false,passing,crossing
 Nicolás Acevedo,MF,R,27,URU,2,true,false,false,dribbling,playmaking
-Jean Lucas,MF,R,28,BRA,6,true,false,false,pace,dribbling
-Caio Alexandre,MF,R,27,BRA,7,true,false,false,pace,dribbling
+Jean Lucas,MF,R,28,BRA,6,true,true,false,pace,dribbling
+Caio Alexandre,MF,R,27,BRA,7,true,true,false,pace,dribbling
 Everton Ribeiro,MF,R,37,BRA,6,false,false,false,tackling,marking
 Rodrigo Nestor,MF,R,26,BRA,8,true,false,false,pace,dribbling
 Erick,MF,R,29,BRA,6,false,false,false,dribbling,pace
@@ -22,7 +22,7 @@ David Martins,MF,R,24,BRA,5,false,false,false,tackling,heading
 Ademir,FW,L,31,BRA,5,false,false,false,finishing,dribbling
 Alejo Veliz,FW,R,23,ARG,6,false,false,false,heading,pace
 Willian José,FW,R,35,BRA,6,false,false,false,finishing,pace
-Erick Pulga,FW,R,26,BRA,9,true,false,false,finishing,pace
+Erick Pulga,FW,R,26,BRA,9,true,true,false,finishing,pace
 Mateo Sanabria,FW,R,22,ARG,6,false,false,false,finishing,stamina
 Everaldo,FW,R,35,BRA,6,false,false,false,dribbling,pace
 Kauê Furquim,FW,R,17,BRA,7,false,false,false,finishing,passing

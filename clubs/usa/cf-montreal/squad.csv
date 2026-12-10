@@ -1,13 +1,13 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Matty Longstaff,MF,R,26,ENG,6,true,false,false,dribbling,passing
-Fabian Herbers,MF,R,33,GER,7,false,false,false,stamina,passing
+Fabian Herbers,MF,R,33,GER,7,true,false,false,stamina,passing
 Victor Loturi,MF,L,25,CAN,10,true,false,false,stamina,pace
 Giacomo Vrioni,FW,L,27,ALB,8,true,false,false,pace,finishing
 Dante Sealy,FW,L,23,TRI,4,false,false,false,pace,stamina
 Luca Petrasso,FB,L,26,CAN,6,true,false,false,pace,stamina
 Prince Owusu,FW,L,29,GER,8,true,false,false,pace,finishing
 Sunusi Ibrahim,FW,R,23,NGA,6,false,false,false,pace,dribbling
-Aleksandr Guboglo,FW,R,19,HAI,10,false,false,false,pace,crossing
+Aleksandr Guboglo,FW,R,19,HAI,10,true,false,false,pace,crossing
 Bode Hidalgo,FB,L,24,USA,4,true,false,false,pace,dribbling
 Samuel Piette,MF,R,31,CAN,5,true,false,false,stamina,tackling
 Hennadii Synchuk,MF,L,20,UKR,6,false,false,false,dribbling,pace

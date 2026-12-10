@@ -11,7 +11,7 @@ Aaron Anselmino,CB,R,21,ARG,6,false,false,false,tackling,marking
 Olutayo Subuloye,CB,R,19,ENG,9,false,false,false,tackling,heading
 Jorrel Hato,FB,L,20,NED,5,true,false,false,pace,passing
 Pep Chavarría,FB,L,28,ESP,7,false,false,false,stamina,pace
-Reece James,FB,R,27,ENG,6,true,false,false,crossing,tackling
+Reece James,FB,R,27,ENG,6,true,true,false,crossing,tackling
 Malo Gusto,FB,R,23,FRA,7,false,false,false,stamina,pace
 Josh Acheampong,FB,R,20,ENG,8,false,false,false,pace,dribbling
 Valentin Barco,MF,L,22,ARG,6,true,false,false,passing,dribbling
@@ -28,4 +28,4 @@ Jamie Gittens,FW,L,22,ENG,6,false,false,false,pace,dribbling
 Danny Welbeck,FW,R,36,ENG,6,false,false,false,finishing,heading
 Emmanuel Emegha,FW,R,23,NED,3,false,false,false,pace,dribbling
 Geovany Quenda,FW,L,19,POR,6,false,false,false,pace,dribbling
-Estêvão,FW,L,19,BRA,4,true,false,false,pace,dribbling
+Estêvão,FW,L,19,BRA,4,true,true,false,pace,dribbling

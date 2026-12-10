@@ -4,7 +4,7 @@ Claudio Pugliese,GK,R,24,ITA,7,false,false,false,positioning,reflexes
 Nikita Contini,GK,R,30,UKR,6,false,false,false,reflexes,penalty-saving
 Vanja Milinkovic Savic,GK,R,29,SRB,7,true,false,false,positioning,reflexes
 Costantino Favasuli,CB,R,22,ITA,5,false,false,false,passing,playmaking
-Alessandro Buongiorno,CB,L,27,ITA,6,true,false,false,marking,tackling
+Alessandro Buongiorno,CB,L,27,ITA,6,true,true,false,marking,tackling
 Benoit Badiashile,CB,L,25,FRA,6,false,false,false,tackling,marking
 Amir Rrahmani,CB,R,32,KVX,6,false,false,false,marking,tackling
 Rafa Marín,CB,R,24,ESP,7,false,false,false,tackling,heading
@@ -17,10 +17,10 @@ Billy Gilmour,MF,R,25,SCO,5,true,false,false,passing,dribbling
 Scott Mctominay,MF,L,30,SCO,7,true,true,false,stamina,dribbling
 Kevin De Bruyne,MF,L,35,BEL,6,true,true,false,crossing,playmaking
 Antonio Vergara,MF,L,23,ITA,5,false,false,false,stamina,dribbling
-Stanislav Lobotka,MF,R,32,SVK,7,true,false,false,stamina,passing
+Stanislav Lobotka,MF,R,32,SVK,7,true,true,false,stamina,passing
 Frank Anguissa,MF,R,31,CMR,4,false,false,false,marking,pace
 David Neres,FW,L,29,BRA,4,true,false,false,dribbling,pace
-Rasmus Højlund,FW,R,23,DEN,4,true,false,false,dribbling,finishing
+Rasmus Højlund,FW,R,23,DEN,4,true,true,false,dribbling,finishing
 Lorenzo Lucca,FW,R,26,ITA,5,false,false,false,heading,finishing
 Matteo Politano,FW,L,33,ITA,9,false,false,false,dribbling,passing
 Giovane,FW,R,23,BRA,9,false,false,false,dribbling,passing

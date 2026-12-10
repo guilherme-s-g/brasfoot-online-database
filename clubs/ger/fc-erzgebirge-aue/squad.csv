@@ -1,7 +1,7 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
 Julian Gunther Schmidt,MF,R,31,GER,5,true,false,false,stamina,pace
 Julian Guttau,MF,L,26,GER,6,true,false,false,stamina,pace
-Eric Uhlmann,MF,L,23,GER,7,false,false,false,pace,heading
+Eric Uhlmann,MF,L,23,GER,7,true,false,false,pace,heading
 Marcel Bar,FW,R,34,GER,3,false,false,false,pace,stamina
 Marvin Stefaniak,MF,L,31,GER,5,false,false,false,stamina,playmaking
 Moritz Seiffert,FW,L,25,GER,6,true,false,false,pace,stamina

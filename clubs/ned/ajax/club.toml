@@ -1,7 +1,7 @@
 name = "Ajax"
 country = "NED"
-level = 17
-reputation = 3
+level = 18
+reputation = 4
 colors = ["#F0F0F0", "#000000"]
 
 [stadium]

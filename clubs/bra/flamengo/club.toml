@@ -1,7 +1,7 @@
 name = "Flamengo"
 country = "BRA"
 state = "RJ"
-level = 21
+level = 22
 reputation = 4
 colors = ["#ffffff", "#000000"]
 

@@ -8,7 +8,7 @@ Pansa Hemviboon,CB,L,36,THA,4,true,false,false,tackling,marking
 Nathan Pelae,CB,R,31,BRA,8,false,false,false,tackling,heading
 Curtis Good,CB,R,33,AUS,4,false,false,false,tackling,marking
 Narubadin Weerawatnodom,CB,R,32,THA,9,false,false,false,tackling,marking
-Lucas Ahijado,CB,R,31,ESP,9,false,false,false,marking,pace
+Lucas Ahijado,CB,R,31,ESP,9,true,false,false,marking,pace
 Uros Radakovic,CB,R,24,SRB,6,false,false,false,tackling,finishing
 Wanderson Caju,CB,R,24,BRA,4,false,false,false,heading,stamina
 Eduardo Mancha,FB,L,31,BRA,3,true,false,false,heading,stamina
@@ -30,5 +30,5 @@ Guilherme Bissoli,FW,R,28,BRA,4,true,false,false,finishing,dribbling
 Supachai Chaided,FW,R,28,THA,8,true,false,false,finishing,dribbling
 Rubén Sánchez,FW,R,32,ESP,5,false,false,false,stamina,pace
 Stefan Schimmer,FW,R,32,GER,5,false,false,false,pace,dribbling
-Nathakorn Ratthanasuwan,FW,R,24,THA,9,false,false,false,heading,pace
+Nathakorn Ratthanasuwan,FW,R,24,THA,9,true,false,false,heading,pace
 Alexandru Tudorie,FW,R,30,ROU,5,false,false,false,finishing,heading

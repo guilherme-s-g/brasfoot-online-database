@@ -13,13 +13,13 @@ Tochukwu Nnadi,MF,R,23,NGA,6,true,false,false,stamina,crossing
 Angel Gomes,MF,R,26,ENG,5,true,false,false,passing,playmaking
 Himad Abdelli,MF,R,27,ALG,4,true,false,false,dribbling,stamina
 Geoffrey Kondogbia,MF,L,33,CTA,4,false,false,false,marking,tackling
-Pierre-Emile Højbjerg,MF,R,31,DEN,9,true,false,false,playmaking,dribbling
+Pierre-Emile Højbjerg,MF,R,31,DEN,9,true,true,false,playmaking,dribbling
 Tadjidine Mmadi,MF,R,19,FRA,6,false,false,false,tackling,heading
 Keyliane Abdallah,MF,L,20,FRA,2,false,false,false,pace,dribbling
 Nouhoum Kamissoko,MF,R,22,MLI,5,false,false,false,playmaking,passing
 Amine Harit,MF,R,29,MAR,3,false,false,false,playmaking,passing
-Amine Gouiri,FW,R,26,ALG,6,true,false,false,finishing,dribbling
+Amine Gouiri,FW,R,26,ALG,6,true,true,false,finishing,dribbling
 Neal Maupay,FW,R,30,FRA,2,false,false,false,finishing,heading
-Igor Paixão,FW,L,26,BRA,8,true,false,false,pace,dribbling
+Igor Paixão,FW,L,26,BRA,8,true,true,false,pace,dribbling
 Timothy Weah,FW,R,26,USA,6,false,false,false,pace,dribbling
 Faris Moumbagna,FW,R,26,CMR,8,false,false,false,pace,dribbling

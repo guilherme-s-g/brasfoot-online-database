@@ -1,8 +1,8 @@
 name = "Internacional"
 country = "BRA"
 state = "RS"
-level = 14
-reputation = 3
+level = 19
+reputation = 4
 colors = ["#ffffff", "#000000"]
 
 [stadium]

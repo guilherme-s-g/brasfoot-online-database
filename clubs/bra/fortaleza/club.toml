@@ -1,8 +1,8 @@
 name = "Fortaleza"
 country = "BRA"
 state = "CE"
-level = 15
-reputation = 3
+level = 18
+reputation = 4
 colors = ["#ffffff", "#000000"]
 rivals = ["bra/ceara"]
 

@@ -5,8 +5,8 @@ Maarten Vandevoordt,GK,R,24,BEL,5,false,false,false,penalty-saving,reflexes
 Maxime Esteve,CB,L,24,FRA,7,true,false,false,marking,tackling
 Willi Orban,CB,R,34,HUN,7,false,false,false,tackling,marking
 Lukas Klostermann,CB,R,30,GER,9,false,false,false,pace,marking
-Castello Lukeba,CB,L,24,FRA,7,true,false,false,tackling,heading
-David Raum,FB,L,28,GER,5,true,false,false,stamina,crossing
+Castello Lukeba,CB,L,24,FRA,7,true,true,false,tackling,heading
+David Raum,FB,L,28,GER,5,true,true,false,stamina,crossing
 Max Finkgrafe,FB,L,22,GER,6,false,false,false,dribbling,pace
 Abdoul Kone,FB,R,21,FRA,6,false,false,false,tackling,heading
 Ridle Baku,FB,R,28,GER,6,true,false,false,dribbling,pace

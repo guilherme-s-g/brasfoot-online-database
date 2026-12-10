@@ -1,6 +1,6 @@
 name = "Manchester City"
 country = "ENG"
-level = 24
+level = 25
 reputation = 5
 colors = ["#F0F0F0", "#002060"]
 

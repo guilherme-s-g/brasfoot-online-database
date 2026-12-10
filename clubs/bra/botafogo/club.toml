@@ -1,7 +1,7 @@
 name = "Botafogo"
 country = "BRA"
 state = "RJ"
-level = 14
+level = 20
 reputation = 4
 colors = ["#ffffff", "#000000"]
 

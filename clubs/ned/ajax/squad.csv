@@ -12,8 +12,8 @@ Owen Wijndal,FB,L,27,NED,5,false,false,false,pace,passing
 Caio Henrique,FB,L,29,BRA,7,false,false,false,crossing,stamina
 Jofre Torrents,FB,L,19,ESP,5,false,false,false,pace,stamina
 Lucas Rosa,FB,R,26,BRA,8,true,false,false,stamina,pace
-Sofyan Amrabat,MF,R,30,MAR,9,true,false,false,stamina,tackling
-Julian Brandt,MF,R,30,GER,6,true,false,false,playmaking,passing
+Sofyan Amrabat,MF,R,30,MAR,9,true,true,false,stamina,tackling
+Julian Brandt,MF,R,30,GER,6,true,true,false,playmaking,passing
 Oscar Gloukh,MF,R,22,ISR,5,true,false,false,dribbling,pace
 Viktor Tsyhankov,MF,R,29,UKR,5,false,false,false,playmaking,finishing
 Davy Klaassen,MF,R,33,NED,6,false,false,false,stamina,finishing

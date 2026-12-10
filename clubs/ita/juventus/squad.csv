@@ -12,13 +12,13 @@ Jhon Lucumi,FB,L,28,COL,9,false,false,false,tackling,marking
 Zeki Celik,FB,R,29,TUR,5,true,false,false,stamina,tackling
 Juan Cabal,FB,R,25,COL,7,false,false,false,tackling,passing
 Manuel Locatelli,MF,R,28,ITA,6,true,false,false,stamina,tackling
-Teun Koopmeiners,MF,L,28,NED,7,true,false,false,passing,playmaking
+Teun Koopmeiners,MF,L,28,NED,7,true,true,false,passing,playmaking
 Douglas Luiz,MF,R,28,BRA,5,false,false,false,playmaking,crossing
 Kerim Alajbegovic,MF,R,19,BIH,5,false,false,false,pace,dribbling
 Khephren Thuram,MF,L,25,FRA,4,true,false,false,tackling,passing
 Weston Mckennie,MF,R,28,USA,6,true,false,false,heading,tackling
-Francisco Conceição,FW,L,24,POR,7,true,false,false,pace,dribbling
-Randal Kolo Muani,FW,R,28,FRA,6,true,false,false,pace,finishing
+Francisco Conceição,FW,L,24,POR,7,true,true,false,pace,dribbling
+Randal Kolo Muani,FW,R,28,FRA,6,true,true,false,pace,finishing
 Kenan Yıldız,FW,R,21,TUR,7,false,false,false,pace,finishing
 Edon Zhegrova,FW,L,27,KVX,8,false,false,false,dribbling,pace
 Jeremie Boga,FW,L,29,CIV,7,false,false,false,dribbling,pace

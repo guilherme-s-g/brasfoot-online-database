@@ -1,7 +1,7 @@
 name = "Boca Juniors"
 country = "ARG"
-level = 17
-reputation = 3
+level = 18
+reputation = 4
 colors = ["#104070", "#FFFFFF"]
 rivals = ["arg/river-plate"]
 

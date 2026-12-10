@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Alcides Benítez,GK,R,25,PAR,3,false,false,false,tackling,pace
+Alcides Benítez,GK,R,25,PAR,3,true,false,false,tackling,pace
 Diego Menghi,CB,R,41,ARG,4,false,false,false,tackling,finishing
 Gustavo Noguera,CB,R,39,PAR,7,false,false,false,tackling,stamina
 Néstor González,CB,R,24,PAR,9,true,false,false,tackling,marking
@@ -18,7 +18,7 @@ Cristian Sosa,MF,R,24,PAR,6,true,false,false,playmaking,finishing
 Walter Rodríguez,MF,R,31,PAR,2,true,false,false,passing,stamina
 Fernando Bracho,MF,R,24,PAR,5,false,false,false,marking,stamina
 Osmar Molinas,MF,R,39,PAR,7,false,false,false,finishing,passing
-Juan Acosta,MF,R,24,PAR,9,false,false,false,tackling,marking
+Juan Acosta,MF,R,24,PAR,9,true,false,false,tackling,marking
 Iván Saldívar,MF,R,24,PAR,6,false,false,false,marking,stamina
 Ramiro Bernal,MF,R,24,PAR,7,false,false,false,tackling,passing
 Roger Rojas,MF,R,24,PAR,4,false,false,false,marking,passing

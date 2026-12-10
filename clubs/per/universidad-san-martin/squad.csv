@@ -1,5 +1,5 @@
 name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
-Julio Aliaga,GK,R,25,PER,3,false,false,false,rushing-out,penalty-saving
+Julio Aliaga,GK,R,25,PER,3,true,false,false,rushing-out,penalty-saving
 Diego Minaya,CB,R,25,PER,7,true,false,false,tackling,heading
 Brian Flores,CB,R,25,ARG,6,true,false,false,tackling,marking
 Antonio Yáñez,CB,R,25,PER,5,false,false,false,tackling,marking

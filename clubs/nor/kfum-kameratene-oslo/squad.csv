@@ -13,12 +13,12 @@ Henrik Udahl,FW,R,29,NOR,6,true,false,false,pace,stamina
 Niclas Schjoth Semmen,FW,R,23,NOR,4,false,false,false,pace,stamina
 Fredrik Berglie,CB,R,29,NOR,5,false,false,false,stamina,heading
 Mame Mor Ndiaye,FW,R,29,SEN,6,false,false,false,pace,heading
-Ayoub Aleesami,CB,R,30,NOR,7,false,false,false,pace,marking
+Ayoub Aleesami,CB,R,30,NOR,7,true,false,false,pace,marking
 Daniel Schneider,CB,R,24,NOR,4,true,false,false,tackling,heading
 Sondre Halvorsen,FW,R,22,NOR,5,false,false,false,pace,dribbling
 Mathias Tonnessen,CB,L,22,NOR,6,false,false,false,pace,tackling
 Brage Skaret,CB,R,24,NOR,5,true,false,false,tackling,heading
-Andreas Hegdahl Gundersen,FW,R,26,NOR,6,false,false,false,pace,finishing
+Andreas Hegdahl Gundersen,FW,R,26,NOR,6,true,false,false,pace,finishing
 Emil Odegaard,GK,R,27,NOR,7,true,false,false,reflexes,penalty-saving
 Henri Sorlie,GK,R,19,NOR,2,false,false,false,reflexes,positioning
 William Da Rocha,GK,R,24,NOR,5,false,false,false,reflexes,penalty-saving
