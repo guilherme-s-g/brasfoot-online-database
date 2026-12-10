@@ -1,0 +1,13 @@
+name = "MC Oran"
+country = "ALG"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Miloud Hadefi Stadium"
+capacity = 40143
+
+[coach]
+name = "Tahar Chérif El-Ouazzani"
+country = "ALG"

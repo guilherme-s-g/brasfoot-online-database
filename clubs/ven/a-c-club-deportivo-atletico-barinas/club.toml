@@ -1,0 +1,13 @@
+name = "A.C Club Deportivo Atletico Barinas"
+country = "VEN"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Polideportivo Tito Salas"
+capacity = 1000
+
+[coach]
+name = "Julio Quintero"
+country = "VEN"

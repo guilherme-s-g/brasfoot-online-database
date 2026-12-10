@@ -1,0 +1,13 @@
+name = "Guaireña FC"
+country = "PAR"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Estadio Parque del Guairá"
+capacity = 12000
+
+[coach]
+name = "Rolando Chilavert"
+country = "PAR"

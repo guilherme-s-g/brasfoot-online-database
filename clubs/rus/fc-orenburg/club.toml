@@ -1,0 +1,13 @@
+name = "FC Orenburg"
+country = "RUS"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gazovik Stadium"
+capacity = 10046
+
+[coach]
+name = "Ildar Akhmetzyanov"
+country = "RUS"

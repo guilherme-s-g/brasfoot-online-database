@@ -1,0 +1,13 @@
+name = "Dynamo Dresden"
+country = "GER"
+level = 11
+reputation = 2
+colors = ["#900000", "#FFFFFF"]
+
+[stadium]
+name = "Rudolf-Harbig-Stadion"
+capacity = 32249
+
+[coach]
+name = "Thomas Stamm"
+country = "SUI"

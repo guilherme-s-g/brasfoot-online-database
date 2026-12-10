@@ -1,0 +1,13 @@
+name = "NEOM SC"
+country = "KSA"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "King Khalid Sport City Stadium"
+capacity = 20000
+
+[coach]
+name = "Christophe Galtier"
+country = "KSA"

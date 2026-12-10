@@ -1,0 +1,13 @@
+name = "FC Hermannstadt"
+country = "ROU"
+level = 5
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Municipal"
+capacity = 12363
+
+[coach]
+name = "Kevin Ciubotaru"
+country = "BRA"

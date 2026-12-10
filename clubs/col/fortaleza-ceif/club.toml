@@ -1,0 +1,13 @@
+name = "Fortaleza CEIF"
+country = "COL"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Metropolitano de Techo"
+capacity = 10000
+
+[coach]
+name = "Diego Arias"
+country = "COL"

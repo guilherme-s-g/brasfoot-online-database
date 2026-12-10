@@ -1,0 +1,13 @@
+name = "Cleopatra FC"
+country = "EGY"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Osman Ahmed Osman Stadium"
+capacity = 35000
+
+[coach]
+name = "Umar Reisha"
+country = "BRA"

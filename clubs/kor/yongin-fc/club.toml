@@ -1,0 +1,13 @@
+name = "Yongin FC"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Yongin Mireu Stadium"
+capacity = 37155
+
+[coach]
+name = "Choi Yun-kyum"
+country = "KOR"

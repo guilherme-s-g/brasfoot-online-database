@@ -1,0 +1,13 @@
+name = "Shonan Bellmare"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000060"]
+
+[stadium]
+name = "Lemon Gas Stadium Hiratsuka"
+capacity = 15380
+
+[coach]
+name = "Satoshi Yamaguchi"
+country = "JPN"

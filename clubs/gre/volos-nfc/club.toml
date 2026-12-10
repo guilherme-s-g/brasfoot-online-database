@@ -1,0 +1,13 @@
+name = "Volos NFC"
+country = "GRE"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Panthessaliko Stadium"
+capacity = 22189
+
+[coach]
+name = "Juan Carlos Garrido"
+country = "ESP"

@@ -1,0 +1,13 @@
+name = "Clermont"
+country = "FRA"
+level = 10
+reputation = 2
+colors = ["#C00030", "#FFFFFF"]
+
+[stadium]
+name = "Stade Gabriel-Montpied"
+capacity = 11980
+
+[coach]
+name = "David Guion"
+country = "FRA"

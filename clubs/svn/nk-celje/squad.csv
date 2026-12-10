@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Žan-Luk Leban,GK,R,24,SVN,4,true,false,false,positioning,rushing-out
+Luka Kolar,GK,R,24,SVN,7,false,false,false,positioning,penalty-saving
+Žiga Frelih,GK,R,28,SVN,9,false,false,false,penalty-saving,reflexes
+Pijus Širvys,CB,R,28,LTU,8,true,false,false,tackling,pace
+Damjan Vuklisevic,CB,L,31,SVN,9,true,false,false,marking,pace
+Gašper Vodeb,CB,R,24,SVN,8,false,false,false,tackling,heading
+Artemijus Tutyškinas,CB,R,23,LTU,5,false,false,false,tackling,marking
+Žan Žužek,CB,R,29,SVN,7,false,false,false,heading,stamina
+Leonardo Koutris,FB,L,31,GRE,8,true,false,false,marking,pace
+Alpha Diounkou,FB,R,25,SEN,9,true,false,false,crossing,passing
+Łukasz Bejger,FB,R,24,POL,4,false,false,false,marking,pace
+Matic Ivanšek,FB,R,24,SVN,4,false,false,false,tackling,stamina
+Darko Hrka,MF,R,24,SVN,8,true,false,false,playmaking,passing
+Mario Kvesic,MF,L,34,BIH,6,true,false,false,playmaking,passing
+Svit Seslar,MF,R,24,SVN,5,true,false,false,finishing,passing
+Milot Avdyli,MF,R,24,KVX,5,true,false,false,playmaking,finishing
+Papa Daniel,MF,R,24,NGA,4,false,false,false,passing,finishing
+Luka Vešner Tičić,MF,R,26,SVN,5,false,false,false,playmaking,pace
+Andrej Kotnik,MF,R,31,SVN,7,false,false,false,finishing,playmaking
+Mark Zabukovnik,MF,R,26,SVN,7,false,false,false,marking,pace
+Ivan Ćalušić,MF,R,24,CRO,7,false,false,false,tackling,finishing
+Benjamin Verbič,FW,R,33,SVN,6,true,false,false,finishing,heading
+Veton Tusha,FW,R,24,KVX,7,false,false,false,dribbling,finishing
+Armandas Kučys,FW,R,23,LTU,3,false,false,false,finishing,heading
+Rudi Požeg Vancaš,FW,R,32,SVN,6,false,false,false,heading,pace

@@ -1,0 +1,13 @@
+name = "Gimpo FC"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gimpo Solteo Football Field"
+capacity = 10037
+
+[coach]
+name = "Ko Jeong-woon"
+country = "KOR"

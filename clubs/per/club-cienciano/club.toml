@@ -1,0 +1,13 @@
+name = "Club Cienciano"
+country = "PER"
+level = 10
+reputation = 2
+colors = ["#001050", "#F0F0F0"]
+
+[stadium]
+name = "Garcilaso"
+capacity = 45056
+
+[coach]
+name = "Horacio Melgarejo"
+country = "ARG"

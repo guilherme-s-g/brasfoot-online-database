@@ -1,0 +1,13 @@
+name = "Al-Arabi SC"
+country = "QAT"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Grand Hamad Stadium"
+capacity = 12000
+
+[coach]
+name = "Cosmin Contra"
+country = "ROU"

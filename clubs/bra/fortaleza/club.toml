@@ -1,0 +1,15 @@
+name = "Fortaleza"
+country = "BRA"
+state = "CE"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+rivals = ["bra/ceara"]
+
+[stadium]
+name = "Castelão"
+capacity = 57876
+
+[coach]
+name = "Juan Pablo Vojvoda"
+country = "ARG"

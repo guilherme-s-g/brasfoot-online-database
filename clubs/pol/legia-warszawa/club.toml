@@ -1,0 +1,13 @@
+name = "Legia Warszawa"
+country = "POL"
+level = 13
+reputation = 3
+colors = ["#005020", "#D0D0D0"]
+
+[stadium]
+name = "Polish Army Stadium"
+capacity = 31103
+
+[coach]
+name = "Marek Papszun"
+country = "POL"

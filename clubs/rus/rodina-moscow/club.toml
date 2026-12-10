@@ -1,0 +1,13 @@
+name = "Rodina Moscow"
+country = "RUS"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arena Khimki, Khimki"
+capacity = 14950
+
+[coach]
+name = "Jonatan Alba"
+country = "ESP"

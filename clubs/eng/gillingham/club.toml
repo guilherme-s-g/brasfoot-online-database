@@ -1,0 +1,13 @@
+name = "Gillingham"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#0050B0"]
+
+[stadium]
+name = "Priestfield Stadium"
+capacity = 11582
+
+[coach]
+name = "Gareth Ainsworth"
+country = "ENG"

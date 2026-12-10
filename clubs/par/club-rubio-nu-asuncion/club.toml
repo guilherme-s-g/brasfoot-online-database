@@ -1,0 +1,13 @@
+name = "Club Rubio Ñú (Asunción)"
+country = "PAR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "La Arboleda"
+capacity = 8000
+
+[coach]
+name = "Víctor Tales"
+country = "BRA"

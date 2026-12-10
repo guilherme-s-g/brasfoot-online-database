@@ -1,0 +1,13 @@
+name = "Daejeon Hana Citizen"
+country = "KOR"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Daejeon World Cup Stadium"
+capacity = 40535
+
+[coach]
+name = "Hwang Sun-hong"
+country = "KOR"

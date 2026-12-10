@@ -1,0 +1,13 @@
+name = "Troyes"
+country = "FRA"
+level = 14
+reputation = 2
+colors = ["#0060A0", "#FFFFFF"]
+
+[stadium]
+name = "Stade de l'Aube"
+capacity = 21877
+
+[coach]
+name = "Stéphane Dumont"
+country = "FRA"

@@ -1,0 +1,13 @@
+name = "Walsall"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#F01030", "#000000"]
+
+[stadium]
+name = "Bescot Stadium"
+capacity = 11300
+
+[coach]
+name = "Lee Grant"
+country = "ENG"

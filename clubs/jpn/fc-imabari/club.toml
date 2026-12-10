@@ -1,0 +1,13 @@
+name = "FC Imabari"
+country = "JPN"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "ASICS Satoyama Stadium"
+capacity = 5316
+
+[coach]
+name = "Yoshikiyo Kuboyama"
+country = "JPN"

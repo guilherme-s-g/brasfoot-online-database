@@ -1,0 +1,13 @@
+name = "Padova"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#E01020", "#F0F0F0"]
+
+[stadium]
+name = "Stadio Comunale Euganeo"
+capacity = 32420
+
+[coach]
+name = "Antonio Calabro"
+country = "ITA"

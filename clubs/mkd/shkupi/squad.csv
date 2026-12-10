@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sefer Musliu,GK,R,24,MKD,5,true,false,false,positioning,rushing-out
+Amar Meliqi,GK,R,24,MKD,9,false,false,false,positioning,penalty-saving
+Venis Enuz,CB,R,24,MKD,4,true,false,false,tackling,finishing
+Rigon Spahiu,CB,R,24,KVX,3,true,false,false,tackling,marking
+Andrej Richkov,FB,L,24,MKD,7,true,false,false,tackling,heading
+Emre Kadri,FB,R,24,MKD,6,true,false,false,tackling,pace
+Asan Rifadov,FB,R,24,MKD,7,false,false,false,tackling,stamina
+Marko Ristov,FB,R,24,MKD,4,false,false,false,tackling,stamina
+Adonis Milaj,MF,R,24,KVX,8,true,false,false,playmaking,pace
+Luís Ribeiro,MF,R,24,POR,5,true,false,false,playmaking,dribbling
+Amar Emurli,MF,R,20,MKD,9,true,false,false,heading,pace
+Altin Ziberi,MF,R,24,MKD,4,true,false,false,marking,pace
+Lorik Sadiku,MF,R,24,CAN,8,false,false,false,passing,finishing
+Xhihan Adili,MF,R,24,MKD,5,false,false,false,playmaking,passing
+Blerim Mustafa,MF,R,24,MKD,4,false,false,false,playmaking,passing
+Ahmet Öztürk,MF,R,24,TUR,4,false,false,false,playmaking,passing
+Suhejlj Muharem,FW,R,24,MKD,5,true,false,false,finishing,dribbling
+Ariton Mehmedi,FW,R,24,MKD,3,true,false,false,dribbling,passing
+Malik Hayvali,FW,R,24,GER,4,false,false,false,finishing,stamina
+Mario Stankovski,FW,R,24,MKD,9,false,false,false,finishing,pace
+Ardit Destani,FW,R,24,MKD,7,false,false,false,finishing,stamina
+Erion Shuku,FW,R,24,MKD,7,false,false,false,pace,dribbling

@@ -1,0 +1,13 @@
+name = "Modern Sport Club"
+country = "EGY"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cairo International Stadium"
+capacity = 75000
+
+[coach]
+name = "Mohamed Amine Benhachem"
+country = "EGY"

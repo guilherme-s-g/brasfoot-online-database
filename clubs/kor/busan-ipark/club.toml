@@ -1,0 +1,13 @@
+name = "Busan IPark"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#902020"]
+
+[stadium]
+name = "Busan Gudeok Stadium"
+capacity = 12349
+
+[coach]
+name = "Jo Sung-hwan"
+country = "KOR"

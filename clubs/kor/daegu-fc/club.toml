@@ -1,0 +1,13 @@
+name = "Daegu FC"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#F08000", "#000000"]
+
+[stadium]
+name = "Daegu iM Bank Park"
+capacity = 12419
+
+[coach]
+name = "Choi Sung-yong"
+country = "KOR"

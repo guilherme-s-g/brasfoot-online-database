@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marko Meerits,GK,R,34,EST,1,true,false,false,positioning,penalty-saving
+Ebrima Jarju,GK,R,28,GAM,9,false,false,false,reflexes,positioning
+Victor Hugo dos Santos de Sa,CB,R,24,BRA,8,true,false,false,tackling,stamina
+Pedro Andrade Drozina,CB,R,24,BRA,7,true,false,false,marking,pace
+Edgar Tur,FB,L,30,EST,3,true,false,false,playmaking,finishing
+Michael Lilander,FB,R,29,EST,3,true,false,false,marking,pace
+Nikita Baranov,FB,R,34,EST,5,false,false,false,tackling,heading
+Kristofer Käit,FB,R,21,EST,3,false,false,false,marking,pace
+Daniel Cabral,MF,R,24,BRA,7,true,false,false,dribbling,passing
+Henrik Ojamaa,MF,L,35,EST,3,true,false,false,dribbling,finishing
+Martin Miller,MF,L,29,EST,10,true,false,false,tackling,heading
+Pa Modou Sohna,MF,R,24,GAM,3,true,false,false,tackling,heading
+Pa Abdou Cham,MF,R,24,GAM,6,false,false,false,playmaking,dribbling
+Oskar Hõim,MF,R,21,EST,3,false,false,false,playmaking,finishing
+Henri Anier,FW,R,36,EST,5,true,false,false,finishing,dribbling
+Momodou Jobarteh,FW,R,24,GAM,3,false,false,false,finishing,dribbling
+Siim Luts,FW,R,37,EST,5,true,false,false,finishing,pace
+Kristofer Piht,FW,R,24,EST,5,false,false,false,finishing,passing
+Juan Sebastian Palacios Murillo,FW,R,24,COL,3,false,false,false,finishing,stamina
+Dawda Darboe,FW,R,24,GAM,8,false,false,false,finishing,heading
+Daniel Luts,FW,R,24,EST,7,false,false,false,finishing,stamina

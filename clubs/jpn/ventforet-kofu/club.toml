@@ -1,0 +1,13 @@
+name = "Ventforet Kofu"
+country = "JPN"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000050"]
+
+[stadium]
+name = "JIT Recycle Ink Stadium"
+capacity = 15853
+
+[coach]
+name = "Kazuo Uchida"
+country = "JPN"

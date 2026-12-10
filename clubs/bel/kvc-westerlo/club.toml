@@ -1,0 +1,13 @@
+name = "KVC Westerlo"
+country = "BEL"
+level = 13
+reputation = 3
+colors = ["#005090", "#F0F0F0"]
+
+[stadium]
+name = "Het Kuipje"
+capacity = 8035
+
+[coach]
+name = "Issame Charaï"
+country = "BEL"

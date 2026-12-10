@@ -1,0 +1,13 @@
+name = "FK Bodø/Glimt"
+country = "NOR"
+level = 14
+reputation = 3
+colors = ["#000000", "#F0E000"]
+
+[stadium]
+name = "Aspmyra Stadion"
+capacity = 8270
+
+[coach]
+name = "Kjetil Knutsen"
+country = "NOR"

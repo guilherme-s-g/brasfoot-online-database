@@ -1,0 +1,13 @@
+name = "Portuguesa FC"
+country = "VEN"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "General José Antonio Páez"
+capacity = 18000
+
+[coach]
+name = "Leonardo González"
+country = "VEN"

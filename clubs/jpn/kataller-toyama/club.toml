@@ -1,0 +1,13 @@
+name = "Kataller Toyama"
+country = "JPN"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#0060B0"]
+
+[stadium]
+name = "Toyama Athletic Stadium"
+capacity = 18588
+
+[coach]
+name = "Ryo Adachi"
+country = "JPN"

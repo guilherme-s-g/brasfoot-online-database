@@ -1,0 +1,13 @@
+name = "Kashiwa Reysol"
+country = "JPN"
+level = 13
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Sankyo Frontier Kashiwa Stadium"
+capacity = 15109
+
+[coach]
+name = "Ricardo Rodríguez"
+country = "ESP"

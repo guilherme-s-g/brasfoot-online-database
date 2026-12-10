@@ -1,0 +1,13 @@
+name = "Leones FC"
+country = "ECU"
+level = 10
+reputation = 2
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "Olímpico Jaime Terán"
+capacity = 10000
+
+[coach]
+name = "Matías Córdoba"
+country = "ARG"

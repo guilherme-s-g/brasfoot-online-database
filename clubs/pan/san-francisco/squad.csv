@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Xavier Cruz,GK,L,19,PAN,2,true,false,false,rushing-out,penalty-saving
+Jorginho Frías,GK,R,24,PAN,8,false,false,false,positioning,penalty-saving
+Rodolfo Rodríguez,CB,R,24,PAN,8,true,false,false,marking,pace
+José Rivas,CB,R,24,PAN,3,true,false,false,tackling,stamina
+Jaquin Gargonia,CB,R,24,PAN,7,false,false,false,tackling,stamina
+Kevin Calderón,CB,R,24,PAN,5,false,false,false,tackling,heading
+Guillermo Benítez,CB,R,24,PAN,4,false,false,false,tackling,marking
+Aimar Rodriguez,FB,L,20,PAN,4,true,false,false,tackling,stamina
+Luis Ortiz,FB,R,24,COL,7,true,false,false,tackling,marking
+Kevin Galván,FB,R,24,PAN,5,false,false,false,tackling,heading
+Josué Wood,FB,R,24,PAN,7,false,false,false,tackling,heading
+Emmanuel Rangel,MF,R,24,PAN,4,true,false,false,passing,finishing
+Edilson Carrasquilla,MF,R,24,PAN,7,true,false,false,passing,finishing
+Leonel Triana,MF,R,24,PAN,7,true,false,false,passing,finishing
+Elver Rodríguez,MF,R,24,COL,9,true,false,false,dribbling,passing
+Ernesto Walker,MF,R,27,PAN,4,false,false,false,playmaking,dribbling
+Vlair Simmons,MF,R,24,PAN,5,false,false,false,passing,pace
+Wesley Lashley,MF,R,24,PAN,6,false,false,false,tackling,marking
+Jean Rivera,MF,R,24,COL,5,false,false,false,tackling,passing
+Ronaldo Dinolis,FW,R,32,PAN,7,true,false,false,heading,pace
+Darwin Pinzón,FW,R,32,PAN,5,true,false,false,pace,dribbling
+José Rivera,FW,R,24,PAN,6,false,false,false,pace,dribbling
+Bayron Walters,FW,R,24,PAN,6,false,false,false,finishing,pace
+Azael Brown,FW,R,24,PAN,6,false,false,false,finishing,heading

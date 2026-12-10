@@ -1,0 +1,13 @@
+name = "El Mokawloon SC"
+country = "EGY"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Osman Ahmed Osman Stadium"
+capacity = 35000
+
+[coach]
+name = "Mohamed Gaber"
+country = "BRA"

@@ -1,0 +1,13 @@
+name = "VfB Stuttgart II"
+country = "GER"
+level = 7
+reputation = 1
+colors = ["#F0F0F0", "#900000"]
+
+[stadium]
+name = "WIRmachenDRUCK Arena, Aspach"
+capacity = 10001
+
+[coach]
+name = "Nico Willig"
+country = "GER"

@@ -1,0 +1,13 @@
+name = "Cerro Largo FC"
+country = "URU"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000070"]
+
+[stadium]
+name = "Arq. Antonio E. Ubilla"
+capacity = 20000
+
+[coach]
+name = "Danielo Núñez"
+country = "URU"

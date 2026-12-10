@@ -1,0 +1,13 @@
+name = "Fagiano Okayama"
+country = "JPN"
+level = 12
+reputation = 2
+colors = ["#C00040", "#FFFFFF"]
+
+[stadium]
+name = "JFE Harenokuni Stadium"
+capacity = 15479
+
+[coach]
+name = "Takashi Kiyama"
+country = "JPN"

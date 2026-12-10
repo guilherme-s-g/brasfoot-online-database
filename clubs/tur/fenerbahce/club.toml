@@ -1,0 +1,13 @@
+name = "Fenerbahce"
+country = "TUR"
+level = 22
+reputation = 4
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Chobani Stadium"
+capacity = 47911
+
+[coach]
+name = "Emre Belözoğlu"
+country = "TUR"

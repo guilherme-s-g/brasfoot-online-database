@@ -1,0 +1,13 @@
+name = "Harrogate Town"
+country = "ENG"
+level = 4
+reputation = 1
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Wetherby Road"
+capacity = 5000
+
+[coach]
+name = "Simon Weaver"
+country = "ENG"

@@ -1,0 +1,13 @@
+name = "Yokohama F. Marinos"
+country = "JPN"
+level = 13
+reputation = 3
+colors = ["#C09060", "#FFFFFF"]
+
+[stadium]
+name = "Nissan Stadium"
+capacity = 71624
+
+[coach]
+name = "Steve Corica"
+country = "AUS"

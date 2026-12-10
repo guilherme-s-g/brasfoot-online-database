@@ -1,0 +1,13 @@
+name = "Atlético Nacional"
+country = "COL"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Atanasio Girardot"
+capacity = 44863
+
+[coach]
+name = "Lucas González"
+country = "COL"

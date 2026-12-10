@@ -1,0 +1,13 @@
+name = "Genoa"
+country = "ITA"
+level = 16
+reputation = 3
+colors = ["#A01010", "#FFFFFF"]
+
+[stadium]
+name = "Stadio Luigi Ferraris"
+capacity = 33205
+
+[coach]
+name = "Daniele De Rossi"
+country = "ITA"

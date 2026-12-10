@@ -1,0 +1,13 @@
+name = "Wolfsberger AC"
+country = "AUT"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Lavanttal-Arena"
+capacity = 7300
+
+[coach]
+name = "Thomas Silberberger"
+country = "AUT"

@@ -1,0 +1,13 @@
+name = "Asociación Deportivo Pasto"
+country = "COL"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Departamental Libertad"
+capacity = 20665
+
+[coach]
+name = "Diego Merino"
+country = "ESP"

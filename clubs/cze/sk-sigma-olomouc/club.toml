@@ -1,0 +1,13 @@
+name = "SK Sigma Olomouc"
+country = "CZE"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Andrův stadion, Olomouc"
+capacity = 12566
+
+[coach]
+name = "Jaime Monroy"
+country = "POR"

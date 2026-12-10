@@ -1,0 +1,13 @@
+name = "Vanraure Hachinohe"
+country = "JPN"
+level = 9
+reputation = 2
+colors = ["#F09000", "#FFFFFF"]
+
+[stadium]
+name = "Prifoods Stadium"
+capacity = 5124
+
+[coach]
+name = "Keiji Kuraishi"
+country = "JPN"

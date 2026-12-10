@@ -1,0 +1,13 @@
+name = "Levadiakos"
+country = "GRE"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#104080"]
+
+[stadium]
+name = "Levadia Municipal Stadium"
+capacity = 5915
+
+[coach]
+name = "Elias Charalambous"
+country = "CYP"

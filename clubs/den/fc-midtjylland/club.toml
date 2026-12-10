@@ -1,0 +1,13 @@
+name = "FC Midtjylland"
+country = "DEN"
+level = 14
+reputation = 3
+colors = ["#A02020", "#FFFFFF"]
+
+[stadium]
+name = "MCH Arena"
+capacity = 12055
+
+[coach]
+name = "Mike Tullberg"
+country = "DEN"

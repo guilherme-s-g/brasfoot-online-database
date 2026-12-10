@@ -1,0 +1,13 @@
+name = "Kalba FC"
+country = "UAE"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ittihad Kalba Stadium"
+capacity = 7701
+
+[coach]
+name = "Víctor Sánchez"
+country = "ESP"

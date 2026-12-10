@@ -1,0 +1,13 @@
+name = "SpVgg Greuther Fürth"
+country = "GER"
+level = 12
+reputation = 2
+colors = ["#009030", "#F0F0F0"]
+
+[stadium]
+name = "Sportpark Ronhof Thomas Sommer"
+capacity = 16626
+
+[coach]
+name = "Heiko Vogel"
+country = "GER"

@@ -1,0 +1,13 @@
+name = "V-Varen Nagasaki"
+country = "JPN"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Peace Stadium Connected by SoftBank"
+capacity = 20268
+
+[coach]
+name = "Toshihide Saito"
+country = "JPN"

@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Payam Niazmand,GK,R,31,IRN,4,true,false,false,positioning,rushing-out
+Amirreza Rafiei U25,GK,R,24,IRN,6,false,false,false,rushing-out,penalty-saving
+Mohammadmehdi Zare,CB,R,23,IRN,4,true,false,false,tackling,finishing
+Hossein Kanaanizadegan,CB,R,32,IRN,5,true,false,false,tackling,stamina
+Amirhossein Taheri U23,CB,R,22,IRN,6,false,false,false,tackling,marking
+Danial Eiri U23,CB,R,23,IRN,6,false,false,false,tackling,marking
+Abolfazl Jalali,FB,R,28,IRN,10,true,false,false,crossing,pace
+Hossein Abarghouei,MF,R,29,IRN,3,true,false,false,tackling,marking
+Mohammad Omri,MF,R,26,IRN,5,true,false,false,playmaking,pace
+Mehdi Tikdari,MF,R,30,IRN,6,true,false,false,playmaking,pace
+Mohammadmehdi Mohebi,MF,R,26,IRN,5,true,false,false,finishing,passing
+Majid Eidi,MF,R,30,IRN,6,true,false,false,dribbling,passing
+Thievy Bifouma,MF,R,34,CGO,5,false,false,false,passing,finishing
+Dániel Gera,MF,R,31,HUN,3,false,false,false,finishing,passing
+Amirhossein Mahmoudi U21,MF,R,33,IRN,6,false,false,false,marking,stamina
+Mohammadhossein Sadeghi U23,MF,L,22,IRN,7,false,false,false,marking,pace
+Pouya Pourali,MF,R,30,IRN,9,false,false,false,tackling,pace
+Oston Urunov,MF,R,26,UZB,4,false,false,false,passing,pace
+Mohammad Khodabandelou,MF,R,27,IRN,3,false,false,false,tackling,heading
+Yasin Salmani U25,MF,R,24,IRN,7,false,false,false,tackling,heading
+Marko Bakić,MF,R,33,MNE,6,false,false,false,marking,stamina
+Pouria Latififar U23,MF,R,23,IRN,7,false,false,false,playmaking,dribbling
+Ali Alipour,FW,R,31,IRN,6,true,false,false,pace,finishing
+Igor Sergeev,FW,R,33,UZB,4,true,false,false,pace,dribbling
+Pouria Shahrabadi U21,FW,R,20,IRN,6,false,false,false,finishing,stamina

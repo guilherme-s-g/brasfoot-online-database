@@ -1,0 +1,13 @@
+name = "FC Kudrivka"
+country = "UKR"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Kudrivka Arena"
+capacity = 1000
+
+[coach]
+name = "Oleksandr Protchenko"
+country = "UKR"

@@ -1,0 +1,13 @@
+name = "Rionegro Águilas"
+country = "COL"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cincuentenario"
+capacity = 4000
+
+[coach]
+name = "Flavio Robatto"
+country = "ARG"

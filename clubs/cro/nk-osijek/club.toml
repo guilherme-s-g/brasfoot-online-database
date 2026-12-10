@@ -1,0 +1,13 @@
+name = "NK Osijek"
+country = "CRO"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gradski vrt"
+capacity = 18856
+
+[coach]
+name = "Federico Bessone"
+country = "ARG"

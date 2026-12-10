@@ -1,0 +1,13 @@
+name = "HNK Gorica"
+country = "CRO"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "ŠRC Velika Gorica"
+capacity = 4536
+
+[coach]
+name = "Damir Krznar"
+country = "CRO"

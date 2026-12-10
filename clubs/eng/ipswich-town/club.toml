@@ -1,0 +1,13 @@
+name = "Ipswich Town"
+country = "ENG"
+level = 17
+reputation = 3
+colors = ["#F0F0F0", "#103080"]
+
+[stadium]
+name = "Portman Road"
+capacity = 30056
+
+[coach]
+name = "Gary O'Neil"
+country = "ENG"

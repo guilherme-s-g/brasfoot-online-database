@@ -1,0 +1,13 @@
+name = "Barrow"
+country = "ENG"
+level = 4
+reputation = 1
+colors = ["#F0F0F0", "#205090"]
+
+[stadium]
+name = "Holker Street"
+capacity = 6306
+
+[coach]
+name = "Adam Murray"
+country = "ENG"

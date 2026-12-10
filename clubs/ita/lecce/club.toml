@@ -1,0 +1,13 @@
+name = "Lecce"
+country = "ITA"
+level = 15
+reputation = 3
+colors = ["#002050", "#FFFFFF"]
+
+[stadium]
+name = "Stadio Via del Mare-Ettore Giardiniero"
+capacity = 30354
+
+[coach]
+name = "Eusebio Di Francesco"
+country = "ITA"

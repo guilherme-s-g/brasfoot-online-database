@@ -1,0 +1,13 @@
+name = "FC Hradec Kralove"
+country = "CZE"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Malšovická aréna"
+capacity = 9300
+
+[coach]
+name = "David Horejš"
+country = "CZE"

@@ -1,0 +1,13 @@
+name = "Al-Jazira Club"
+country = "UAE"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Mohammed bin Zayed Stadium"
+capacity = 36186
+
+[coach]
+name = "Cosmin Olăroiu"
+country = "ROU"

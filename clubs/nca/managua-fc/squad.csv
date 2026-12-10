@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Alyer López,GK,R,24,NCA,5,true,false,false,rushing-out,penalty-saving
+Daniel Villegas,GK,R,24,CRC,3,false,false,false,penalty-saving,reflexes
+Ramon Estrada,CB,R,24,NCA,5,true,false,false,tackling,marking
+Matías Steib,CB,R,24,ARG,7,true,false,false,tackling,stamina
+Allan Caballero,FB,L,24,NCA,4,true,false,false,tackling,pace
+Darwin Carrero,FB,R,24,COL,7,true,false,false,tackling,marking
+Steven Cáceres,FB,R,24,NCA,8,false,false,false,heading,stamina
+Cristhian Herrera,FB,R,24,NCA,8,false,false,false,tackling,stamina
+Josué Calderón,MF,R,24,NCA,7,true,false,false,tackling,marking
+Kevin Serapio,MF,R,30,NCA,3,true,false,false,marking,finishing
+Cristian Ramírez,MF,R,31,ARG,4,true,false,false,passing,pace
+Jeremy Cuarezma,MF,L,23,NCA,5,true,false,false,crossing,pace
+Ethan Lopez,MF,R,24,NCA,7,false,false,false,playmaking,dribbling
+Jhonrry Córdoba,MF,R,24,NCA,6,false,false,false,dribbling,passing
+Edwin Zepeda,MF,R,24,NCA,7,false,false,false,playmaking,pace
+Leslie Mejía,MF,R,24,NCA,7,false,false,false,tackling,passing
+Maikel Reyes,FW,R,33,CUB,8,true,false,false,finishing,heading
+José Martínez,FW,R,18,NCA,2,false,false,false,pace,dribbling
+Nazareno Gómez,FW,R,24,ARG,4,true,false,false,pace,finishing
+Abner Acuña,FW,R,29,NCA,8,false,false,false,finishing,heading
+Daniel Díaz,FW,R,24,CUB,8,false,false,false,finishing,heading
+Deyvis Ramos,FW,R,24,NCA,7,false,false,false,dribbling,passing
+Anthony Calderón,FW,R,24,NCA,5,false,false,false,finishing,dribbling

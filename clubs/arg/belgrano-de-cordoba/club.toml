@@ -1,0 +1,13 @@
+name = "Belgrano de Córdoba"
+country = "ARG"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#2090D0"]
+
+[stadium]
+name = "Julio César Villagra"
+capacity = 38500
+
+[coach]
+name = "Ricardo Zielinski"
+country = "ARG"

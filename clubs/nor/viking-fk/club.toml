@@ -1,0 +1,13 @@
+name = "Viking FK"
+country = "NOR"
+level = 12
+reputation = 2
+colors = ["#701010", "#D0B060"]
+
+[stadium]
+name = "Viking Stadion, Stavanger"
+capacity = 15900
+
+[coach]
+name = "Bjarte Lunde Aarsheim"
+country = "NOR"

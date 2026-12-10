@@ -1,0 +1,13 @@
+name = "Ansan Greeners"
+country = "KOR"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ansan Wa~ Stadium"
+capacity = 35000
+
+[coach]
+name = "Choi Moon-sik"
+country = "KOR"

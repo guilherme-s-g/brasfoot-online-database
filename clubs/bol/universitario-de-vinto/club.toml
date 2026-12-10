@@ -1,0 +1,13 @@
+name = "Universitario de Vinto"
+country = "BOL"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Municipal de Quillacollo"
+capacity = 8000
+
+[coach]
+name = "Wálter Flores"
+country = "BOL"

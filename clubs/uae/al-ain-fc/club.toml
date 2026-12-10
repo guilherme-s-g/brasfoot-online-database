@@ -1,0 +1,13 @@
+name = "Al-Ain FC"
+country = "UAE"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Hazza bin Zayed Stadium"
+capacity = 25965
+
+[coach]
+name = "Vladimir Ivić"
+country = "SRB"

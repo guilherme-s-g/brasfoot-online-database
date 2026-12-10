@@ -1,0 +1,13 @@
+name = "Defensa y Justicia"
+country = "ARG"
+level = 13
+reputation = 3
+colors = ["#108040", "#F0D020"]
+
+[stadium]
+name = "Norberto \"Tito\" Tomaghello"
+capacity = 12000
+
+[coach]
+name = "Julio Vaccari"
+country = "ARG"

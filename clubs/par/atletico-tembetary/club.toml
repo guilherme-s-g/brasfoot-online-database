@@ -1,0 +1,13 @@
+name = "Atlético Tembetary"
+country = "PAR"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Complejo Tembetary"
+capacity = 4500
+
+[coach]
+name = "Luis Fernando Escobar"
+country = "PAR"

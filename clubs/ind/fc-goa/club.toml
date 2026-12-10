@@ -1,0 +1,13 @@
+name = "FC Goa"
+country = "IND"
+level = 8
+reputation = 2
+colors = ["#D06000", "#000030"]
+
+[stadium]
+name = "Fatorda Stadium"
+capacity = 19000
+
+[coach]
+name = "Ángel Viadero"
+country = "ESP"

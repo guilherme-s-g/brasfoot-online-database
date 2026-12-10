@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jozo Vukman,GK,R,23,CRO,5,true,false,false,reflexes,penalty-saving
+Ivan Sisko,GK,R,21,CRO,6,false,false,false,reflexes,positioning
+Marin Biocic,GK,R,21,CRO,4,false,false,false,reflexes,positioning
+Luka Basić,CB,R,24,CRO,4,true,false,false,tackling,stamina
+Leon Zeqiraj,CB,R,22,KVX,6,false,false,false,marking,heading
+Jakov Karabatic,CB,R,27,CRO,8,true,false,false,heading,marking
+Ivan Curkovic,FB,L,21,CRO,5,true,false,false,pace,tackling
+Daniel Ropar,FB,R,21,CAN,5,true,false,false,crossing,pace
+Josip Mijic,MF,R,24,CRO,5,true,false,false,heading,stamina
+Ivan Gilic-Kuko,MF,R,27,CRO,7,true,false,false,stamina,tackling
+Vito Medić,MF,R,24,BIH,6,false,false,false,playmaking,passing
+Pjero Skaric,MF,R,28,CRO,5,true,false,false,dribbling,playmaking
+Roko Zilic,MF,R,20,CRO,6,false,false,false,passing,stamina
+Jaden Jones,MF,R,21,ENG,2,false,false,false,dribbling,passing
+Daniel Akmadzić,MF,R,24,CRO,3,false,false,false,tackling,heading
+Dominik Ravlic,MF,R,24,CRO,7,true,false,false,passing,stamina
+Antonio Klaric Kukuz,MF,L,23,CRO,1,false,false,false,finishing,passing
+Ivan Ikic,MF,L,27,CRO,6,false,false,false,pace,dribbling
+Paul Vranjičić,MF,R,24,CRO,5,false,false,false,finishing,playmaking
+Josip Vuckovic,FW,R,26,CRO,5,true,false,false,pace,dribbling
+Dailon Ramadani,FW,R,21,GER,5,false,false,false,finishing,pace
+Marin Carev,FW,R,22,CRO,7,true,false,false,finishing,heading
+Bosko Jemo,FW,R,22,CRO,7,false,false,false,pace,finishing

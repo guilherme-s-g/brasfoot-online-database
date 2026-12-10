@@ -1,0 +1,13 @@
+name = "Widzew Lodz"
+country = "POL"
+level = 16
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Widzew Łódź Stadium"
+capacity = 18018
+
+[coach]
+name = "Mateusz Stolarski"
+country = "POL"

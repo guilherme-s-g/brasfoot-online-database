@@ -1,0 +1,13 @@
+name = "FC Argeș"
+country = "ROU"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#703090"]
+
+[stadium]
+name = "Orășenesc, at Mioveni"
+capacity = 11000
+
+[coach]
+name = "Bogdan Andone"
+country = "ROU"

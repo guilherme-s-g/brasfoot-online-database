@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Adrian Hrvojević,GK,R,24,CRO,4,true,false,false,rushing-out,penalty-saving
+Dominik Damjanovic,GK,R,20,CRO,5,false,false,false,positioning,rushing-out
+Ivano Francešević,GK,R,24,CRO,8,false,false,false,positioning,rushing-out
+Leonard Brodersen,CB,R,24,GER,7,true,false,false,tackling,marking
+Dominik Pavlek,CB,R,26,CRO,7,true,false,false,tackling,heading
+Kresimir Vrbanac,CB,R,22,CRO,2,false,false,false,stamina,heading
+Borna Požega,CB,R,24,CRO,5,false,false,false,tackling,pace
+Noa Grubišić,CB,R,24,CRO,7,false,false,false,tackling,pace
+Kristijan Pavicic,FB,L,28,CRO,5,true,false,false,dribbling,pace
+Gonzalo Pineda,FB,L,23,ARG,8,false,false,false,dribbling,pace
+Niko Beros,FB,R,19,CRO,6,true,false,false,passing,pace
+Domagoj Stranput,MF,R,26,CRO,8,true,false,false,passing,finishing
+Pocholo Bugas,MF,R,25,PHI,7,true,false,false,pace,finishing
+Ugosinho,MF,R,22,POR,3,true,false,false,playmaking,finishing
+Robin González,MF,R,28,COL,5,true,false,false,finishing,playmaking
+Sejoba Barnes,MF,R,24,GER,3,false,false,false,tackling,marking
+Fran Majdenić,MF,R,24,CRO,6,false,false,false,tackling,marking
+Nikola Zlatunić,MF,R,24,CRO,8,false,false,false,passing,pace
+Patrik Jerković,MF,R,24,CRO,5,false,false,false,finishing,passing
+Samuel Dias Semedo,MF,R,24,POR,7,false,false,false,playmaking,pace
+Luka Barić,MF,R,24,CRO,3,false,false,false,finishing,playmaking
+Fran Petkovic,FW,R,24,CRO,3,true,false,false,dribbling,finishing
+Niko Pajvančić,FW,R,24,CRO,4,true,false,false,finishing,dribbling
+Daniel Vinković,FW,R,24,CRO,4,false,false,false,finishing,heading
+Ante Kramarić,FW,R,24,CRO,7,false,false,false,finishing,dribbling
+Dino Jergović,FW,R,24,CRO,6,false,false,false,finishing,pace

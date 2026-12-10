@@ -1,0 +1,13 @@
+name = "Suwon FC"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Suwon Stadium"
+capacity = 11808
+
+[coach]
+name = "Park Kun-ha"
+country = "KOR"

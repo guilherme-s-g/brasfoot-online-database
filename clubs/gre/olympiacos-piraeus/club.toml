@@ -1,0 +1,13 @@
+name = "Olympiacos Piraeus"
+country = "GRE"
+level = 20
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Karaiskakis Stadium"
+capacity = 33334
+
+[coach]
+name = "Imanol Alguacil"
+country = "ESP"

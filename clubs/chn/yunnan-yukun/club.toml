@@ -1,0 +1,13 @@
+name = "Yunnan Yukun"
+country = "CHN"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Yuxi Plateau Sports Center Stadium"
+capacity = 30300
+
+[coach]
+name = "Jordi Vinyals"
+country = "ESP"

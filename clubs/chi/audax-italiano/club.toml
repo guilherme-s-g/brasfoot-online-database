@@ -1,0 +1,13 @@
+name = "Audax Italiano"
+country = "CHI"
+level = 17
+reputation = 2
+colors = ["#006633", "#ffffff"]
+
+[stadium]
+name = "Bicentenario de La Florida"
+capacity = 11637
+
+[coach]
+name = "Patricio Graff"
+country = "ARG"

@@ -1,0 +1,13 @@
+name = "CD Universidad Católica"
+country = "ECU"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Olímpico Atahualpa"
+capacity = 35258
+
+[coach]
+name = "Diego Martínez"
+country = "ECU"

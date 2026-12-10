@@ -1,0 +1,13 @@
+name = "FC Volendam"
+country = "NED"
+level = 8
+reputation = 2
+colors = ["#F07000", "#000000"]
+
+[stadium]
+name = "Kras Stadion"
+capacity = 7384
+
+[coach]
+name = "Erwin van de Looi"
+country = "NED"

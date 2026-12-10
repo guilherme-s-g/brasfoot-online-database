@@ -1,0 +1,13 @@
+name = "RB Omiya Ardija"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "NACK5 Stadium Ōmiya"
+capacity = 15491
+
+[coach]
+name = "Narcís Pèlach"
+country = "ESP"

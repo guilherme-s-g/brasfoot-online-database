@@ -1,0 +1,13 @@
+name = "Rayo Vallecano"
+country = "ESP"
+level = 18
+reputation = 4
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Estadio Ontime Butarque"
+capacity = 14500
+
+[coach]
+name = "Beñat San José"
+country = "ESP"

@@ -1,0 +1,13 @@
+name = "Al-Shamal SC"
+country = "QAT"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Al-Shamal SC Stadium"
+capacity = 5000
+
+[coach]
+name = "David Prats"
+country = "ESP"

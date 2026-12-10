@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ricardo Fernandes,GK,R,32,POR,7,true,false,false,positioning,penalty-saving
+Abdulla Seyidahmadov,GK,R,24,AZE,3,false,false,false,positioning,penalty-saving
+Nijat Qaragozlu,GK,R,24,AZE,4,false,false,false,positioning,reflexes
+Fariz Xeyrullayev,CB,R,24,AZE,7,true,false,false,marking,pace
+João Oliveira,CB,R,24,POR,5,true,false,false,tackling,marking
+Rui Pacheco,CB,R,24,POR,6,false,false,false,tackling,marking
+Sənan Muradlı,FB,L,24,AZE,6,true,false,false,tackling,marking
+Emin Rüstəmov,FB,R,24,AZE,8,true,false,false,tackling,heading
+Abdoul Rachid Moumini,FB,R,22,BEN,6,false,false,false,tackling,stamina
+Hacıəli Şirəliyev,FB,R,24,AZE,7,false,false,false,tackling,pace
+Emil Süleymanov,MF,R,24,AZE,7,true,false,false,tackling,finishing
+David Dego,MF,R,25,ISR,9,true,false,false,marking,pace
+Edqar Adilkhanov,MF,R,24,AZE,8,true,false,false,marking,pace
+Ayman Bouali,MF,R,24,MAR,8,true,false,false,finishing,passing
+Ricardo Apolinário,MF,R,24,POR,9,false,false,false,dribbling,passing
+Filipe Marques,MF,R,24,POR,6,false,false,false,passing,pace
+Ceyhun Bağırzadə,MF,R,24,AZE,3,false,false,false,tackling,marking
+Okan Tahmazli,MF,R,24,AZE,7,false,false,false,playmaking,pace
+Habib Ismayilov,MF,R,24,AZE,5,false,false,false,finishing,passing
+Oruc Mammadov,MF,R,24,AZE,9,false,false,false,marking,pace
+Tornike Akhvlediani,FW,R,24,GEO,6,true,false,false,finishing,heading
+Ugur Cahangirov,FW,R,24,AZE,9,true,false,false,dribbling,finishing
+Abdullahi Shuaibu,FW,R,24,NGA,9,false,false,false,finishing,pace

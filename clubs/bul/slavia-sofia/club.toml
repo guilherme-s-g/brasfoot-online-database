@@ -1,0 +1,13 @@
+name = "Slavia Sofia"
+country = "BUL"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stadion Aleksandar Shalamanov"
+capacity = 25000
+
+[coach]
+name = "Ratko Dostanić"
+country = "BUL"

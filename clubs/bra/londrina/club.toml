@@ -1,0 +1,14 @@
+name = "Londrina"
+country = "BRA"
+state = "PR"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Estádio do Café"
+capacity = 31000
+
+[coach]
+name = "Higo Magalhães"
+country = "BRA"

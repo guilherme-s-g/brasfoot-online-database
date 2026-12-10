@@ -1,0 +1,13 @@
+name = "Club Atlético San Martín"
+country = "ARG"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#E00000"]
+
+[stadium]
+name = "Estadio Ingeniero Hilario Sánchez, San Juan, Argentina"
+capacity = 25000
+
+[coach]
+name = "Alejandro Schiapparelli"
+country = "ARG"

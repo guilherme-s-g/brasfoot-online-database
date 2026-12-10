@@ -1,0 +1,13 @@
+name = "Arka Gdynia"
+country = "POL"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion GOSiR"
+capacity = 15139
+
+[coach]
+name = "Tomasz Grzegorczyk"
+country = "POL"

@@ -1,0 +1,13 @@
+name = "Fujieda MYFC"
+country = "JPN"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Fujieda Soccer Stadium"
+capacity = 10057
+
+[coach]
+name = "Tomoaki Makino"
+country = "JPN"

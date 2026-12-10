@@ -1,0 +1,13 @@
+name = "Málaga CF"
+country = "ESP"
+level = 15
+reputation = 2
+colors = ["#D0A000", "#FFFFFF"]
+
+[stadium]
+name = "Estadio La Rosaleda"
+capacity = 30044
+
+[coach]
+name = "Juan Francisco Funes"
+country = "ESP"

@@ -1,0 +1,13 @@
+name = "Inter Miami"
+country = "USA"
+level = 16
+reputation = 3
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Nu Stadium"
+capacity = 26700
+
+[coach]
+name = "Kily González"
+country = "ARG"

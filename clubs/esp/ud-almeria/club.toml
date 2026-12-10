@@ -1,0 +1,13 @@
+name = "UD Almería"
+country = "ESP"
+level = 14
+reputation = 3
+colors = ["#F0B000", "#FFFFFF"]
+
+[stadium]
+name = "UD Almería Stadium"
+capacity = 15000
+
+[coach]
+name = "García Pimienta"
+country = "ESP"

@@ -1,0 +1,14 @@
+name = "Novorizontino"
+country = "BRA"
+state = "SP"
+level = 15
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Doutor Jorge Ismael de Biasi"
+capacity = 16000
+
+[coach]
+name = "Enderson Moreira"
+country = "BRA"

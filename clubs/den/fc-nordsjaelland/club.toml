@@ -1,0 +1,13 @@
+name = "FC Nordsjælland"
+country = "DEN"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Right to Dream Park, Farum"
+capacity = 9200
+
+[coach]
+name = "Jens Fønsskov Olsen"
+country = "DEN"

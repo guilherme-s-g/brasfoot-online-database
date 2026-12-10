@@ -1,0 +1,13 @@
+name = "Sevilla FC"
+country = "ESP"
+level = 17
+reputation = 3
+colors = ["#F0F0F0", "#D00020"]
+
+[stadium]
+name = "Estadio Ramón Sánchez-Pizjuán"
+capacity = 43883
+
+[coach]
+name = "Luis García"
+country = "ESP"

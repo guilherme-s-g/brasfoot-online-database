@@ -1,0 +1,13 @@
+name = "Newcastle Jets"
+country = "AUS"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "McDonald Jones Stadium"
+capacity = 33000
+
+[coach]
+name = "Mark Milligan"
+country = "AUS"

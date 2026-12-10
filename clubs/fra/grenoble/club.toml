@@ -1,0 +1,13 @@
+name = "Grenoble"
+country = "FRA"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#0050A0"]
+
+[stadium]
+name = "Stade des Alpes"
+capacity = 20068
+
+[coach]
+name = "Olivier Frapolli"
+country = "FRA"

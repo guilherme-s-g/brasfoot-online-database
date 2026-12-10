@@ -1,0 +1,13 @@
+name = "Gimcheon Sangmu"
+country = "KOR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gimcheon Stadium"
+capacity = 25000
+
+[coach]
+name = "Ju Seung-jin"
+country = "KOR"

@@ -1,0 +1,13 @@
+name = "Motor Lublin"
+country = "POL"
+level = 10
+reputation = 2
+colors = ["#304090", "#FFFFFF"]
+
+[stadium]
+name = "Motor Lublin Arena"
+capacity = 15247
+
+[coach]
+name = "Mariusz Misiura"
+country = "POL"

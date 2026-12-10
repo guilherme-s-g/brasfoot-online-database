@@ -1,0 +1,13 @@
+name = "St Patrick's Athletic FC"
+country = "IRL"
+level = 8
+reputation = 2
+colors = ["#C0C0C0", "#000000"]
+
+[stadium]
+name = "Richmond Park"
+capacity = 5500
+
+[coach]
+name = "Stephen Kenny"
+country = "IRL"

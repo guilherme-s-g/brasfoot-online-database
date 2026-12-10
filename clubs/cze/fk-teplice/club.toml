@@ -1,0 +1,13 @@
+name = "FK Teplice"
+country = "CZE"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Na Stínadlech"
+capacity = 17078
+
+[coach]
+name = "Zdenko Frťala"
+country = "SVK"

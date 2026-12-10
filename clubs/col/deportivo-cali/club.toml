@@ -1,0 +1,13 @@
+name = "Deportivo Cali"
+country = "COL"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#008040"]
+
+[stadium]
+name = "Deportivo Cali"
+capacity = 42000
+
+[coach]
+name = "Rafael Dudamel"
+country = "VEN"

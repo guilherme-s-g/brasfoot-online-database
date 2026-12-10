@@ -1,0 +1,13 @@
+name = "SSV Jahn Regensburg"
+country = "GER"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#E00000"]
+
+[stadium]
+name = "Jahnstadion Regensburg"
+capacity = 15210
+
+[coach]
+name = "Sascha Hildmann"
+country = "GER"

@@ -1,0 +1,13 @@
+name = "Gamba Osaka"
+country = "JPN"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#003080"]
+
+[stadium]
+name = "Panasonic Stadium Suita"
+capacity = 39694
+
+[coach]
+name = "Tomokazu Myojin"
+country = "JPN"

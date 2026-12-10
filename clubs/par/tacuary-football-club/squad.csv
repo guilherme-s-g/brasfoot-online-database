@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Héctor Espínola,GK,R,24,PAR,5,true,false,false,penalty-saving,reflexes
+Aldo Bareiro,GK,R,31,PAR,7,false,false,false,penalty-saving,reflexes
+Diego Huesca,GK,R,24,PAR,5,false,false,false,reflexes,positioning
+Alexis Fernández,CB,R,24,PAR,7,true,false,false,tackling,marking
+Victor Ferraz,CB,R,38,BRA,4,false,false,false,tackling,pace
+Edgar Benítez,CB,R,21,PAR,4,false,false,false,positioning,reflexes
+Marcos Cáceres,CB,R,24,PAR,8,true,false,false,tackling,pace
+Luis Cabral,FB,L,43,PAR,5,true,false,false,marking,pace
+Rodney Pedrozo,FB,R,33,PAR,6,true,false,false,pace,tackling
+Helerson,FB,R,29,BRA,5,false,false,false,tackling,marking
+Marcelo Paredes,MF,R,34,PAR,4,true,false,false,tackling,passing
+Ronal Domínguez,MF,R,34,PAR,5,true,false,false,marking,passing
+Derlis Rodríguez,MF,L,30,PAR,6,true,false,false,stamina,pace
+Óscar Ruiz,MF,R,35,PAR,9,true,false,false,marking,stamina
+Nelson Acevedo,MF,R,38,ARG,3,false,false,false,finishing,playmaking
+Matías Verdún,MF,R,24,PAR,7,false,false,false,finishing,passing
+Lucas Romero,MF,R,24,PAR,5,false,false,false,tackling,finishing
+Jorge González,MF,R,38,PAR,6,false,false,false,stamina,heading
+Gustavo Medina,MF,R,24,PAR,5,false,false,false,tackling,finishing
+José Verdún,FW,R,35,PAR,4,true,false,false,playmaking,finishing
+Nicolás Morínigo,FW,R,24,PAR,8,false,false,false,finishing,heading
+Osmar Colmán,FW,R,24,PAR,8,false,false,false,dribbling,finishing
+Mario Otazú,FW,R,24,PAR,7,false,false,false,pace,dribbling
+Martín Núñez,FW,L,26,PAR,6,false,false,false,dribbling,playmaking
+Orlando Berrío,FW,R,35,COL,4,false,false,false,finishing,heading
+Darío Lezcano,FW,R,36,PAR,6,false,false,false,pace,finishing

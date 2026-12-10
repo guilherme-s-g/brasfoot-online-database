@@ -1,0 +1,13 @@
+name = "IF Elfsborg"
+country = "SWE"
+level = 12
+reputation = 2
+colors = ["#101010", "#F0D000"]
+
+[stadium]
+name = "Borås Arena"
+capacity = 16200
+
+[coach]
+name = "Björn Hamberg"
+country = "SWE"

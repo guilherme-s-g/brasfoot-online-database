@@ -1,0 +1,13 @@
+name = "KRC Genk"
+country = "BEL"
+level = 16
+reputation = 3
+colors = ["#F0F0F0", "#004090"]
+
+[stadium]
+name = "Cegeka Arena"
+capacity = 24956
+
+[coach]
+name = "Timmy Simons"
+country = "BEL"

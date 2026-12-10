@@ -1,0 +1,13 @@
+name = "Famalicão"
+country = "POR"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Estádio Municipal de Famalicão"
+capacity = 5186
+
+[coach]
+name = "Ricardo"
+country = "CPV"

@@ -1,0 +1,13 @@
+name = "Mineros de Guayana"
+country = "VEN"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "CTE Cachamay"
+capacity = 41600
+
+[coach]
+name = "Jesús Hernández"
+country = "VEN"

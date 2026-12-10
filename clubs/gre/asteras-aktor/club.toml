@@ -1,0 +1,13 @@
+name = "Asteras Aktor"
+country = "GRE"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Theodoros Kolokotronis Stadium"
+capacity = 7423
+
+[coach]
+name = "Gonçalo Feio"
+country = "POR"

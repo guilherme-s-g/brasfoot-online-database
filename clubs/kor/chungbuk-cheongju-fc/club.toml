@@ -1,0 +1,13 @@
+name = "Chungbuk Cheongju FC"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cheongju Sports Complex"
+capacity = 16280
+
+[coach]
+name = "Rui Quinta"
+country = "POR"

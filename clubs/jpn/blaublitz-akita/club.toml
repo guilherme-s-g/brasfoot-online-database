@@ -1,0 +1,13 @@
+name = "Blaublitz Akita"
+country = "JPN"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#0060B0"]
+
+[stadium]
+name = "Soyu Stadium"
+capacity = 18560
+
+[coach]
+name = "Ken Yoshida"
+country = "JPN"

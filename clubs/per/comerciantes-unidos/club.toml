@@ -1,0 +1,13 @@
+name = "Comerciantes Unidos"
+country = "PER"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Juan Maldonado Gamarra"
+capacity = 13680
+
+[coach]
+name = "Claudio Biaggio"
+country = "ARG"

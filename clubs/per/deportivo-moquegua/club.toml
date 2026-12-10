@@ -1,0 +1,13 @@
+name = "Deportivo Moquegua"
+country = "PER"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "25 de Noviembre"
+capacity = 21073
+
+[coach]
+name = "José Soto"
+country = "PER"

@@ -1,0 +1,13 @@
+name = "Gualberto Villarroel San José"
+country = "BOL"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Jesús Bermúdez"
+capacity = 33000
+
+[coach]
+name = "Julio César Baldivieso"
+country = "BOL"

@@ -1,0 +1,13 @@
+name = "Unión La Calera"
+country = "CHI"
+level = 16
+reputation = 1
+colors = ["#cc3300", "#ffffff"]
+
+[stadium]
+name = "Nicolás Chahuán Nazar"
+capacity = 8353
+
+[coach]
+name = "John Armijo"
+country = "CHI"

@@ -1,0 +1,13 @@
+name = "Khor Fakkan SSC"
+country = "UAE"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#007020"]
+
+[stadium]
+name = "Saqr bin Mohammed Al Qasimi Stadium"
+capacity = 20000
+
+[coach]
+name = "Abdelmajeed Al-Zarooni"
+country = "UAE"

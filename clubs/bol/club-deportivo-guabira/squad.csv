@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Manuel Ferrel,GK,R,25,BOL,5,false,false,false,positioning,penalty-saving
+Jorge Araúz,GK,R,31,BOL,6,false,false,false,positioning,penalty-saving
+Roger Coronado,GK,R,24,BOL,6,false,false,false,reflexes,positioning
+Gastón Gómez,GK,R,30,ARG,4,true,false,false,reflexes,positioning
+Andrés Moreno,CB,L,24,BOL,7,true,false,false,passing,marking
+Milciades Portillo,CB,R,35,PAR,6,false,false,false,heading,passing
+Sergio Gil,FB,L,30,BOL,2,true,false,false,stamina,pace
+Jorge Flores,FB,R,33,BOL,7,true,false,false,tackling,pace
+David Robles,FB,R,35,PAR,4,false,false,false,heading,marking
+Rafael Corrales,FB,R,22,BOL,5,false,false,false,marking,stamina
+Ramiro Cristóbal,MF,R,30,URU,6,true,false,false,dribbling,pace
+Carlos Añez,MF,R,32,BOL,6,false,false,false,heading,stamina
+Gustavo Peredo,MF,R,26,BOL,5,true,false,false,pace,dribbling
+Juan Parada,MF,R,30,BOL,8,true,false,false,pace,dribbling
+Rafinha,MF,R,35,BOL,4,false,false,false,dribbling,playmaking
+Milton Maciel,MF,R,27,PAR,6,true,false,false,finishing,playmaking
+Nicolas Masskooni,MF,L,23,ARG,4,false,false,false,marking,passing
+Asiel Paredes,MF,R,23,BOL,5,false,false,false,pace,dribbling
+Thiago Chávez,MF,L,19,BOL,6,false,false,false,stamina,passing
+Marco Pinto,MF,R,24,BOL,3,false,false,false,dribbling,playmaking
+Thiago Ribeiro,MF,R,41,BRA,5,false,false,false,tackling,marking
+Roler Ferrufino,FW,R,26,BOL,5,true,false,false,finishing,dribbling
+Samuel Garzón,FW,R,28,BOL,5,true,false,false,pace,dribbling
+Denilso Fernandez,FW,R,25,BOL,7,false,false,false,heading,pace
+Dener Da Silva,FW,L,21,BOL,3,false,false,false,heading,stamina
+Pedro,FW,L,27,BRA,6,false,false,false,dribbling,pace

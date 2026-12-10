@@ -1,0 +1,13 @@
+name = "Wuhan Three Towns"
+country = "CHN"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Wuhan Sports Center Stadium"
+capacity = 56000
+
+[coach]
+name = "Deng Zhuoxiang"
+country = "CHN"

@@ -1,0 +1,13 @@
+name = "Spartak Varna"
+country = "BUL"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stadion Spartak"
+capacity = 8000
+
+[coach]
+name = "Daniel Morales"
+country = "BRA"

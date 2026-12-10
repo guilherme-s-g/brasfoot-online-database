@@ -1,0 +1,13 @@
+name = "SC Heerenveen"
+country = "NED"
+level = 11
+reputation = 2
+colors = ["#004090", "#F0F0F0"]
+
+[stadium]
+name = "Abe Lenstra Stadion"
+capacity = 26100
+
+[coach]
+name = "Robin Veldman"
+country = "NED"

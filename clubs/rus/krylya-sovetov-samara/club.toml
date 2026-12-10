@@ -1,0 +1,13 @@
+name = "Krylya Sovetov Samara"
+country = "RUS"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Solidarnost Samara Arena"
+capacity = 44918
+
+[coach]
+name = "Sergei Bulatov"
+country = "RUS"

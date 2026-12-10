@@ -1,0 +1,13 @@
+name = "FC Banik Ostrava"
+country = "CZE"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Městský stadion"
+capacity = 15081
+
+[coach]
+name = "Roman Skuhravý"
+country = "CZE"

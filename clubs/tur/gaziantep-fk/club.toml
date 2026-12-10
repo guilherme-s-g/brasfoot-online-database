@@ -1,0 +1,13 @@
+name = "Gaziantep FK"
+country = "TUR"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#101010"]
+
+[stadium]
+name = "Gaziantep Stadium"
+capacity = 30320
+
+[coach]
+name = "Orhan Ak"
+country = "TUR"

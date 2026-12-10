@@ -1,0 +1,13 @@
+name = "LNZ Cherkasy"
+country = "UKR"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cherkasy Arena"
+capacity = 10321
+
+[coach]
+name = "Vitaliy Ponomaryov"
+country = "UKR"

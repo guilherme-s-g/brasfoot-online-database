@@ -1,0 +1,13 @@
+name = "Fleetwood Town"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#D01020", "#F0F0F0"]
+
+[stadium]
+name = "Highbury Stadium"
+capacity = 5327
+
+[coach]
+name = "Matt Lawlor"
+country = "ENG"

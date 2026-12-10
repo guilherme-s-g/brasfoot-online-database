@@ -1,0 +1,13 @@
+name = "Tala'ea El Gaish"
+country = "EGY"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gehaz El Reyada Stadium"
+capacity = 20000
+
+[coach]
+name = "Gomaa Mashhour"
+country = "EGY"

@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Sebastian John,GK,R,24,DEN,5,true,false,false,rushing-out,penalty-saving
+Mark Jensen,GK,R,24,DEN,5,false,false,false,positioning,rushing-out
+Nicolai Christensen,GK,R,24,DEN,7,false,false,false,positioning,rushing-out
+Gastón Tellechea,CB,R,24,ARG,4,true,false,false,tackling,pace
+Robert Williams,CB,R,24,NOR,4,true,false,false,tackling,marking
+Daniel Johansen,FB,L,28,FRO,3,true,false,false,finishing,passing
+Odmar Færø,FB,R,37,FRO,6,true,false,false,heading,stamina
+Símun Kalsø,FB,R,24,FRO,9,false,false,false,tackling,pace
+Mansour Sinyan,MF,R,28,NOR,4,true,false,false,pace,stamina
+Deni Pavlovic,MF,R,33,SRB,2,true,false,false,heading,stamina
+Jákup Andreasen,MF,R,28,FRO,9,true,false,false,marking,finishing
+Hallur Hansson,MF,L,34,FRO,1,false,false,false,tackling,heading
+Patrik Johannesen,MF,R,31,FRO,8,false,false,false,tackling,heading
+René Joensen,MF,L,33,FRO,6,true,false,false,marking,passing
+Jóannes Danielsen,MF,R,29,FRO,3,false,false,false,marking,stamina
+Martín González,MF,R,24,ARG,5,false,false,false,passing,finishing
+Hampus Näsström,MF,R,32,SWE,5,false,false,false,marking,passing
+Oussama Ali,MF,R,24,NOR,7,false,false,false,tackling,finishing
+Mads Boe Mikkelsen,MF,R,27,FRO,5,false,false,false,dribbling,passing
+Árni Frederiksberg,FW,L,34,FRO,2,true,false,false,dribbling,finishing
+Páll Klettskarð,FW,R,36,FRO,6,false,false,false,finishing,heading
+Jonn Johannessen,FW,R,24,FRO,8,true,false,false,finishing,passing
+Filip Brattbakk,FW,R,26,NOR,4,false,false,false,finishing,stamina
+Erlend Hustad,FW,R,29,NOR,9,false,false,false,finishing,dribbling
+Gilli Rólantsson,FW,R,34,FRO,5,false,false,false,finishing,heading
+Dávid Reynheim,FW,R,24,FRO,9,false,false,false,dribbling,passing

@@ -1,0 +1,13 @@
+name = "Kocaelispor"
+country = "TUR"
+level = 13
+reputation = 3
+colors = ["#007040", "#FFFFFF"]
+
+[stadium]
+name = "Kocaeli Stadium"
+capacity = 34829
+
+[coach]
+name = "Selçuk İnan"
+country = "TUR"

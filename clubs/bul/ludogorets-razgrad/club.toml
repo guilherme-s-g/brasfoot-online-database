@@ -1,0 +1,13 @@
+name = "Ludogorets Razgrad"
+country = "BUL"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Huvepharma Arena"
+capacity = 10423
+
+[coach]
+name = "Igor Jovićević"
+country = "CRO"

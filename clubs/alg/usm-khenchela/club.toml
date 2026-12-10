@@ -1,0 +1,13 @@
+name = "USM Khenchela"
+country = "ALG"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Amar Hamam Stadium"
+capacity = 8000
+
+[coach]
+name = "Hocine Achiou"
+country = "ALG"

@@ -1,0 +1,13 @@
+name = "TSG 1899 Hoffenheim II"
+country = "GER"
+level = 6
+reputation = 1
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Dietmar-Hopp-Stadion"
+capacity = 6350
+
+[coach]
+name = "Stefan Kleineheismann"
+country = "GER"

@@ -1,0 +1,13 @@
+name = "Marítimo La Guaira"
+country = "VEN"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Complejo Camurí Chico"
+capacity = 2500
+
+[coach]
+name = "Juvencio Betancourt"
+country = "VEN"

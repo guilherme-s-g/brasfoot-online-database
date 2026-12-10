@@ -1,0 +1,13 @@
+name = "Lens"
+country = "FRA"
+level = 16
+reputation = 3
+colors = ["#F0F000", "#F01010"]
+
+[stadium]
+name = "Stade Bollaert-Delelis"
+capacity = 38223
+
+[coach]
+name = "Didier Digard"
+country = "FRA"

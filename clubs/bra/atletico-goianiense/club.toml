@@ -1,0 +1,15 @@
+name = "Atlético Goianiense"
+country = "BRA"
+state = "GO"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+rivals = ["bra/goias"]
+
+[stadium]
+name = "Antônio Accioly"
+capacity = 12500
+
+[coach]
+name = "Roger Silva"
+country = "BRA"

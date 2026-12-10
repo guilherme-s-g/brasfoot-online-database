@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Johannes Kreidl,GK,L,30,AUT,7,true,false,false,penalty-saving,reflexes
+Hemmo Riihimäki,GK,R,23,FIN,7,false,false,false,positioning,penalty-saving
+Kasperi Silen,GK,R,24,FIN,7,false,false,false,positioning,rushing-out
+Saku Heiskanen,CB,R,25,FIN,5,true,false,false,tackling,marking
+Kasim Nuhu,CB,R,31,GHA,6,true,false,false,tackling,finishing
+Arttu Lötjönen,CB,R,22,FIN,4,false,false,false,tackling,pace
+Bob Nii Armah,CB,R,22,GHA,4,false,false,false,tackling,stamina
+Clinton Antwi,CB,R,27,GHA,4,false,false,false,tackling,marking
+Brahima Magassa,CB,R,29,FRA,3,false,false,false,tackling,marking
+Akseli Puukko,CB,R,20,FIN,5,false,false,false,tackling,heading
+Taneli Hämäläinen,FB,L,25,FIN,1,true,false,false,heading,stamina
+Saku Savolainen,FB,R,30,FIN,7,true,false,false,marking,passing
+Jorginho,FB,R,28,POR,5,false,false,false,tackling,marking
+Rasmus Tikkanen,FB,R,19,FIN,7,false,false,false,marking,pace
+Jerry Voutilainen,MF,R,31,FIN,10,true,false,false,marking,pace
+Petteri Pennanen,MF,L,36,FIN,3,true,false,false,passing,finishing
+Valentín Gasc,MF,R,24,ARG,8,true,false,false,marking,pace
+Niilo Kujasalo,MF,R,22,FIN,4,true,false,false,finishing,playmaking
+Samuel Pasanen,MF,R,20,FIN,5,false,false,false,playmaking,pace
+Ayman Aiki,MF,R,21,FRA,3,false,false,false,pace,dribbling
+Tommi Jyry,MF,R,27,FIN,9,false,false,false,marking,finishing
+Arttu Heinonen,MF,R,27,FIN,8,false,false,false,passing,finishing
+Eemil Tanninen,MF,R,19,FIN,9,false,false,false,playmaking,passing
+Saikou Touray,MF,R,26,GAM,9,false,false,false,finishing,passing
+Aaro Toivonen,MF,R,21,FIN,7,false,false,false,playmaking,dribbling
+Julius Eskesen,MF,R,27,DEN,5,false,false,false,tackling,heading
+Gustav Engvall,FW,R,30,SWE,5,true,false,false,pace,finishing
+Jaime Moreno,FW,R,31,NCA,6,true,false,false,finishing,stamina
+Calvin Kabuye,FW,R,23,UGA,4,false,false,false,pace,dribbling
+Piotr Parzyszek,FW,R,33,POL,8,false,false,false,finishing,heading
+Joslyn Luyeye-Lutumba,FW,R,24,FIN,7,false,false,false,finishing,heading

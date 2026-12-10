@@ -1,0 +1,13 @@
+name = "Guayaquil City FC"
+country = "ECU"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000010"]
+
+[stadium]
+name = "Christian Benítez"
+capacity = 10152
+
+[coach]
+name = "Pool Gavilánez"
+country = "ECU"

@@ -1,0 +1,13 @@
+name = "Spezia"
+country = "ITA"
+level = 10
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Stadio Alberto Picco"
+capacity = 11466
+
+[coach]
+name = "Marco Turati"
+country = "ITA"

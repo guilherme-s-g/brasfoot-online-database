@@ -1,0 +1,13 @@
+name = "Al-Wasl SC"
+country = "UAE"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Zabeel Stadium"
+capacity = 8439
+
+[coach]
+name = "Rui Vitória"
+country = "POR"

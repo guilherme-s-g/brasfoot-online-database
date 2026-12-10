@@ -1,0 +1,13 @@
+name = "Alverca"
+country = "POR"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Complexo Desportivo FC Alverca"
+capacity = 6932
+
+[coach]
+name = "Sérgio Ferreira"
+country = "POR"

@@ -1,0 +1,13 @@
+name = "MSV Duisburg"
+country = "GER"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#7080B0"]
+
+[stadium]
+name = "Schauinsland-Reisen-Arena"
+capacity = 31514
+
+[coach]
+name = "Dietmar Hirsch"
+country = "GER"

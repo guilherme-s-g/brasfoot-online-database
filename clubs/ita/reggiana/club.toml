@@ -1,0 +1,13 @@
+name = "Reggiana"
+country = "ITA"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#702020"]
+
+[stadium]
+name = "Mapei Stadium – Città del Tricolore"
+capacity = 21584
+
+[coach]
+name = "Attilio Tesser"
+country = "ITA"

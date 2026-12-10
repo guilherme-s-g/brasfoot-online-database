@@ -1,0 +1,13 @@
+name = "Club Sportivo 2 de Mayo"
+country = "PAR"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Río Parapití"
+capacity = 25000
+
+[coach]
+name = "Eduardo Ledesma"
+country = "PAR"

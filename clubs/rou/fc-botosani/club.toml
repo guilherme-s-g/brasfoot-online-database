@@ -1,0 +1,13 @@
+name = "FC Botoşani"
+country = "ROU"
+level = 10
+reputation = 2
+colors = ["#D02020", "#FFFFFF"]
+
+[stadium]
+name = "Municipal"
+capacity = 7782
+
+[coach]
+name = "Felip Ortiz"
+country = "ROU"

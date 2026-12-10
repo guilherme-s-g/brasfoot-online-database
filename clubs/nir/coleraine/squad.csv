@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ryan Schofield,GK,R,27,ENG,3,true,false,false,reflexes,positioning
+Lewis Webb,GK,R,24,WAL,6,false,false,false,reflexes,positioning
+Dylan Boyle,CB,R,24,NIR,8,true,false,false,tackling,pace
+Cameron Stewart,CB,R,24,NIR,3,true,false,false,marking,pace
+Kodi Lyons-Foster,CB,R,30,ENG,9,false,false,false,tackling,stamina
+Levi Ives,CB,R,29,NIR,4,false,false,false,tackling,pace
+Dean Jarvis,FB,L,34,NIR,9,true,false,false,marking,passing
+Lyndon Kane,FB,R,26,NIR,7,true,false,false,crossing,pace
+Aidan Wilson,FB,R,27,SCO,7,false,false,false,tackling,heading
+Conrad Hunt,FB,R,24,ENG,4,false,false,false,tackling,heading
+Will Patching,MF,R,28,ENG,4,true,false,false,playmaking,dribbling
+Connor Murray,MF,R,29,SCO,3,true,false,false,passing,finishing
+Mark Coyle,MF,R,29,IRL,3,true,false,false,marking,pace
+Jay Henderson,MF,R,24,SCO,4,true,false,false,finishing,passing
+Senan Devine,MF,R,24,NIR,4,false,false,false,playmaking,pace
+Rowan McDonald,MF,R,25,ENG,4,false,false,false,playmaking,passing
+Ben Wylie,MF,R,24,NIR,8,false,false,false,tackling,pace
+Oliver Devlin,MF,R,24,NIR,9,false,false,false,marking,stamina
+Ben Doherty,MF,L,29,NIR,8,false,false,false,playmaking,finishing
+Lewis McGregor,FW,R,24,SCO,3,true,false,false,finishing,dribbling
+Matthew Shevlin,FW,R,24,NIR,10,true,false,false,pace,finishing
+Joel Cooper,FW,L,30,NIR,5,false,false,false,finishing,passing
+Conor McMenamin,FW,R,31,NIR,7,false,false,false,dribbling,finishing
+James Akintunde,FW,R,30,ENG,6,false,false,false,dribbling,passing

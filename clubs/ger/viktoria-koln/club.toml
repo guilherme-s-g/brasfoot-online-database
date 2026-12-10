@@ -1,0 +1,13 @@
+name = "Viktoria Köln"
+country = "GER"
+level = 9
+reputation = 2
+colors = ["#101010", "#F0F0F0"]
+
+[stadium]
+name = "Sportpark Höhenberg"
+capacity = 8343
+
+[coach]
+name = "Marian Wilhelm"
+country = "GER"

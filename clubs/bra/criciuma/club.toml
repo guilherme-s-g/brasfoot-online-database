@@ -1,0 +1,14 @@
+name = "Criciúma"
+country = "BRA"
+state = "SC"
+level = 12
+reputation = 2
+colors = ["#F0D030", "#000000"]
+
+[stadium]
+name = "Heriberto Hülse"
+capacity = 19225
+
+[coach]
+name = "Umberto Louzer"
+country = "BRA"

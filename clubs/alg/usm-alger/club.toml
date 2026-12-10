@@ -1,0 +1,13 @@
+name = "USM Alger"
+country = "ALG"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stade du 5 Juillet"
+capacity = 64000
+
+[coach]
+name = "Lamine N'Diaye"
+country = "SEN"

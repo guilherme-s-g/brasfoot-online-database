@@ -1,0 +1,13 @@
+name = "Nice"
+country = "FRA"
+level = 18
+reputation = 4
+colors = ["#B09050", "#201020"]
+
+[stadium]
+name = "Allianz Riviera"
+capacity = 36178
+
+[coach]
+name = "Olivier Pantaloni"
+country = "FRA"

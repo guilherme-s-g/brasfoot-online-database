@@ -1,0 +1,13 @@
+name = "SV Elversberg"
+country = "GER"
+level = 16
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Waldstadion an der Kaiserlinde"
+capacity = 10000
+
+[coach]
+name = "Vincent Wagner"
+country = "GER"

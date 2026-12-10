@@ -1,0 +1,13 @@
+name = "Nancy"
+country = "FRA"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#F01000"]
+
+[stadium]
+name = "Stade Marcel Picot"
+capacity = 20087
+
+[coach]
+name = "Oswald Tanchot"
+country = "FRA"

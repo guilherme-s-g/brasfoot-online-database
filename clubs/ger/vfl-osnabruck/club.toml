@@ -1,0 +1,13 @@
+name = "VfL Osnabrück"
+country = "GER"
+level = 11
+reputation = 2
+colors = ["#502080", "#F0F0F0"]
+
+[stadium]
+name = "Stadion an der Bremer Brücke"
+capacity = 15741
+
+[coach]
+name = "Timo Schultz"
+country = "GER"

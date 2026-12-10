@@ -1,0 +1,13 @@
+name = "JS Kabylie"
+country = "ALG"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Hocine Aït Ahmed Stadium"
+capacity = 50766
+
+[coach]
+name = "Karim Belhocine"
+country = "ALG"

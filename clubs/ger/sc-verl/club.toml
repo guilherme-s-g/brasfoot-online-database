@@ -1,0 +1,13 @@
+name = "SC Verl"
+country = "GER"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Sportclub Arena"
+capacity = 5207
+
+[coach]
+name = "Orest Shala"
+country = "KVX"

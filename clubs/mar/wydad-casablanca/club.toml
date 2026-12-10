@@ -1,0 +1,13 @@
+name = "Wydad Casablanca"
+country = "MAR"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Mohammed V Stadium"
+capacity = 45891
+
+[coach]
+name = "Nasreddine Nabi"
+country = "TUN"

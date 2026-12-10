@@ -1,0 +1,13 @@
+name = "Tegevajaro Miyazaki"
+country = "JPN"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#303060"]
+
+[stadium]
+name = "Ichigo Miyazaki Shintomi Football Stadium"
+capacity = 5354
+
+[coach]
+name = "Yuji Okuma"
+country = "JPN"

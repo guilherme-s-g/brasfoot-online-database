@@ -1,0 +1,13 @@
+name = "SC Braga"
+country = "POR"
+level = 20
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Estádio Municipal de Braga"
+capacity = 30286
+
+[coach]
+name = "Franclim Carvalho"
+country = "POR"

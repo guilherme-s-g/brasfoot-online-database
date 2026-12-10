@@ -1,0 +1,13 @@
+name = "CSKA 1948"
+country = "BUL"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Bistritsa"
+capacity = 3000
+
+[coach]
+name = "Ognyan Mladenov"
+country = "BUL"

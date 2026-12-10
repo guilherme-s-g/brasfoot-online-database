@@ -1,0 +1,13 @@
+name = "Resistencia Sport Club"
+country = "PAR"
+level = 7
+reputation = 1
+colors = ["#0070C0", "#FFFFFF"]
+
+[stadium]
+name = "Estadio Tomás Beggan Correa"
+capacity = 3500
+
+[coach]
+name = "José Rodríguez"
+country = "PAR"

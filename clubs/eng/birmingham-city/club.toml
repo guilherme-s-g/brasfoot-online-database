@@ -1,0 +1,13 @@
+name = "Birmingham City"
+country = "ENG"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#103080"]
+
+[stadium]
+name = "St Andrew's"
+capacity = 29409
+
+[coach]
+name = "Chris Davies"
+country = "WAL"

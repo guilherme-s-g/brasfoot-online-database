@@ -1,0 +1,13 @@
+name = "SK Slavia Prague"
+country = "CZE"
+level = 19
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Fortuna Arena"
+capacity = 19370
+
+[coach]
+name = "Jindřich Trpišovský"
+country = "CZE"

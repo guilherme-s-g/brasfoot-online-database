@@ -1,0 +1,13 @@
+name = "Angers"
+country = "FRA"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stade Raymond Kopa"
+capacity = 19800
+
+[coach]
+name = "Stéphane Gilli"
+country = "FRA"

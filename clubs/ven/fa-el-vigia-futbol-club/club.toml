@@ -1,0 +1,13 @@
+name = "FA El Vigía Fútbol Club"
+country = "VEN"
+level = 6
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ramón Hernández"
+capacity = 12785
+
+[coach]
+name = "Gustavo Romanello"
+country = "VEN"

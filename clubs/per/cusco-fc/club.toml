@@ -1,0 +1,13 @@
+name = "Cusco FC"
+country = "PER"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Garcilaso"
+capacity = 45056
+
+[coach]
+name = "Javier Rabanal"
+country = "ESP"

@@ -1,0 +1,13 @@
+name = "Mumbai City FC"
+country = "IND"
+level = 7
+reputation = 1
+colors = ["#F0F0F0", "#000040"]
+
+[stadium]
+name = "Mumbai Football Arena"
+capacity = 7000
+
+[coach]
+name = "Ashvir Singh Johal"
+country = "ENG"

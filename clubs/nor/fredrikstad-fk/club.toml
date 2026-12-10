@@ -1,0 +1,13 @@
+name = "Fredrikstad FK"
+country = "NOR"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#D02020"]
+
+[stadium]
+name = "Fredrikstad Stadion"
+capacity = 12565
+
+[coach]
+name = "Casper Røjkjær"
+country = "DEN"

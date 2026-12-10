@@ -1,0 +1,13 @@
+name = "CA Rentistas"
+country = "URU"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#F00000"]
+
+[stadium]
+name = "Estadio Complejo Rentistas"
+capacity = 6500
+
+[coach]
+name = "Rodolfo Neme"
+country = "URU"

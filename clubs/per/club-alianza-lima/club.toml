@@ -1,0 +1,13 @@
+name = "Club Alianza Lima"
+country = "PER"
+level = 12
+reputation = 2
+colors = ["#C0C0C0", "#000050"]
+
+[stadium]
+name = "Alejandro Villanueva"
+capacity = 35938
+
+[coach]
+name = "Pablo Guede"
+country = "ARG"

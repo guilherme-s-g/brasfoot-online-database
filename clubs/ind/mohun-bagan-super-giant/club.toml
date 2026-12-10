@@ -1,0 +1,13 @@
+name = "Mohun Bagan Super Giant"
+country = "IND"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#B00000"]
+
+[stadium]
+name = "Vivekananda Yuba Bharati Krirangan"
+capacity = 68000
+
+[coach]
+name = "Panagiotis Dilmperis"
+country = "GRE"

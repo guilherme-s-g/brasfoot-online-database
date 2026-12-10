@@ -1,0 +1,13 @@
+name = "Bristol Rovers"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Memorial Stadium"
+capacity = 12500
+
+[coach]
+name = "Joel Harrison"
+country = "BRA"

@@ -1,0 +1,13 @@
+name = "Sportivo Luqueño"
+country = "PAR"
+level = 11
+reputation = 2
+colors = ["#6060A0", "#FFFFFF"]
+
+[stadium]
+name = "Luis Salinas Tanasio"
+capacity = 10000
+
+[coach]
+name = "Hernán Rodrigo López"
+country = "URU"

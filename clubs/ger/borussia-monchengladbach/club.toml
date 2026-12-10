@@ -1,0 +1,13 @@
+name = "Borussia Mönchengladbach"
+country = "GER"
+level = 17
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Borussia-Park"
+capacity = 54057
+
+[coach]
+name = "Alexander Blessin"
+country = "GER"

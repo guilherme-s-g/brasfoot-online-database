@@ -1,0 +1,13 @@
+name = "Blackpool FC"
+country = "ENG"
+level = 11
+reputation = 2
+colors = ["#202020", "#FFFFFF"]
+
+[stadium]
+name = "Bloomfield Road"
+capacity = 16500
+
+[coach]
+name = "Travis Binnion"
+country = "IRL"

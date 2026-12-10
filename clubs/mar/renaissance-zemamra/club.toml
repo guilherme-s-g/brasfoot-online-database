@@ -1,0 +1,13 @@
+name = "Renaissance Zemamra"
+country = "MAR"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#005080"]
+
+[stadium]
+name = "Ahmed Choukri Stadium"
+capacity = 2500
+
+[coach]
+name = "Youssef Anis"
+country = "MAR"

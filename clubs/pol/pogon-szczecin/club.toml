@@ -1,0 +1,13 @@
+name = "Pogon Szczecin"
+country = "POL"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Florian Krygier Stadium"
+capacity = 21163
+
+[coach]
+name = "Óscar García"
+country = "ESP"

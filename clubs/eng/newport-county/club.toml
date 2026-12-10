@@ -1,0 +1,13 @@
+name = "Newport County"
+country = "ENG"
+level = 6
+reputation = 1
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Rodney Parade"
+capacity = 7850
+
+[coach]
+name = "Hayden Mullins"
+country = "ENG"

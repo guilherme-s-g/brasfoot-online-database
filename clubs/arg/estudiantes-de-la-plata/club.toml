@@ -1,0 +1,13 @@
+name = "Estudiantes de La Plata"
+country = "ARG"
+level = 16
+reputation = 3
+colors = ["#D00000", "#F0F0F0"]
+
+[stadium]
+name = "Jorge Luis Hirschi"
+capacity = 30000
+
+[coach]
+name = "Alexander Medina"
+country = "URU"

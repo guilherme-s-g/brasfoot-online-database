@@ -1,0 +1,13 @@
+name = "Deportivo Riestra"
+country = "ARG"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Guillermo Laza"
+capacity = 3000
+
+[coach]
+name = "Gustavo Benítez"
+country = "ARG"

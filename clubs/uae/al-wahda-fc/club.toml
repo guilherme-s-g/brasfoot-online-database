@@ -1,0 +1,13 @@
+name = "Al-Wahda FC"
+country = "UAE"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Al Nahyan Stadium"
+capacity = 15894
+
+[coach]
+name = "Péricles Chamusca"
+country = "BRA"

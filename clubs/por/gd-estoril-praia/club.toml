@@ -1,0 +1,13 @@
+name = "GD Estoril Praia"
+country = "POR"
+level = 14
+reputation = 3
+colors = ["#2050A0", "#F0F020"]
+
+[stadium]
+name = "Estádio António Coimbra da Mota"
+capacity = 5094
+
+[coach]
+name = "João Gião"
+country = "POR"

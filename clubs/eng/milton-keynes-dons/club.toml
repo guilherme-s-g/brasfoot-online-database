@@ -1,0 +1,13 @@
+name = "Milton Keynes Dons"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stadium MK"
+capacity = 30500
+
+[coach]
+name = "Paul Warne"
+country = "ENG"

@@ -1,0 +1,13 @@
+name = "Huracán"
+country = "ARG"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Tomás Adolfo Ducó"
+capacity = 48314
+
+[coach]
+name = "Diego Martínez"
+country = "ARG"

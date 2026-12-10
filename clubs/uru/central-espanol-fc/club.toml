@@ -1,0 +1,13 @@
+name = "Central Español FC"
+country = "URU"
+level = 8
+reputation = 2
+colors = ["#E02030", "#000030"]
+
+[stadium]
+name = "Parque Palermo"
+capacity = 6500
+
+[coach]
+name = "Pablo de Ambrosio"
+country = "URU"

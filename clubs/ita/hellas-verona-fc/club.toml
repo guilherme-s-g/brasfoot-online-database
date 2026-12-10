@@ -1,0 +1,13 @@
+name = "Hellas Verona FC"
+country = "ITA"
+level = 14
+reputation = 3
+colors = ["#F0D020", "#000000"]
+
+[stadium]
+name = "Stadio Marcantonio Bentegodi"
+capacity = 39211
+
+[coach]
+name = "Marco Baroni"
+country = "ITA"

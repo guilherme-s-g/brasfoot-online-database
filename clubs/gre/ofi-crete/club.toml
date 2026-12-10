@@ -1,0 +1,13 @@
+name = "OFI Crete"
+country = "GRE"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Pankritio Stadium"
+capacity = 26240
+
+[coach]
+name = "Christos Kontis"
+country = "GRE"

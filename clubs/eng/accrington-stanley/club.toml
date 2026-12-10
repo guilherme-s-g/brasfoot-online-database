@@ -1,0 +1,13 @@
+name = "Accrington Stanley"
+country = "ENG"
+level = 5
+reputation = 1
+colors = ["#F0F0F0", "#B00000"]
+
+[stadium]
+name = "Crown Ground"
+capacity = 5450
+
+[coach]
+name = "John Doolan"
+country = "ENG"

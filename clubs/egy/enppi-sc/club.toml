@@ -1,0 +1,13 @@
+name = "Enppi SC"
+country = "EGY"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Petrosport Stadium"
+capacity = 16000
+
+[coach]
+name = "Mohamed Barakat"
+country = "EGY"

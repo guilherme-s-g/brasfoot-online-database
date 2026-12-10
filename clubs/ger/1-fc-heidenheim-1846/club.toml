@@ -1,0 +1,13 @@
+name = "1. FC Heidenheim 1846"
+country = "GER"
+level = 15
+reputation = 3
+colors = ["#F00010", "#FFFFFF"]
+
+[stadium]
+name = "Voith-Arena"
+capacity = 15000
+
+[coach]
+name = "Frank Schmidt"
+country = "GER"

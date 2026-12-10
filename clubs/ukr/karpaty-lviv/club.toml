@@ -1,0 +1,13 @@
+name = "Karpaty Lviv"
+country = "UKR"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ukraina Stadium, Lviv"
+capacity = 28051
+
+[coach]
+name = "Fran Fernández"
+country = "ESP"

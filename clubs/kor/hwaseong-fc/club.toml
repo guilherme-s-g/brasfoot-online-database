@@ -1,0 +1,13 @@
+name = "Hwaseong FC"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Hwaseong Stadium"
+capacity = 35265
+
+[coach]
+name = "Cha Du-ri"
+country = "KOR"

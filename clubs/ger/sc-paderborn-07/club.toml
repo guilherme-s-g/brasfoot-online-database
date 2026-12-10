@@ -1,0 +1,13 @@
+name = "SC Paderborn 07"
+country = "GER"
+level = 16
+reputation = 2
+colors = ["#F0F0F0", "#0050A0"]
+
+[stadium]
+name = "Home Deluxe Arena"
+capacity = 15000
+
+[coach]
+name = "Ralf Kettemann"
+country = "GER"

@@ -1,0 +1,13 @@
+name = "Peterborough United"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#0060B0"]
+
+[stadium]
+name = "London Road Stadium"
+capacity = 13512
+
+[coach]
+name = "Robbie Savage"
+country = "WAL"

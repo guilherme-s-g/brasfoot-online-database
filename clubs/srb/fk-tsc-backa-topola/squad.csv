@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Nikola Simic,GK,R,30,SRB,6,true,false,false,reflexes,penalty-saving
+Nemanja Jorgic,GK,L,38,SRB,4,false,false,false,positioning,reflexes
+Nikola Bursać,GK,R,24,SRB,5,false,false,false,positioning,penalty-saving
+Andrija Milićević,GK,R,24,SRB,8,false,false,false,positioning,rushing-out
+Milos Satara,CB,R,31,BIH,4,true,false,false,heading,marking
+Vukasin Krstic,CB,R,24,SRB,6,true,false,false,heading,stamina
+Andreja Stojanović,CB,R,28,SRB,8,false,false,false,tackling,finishing
+Andrija Milašinović,CB,R,24,SRB,7,false,false,false,tackling,pace
+Stefan Jovanovic,FB,L,32,SRB,6,true,false,false,stamina,pace
+Aranđel Stojković,FB,R,31,SRB,8,false,false,false,marking,pace
+Dragan Tegeltija,FB,R,21,SRB,5,true,false,false,crossing,pace
+Milan Radin,MF,R,35,SRB,3,false,false,false,playmaking,finishing
+Stefan Mladenovic,MF,R,19,SRB,3,true,false,false,playmaking,passing
+Aleksandar Stancic,MF,R,20,SRB,6,true,false,false,dribbling,passing
+Mihajlo Milosavic,MF,R,23,SRB,5,true,false,false,marking,passing
+Stefan Tomovic,MF,L,18,SRB,6,false,false,false,finishing,playmaking
+Milos Soprenic,MF,R,19,SRB,4,false,false,false,playmaking,finishing
+Andrej Petrovic,MF,R,20,SRB,7,false,false,false,passing,stamina
+Sasa Jovanovic,FW,R,35,SRB,5,false,false,false,finishing,dribbling
+Bogdan Petrovic,FW,R,22,SRB,1,false,false,false,pace,finishing
+Andrej Todoroski,FW,L,27,MKD,5,true,false,false,dribbling,pace
+Vahid Gicić,FW,R,24,SRB,7,false,false,false,finishing,passing
+Prestige Mboungou,FW,R,26,CGO,3,true,false,false,dribbling,playmaking

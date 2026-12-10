@@ -1,0 +1,13 @@
+name = "Universidad Técnica de Cajamarca"
+country = "PER"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Héroes de San Ramón"
+capacity = 10485
+
+[coach]
+name = "Cristian Molins"
+country = "ARG"

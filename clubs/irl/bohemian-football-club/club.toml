@@ -1,0 +1,13 @@
+name = "Bohemian Football Club"
+country = "IRL"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Dalymount Park"
+capacity = 4500
+
+[coach]
+name = "Alan Reynolds"
+country = "IRL"

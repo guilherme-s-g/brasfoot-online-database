@@ -1,0 +1,13 @@
+name = "Blau-Weiß Linz"
+country = "AUT"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Hofmann Personal Stadion"
+capacity = 5595
+
+[coach]
+name = "Michael Köllner"
+country = "AUT"

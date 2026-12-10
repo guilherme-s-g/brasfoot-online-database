@@ -1,0 +1,13 @@
+name = "CS Constantine"
+country = "ALG"
+level = 11
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Chahid Hamlaoui Stadium"
+capacity = 22968
+
+[coach]
+name = "Amara Merouani"
+country = "ALG"

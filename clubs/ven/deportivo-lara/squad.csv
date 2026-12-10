@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jean Ambuila,GK,R,24,VEN,9,true,false,false,penalty-saving,reflexes
+Luis Curiel,GK,R,37,VEN,4,false,false,false,reflexes,positioning
+Diego Meleán,CB,R,24,VEN,8,true,false,false,tackling,marking
+Ignacio Anzola,CB,R,27,VEN,4,true,false,false,heading,tackling
+Víctor Sifontes,CB,L,33,VEN,1,false,false,false,marking,passing
+Cristopher Rodríguez,FB,L,24,VEN,7,true,false,false,heading,stamina
+Aarón Rodríguez,FB,L,23,VEN,7,false,false,false,passing,stamina
+Henri Pernía,FB,R,36,VEN,5,false,false,false,marking,tackling
+Rodney Chirinos,FB,R,31,VEN,7,true,false,false,stamina,crossing
+Bernaldo Manzano,MF,R,36,VEN,7,true,false,false,marking,passing
+Telasco Segovia,MF,L,24,VEN,5,true,false,false,stamina,pace
+Aristóteles Romero,MF,R,31,VEN,6,true,false,false,finishing,playmaking
+Darvis Rodríguez,MF,R,24,VEN,7,false,false,false,playmaking,pace
+Edgar Pérez,MF,R,24,VEN,5,false,false,false,playmaking,dribbling
+Lucas Martínez,MF,R,24,CHI,4,false,false,false,tackling,passing
+Jhamal Rodríguez,MF,R,28,PAN,9,false,false,false,passing,finishing
+Manuel Palma,MF,R,24,VEN,4,false,false,false,tackling,heading
+Bryan Castillo,FW,R,26,VEN,8,true,false,false,heading,pace
+Johan Arrieche,FW,R,36,VEN,6,false,false,false,heading,finishing
+Yanowsky Reyes,FW,R,24,VEN,8,false,false,false,finishing,passing

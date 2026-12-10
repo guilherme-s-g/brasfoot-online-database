@@ -1,0 +1,13 @@
+name = "Dynamo Puerto FC"
+country = "VEN"
+level = 7
+reputation = 1
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Francisco Massiani"
+capacity = 1000
+
+[coach]
+name = "Roger Caraballo"
+country = "VEN"

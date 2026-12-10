@@ -1,0 +1,13 @@
+name = "Servette FC"
+country = "SUI"
+level = 13
+reputation = 3
+colors = ["#602030", "#FFFFFF"]
+
+[stadium]
+name = "Stade de Genève"
+capacity = 30084
+
+[coach]
+name = "Jocelyn Gourvennec"
+country = "FRA"

@@ -1,0 +1,13 @@
+name = "Real Madrid"
+country = "ESP"
+level = 25
+reputation = 5
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Bernabéu"
+capacity = 83186
+
+[coach]
+name = "José Mourinho"
+country = "POR"

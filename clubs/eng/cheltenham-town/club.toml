@@ -1,0 +1,13 @@
+name = "Cheltenham Town"
+country = "ENG"
+level = 7
+reputation = 1
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Whaddon Road"
+capacity = 7066
+
+[coach]
+name = "Steve Cotterill"
+country = "ENG"

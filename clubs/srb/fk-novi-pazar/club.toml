@@ -1,0 +1,13 @@
+name = "FK Novi Pazar"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#003070"]
+
+[stadium]
+name = "Novi Pazar City Stadium"
+capacity = 10000
+
+[coach]
+name = "Nenad Lalatović"
+country = "SRB"

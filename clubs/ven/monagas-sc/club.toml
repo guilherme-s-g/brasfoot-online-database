@@ -1,0 +1,13 @@
+name = "Monagas SC"
+country = "VEN"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Monumental de Maturín"
+capacity = 51796
+
+[coach]
+name = "Daniel Velásquez"
+country = "VEN"

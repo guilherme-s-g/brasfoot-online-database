@@ -1,0 +1,13 @@
+name = "Ajax"
+country = "NED"
+level = 17
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Johan Cruyff Arena"
+capacity = 55865
+
+[coach]
+name = "Míchel"
+country = "ESP"

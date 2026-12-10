@@ -1,0 +1,14 @@
+name = "Boca Juniors"
+country = "ARG"
+level = 17
+reputation = 3
+colors = ["#104070", "#FFFFFF"]
+rivals = ["arg/river-plate"]
+
+[stadium]
+name = "La Bombonera"
+capacity = 54000
+
+[coach]
+name = "Rodolfo Arruabarrena"
+country = "ARG"

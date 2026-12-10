@@ -1,0 +1,13 @@
+name = "Independiente Medellín"
+country = "COL"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Atanasio Girardot"
+capacity = 44863
+
+[coach]
+name = "Luis Amaranto Perea"
+country = "COL"

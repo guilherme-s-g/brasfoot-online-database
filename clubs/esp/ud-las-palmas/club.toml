@@ -1,0 +1,13 @@
+name = "UD Las Palmas"
+country = "ESP"
+level = 14
+reputation = 3
+colors = ["#004090", "#C0B000"]
+
+[stadium]
+name = "Estadio Gran Canaria"
+capacity = 32392
+
+[coach]
+name = "Albert Sánchez"
+country = "ESP"

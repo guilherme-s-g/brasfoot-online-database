@@ -1,0 +1,13 @@
+name = "Akron Tolyatti"
+country = "RUS"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Kristall Stadium, Zhigulyovsk"
+capacity = 3065
+
+[coach]
+name = "Srđan Blagojević"
+country = "RUS"

@@ -1,0 +1,13 @@
+name = "Gwangju FC"
+country = "KOR"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#D00020"]
+
+[stadium]
+name = "Gwangju World Cup Stadium"
+capacity = 40245
+
+[coach]
+name = "Lee Jung-kyu"
+country = "KOR"

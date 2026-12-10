@@ -1,0 +1,14 @@
+name = "Vila Nova"
+country = "BRA"
+state = "GO"
+level = 15
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Onésio Brasileiro Alvarenga"
+capacity = 6500
+
+[coach]
+name = "Guto Ferreira"
+country = "BRA"

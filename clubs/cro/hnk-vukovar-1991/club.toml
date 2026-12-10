@@ -1,0 +1,13 @@
+name = "HNK Vukovar 1991"
+country = "CRO"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Borovo naselje, Stadion Gradski vrt"
+capacity = 6000
+
+[coach]
+name = "Kristijan Polovanec"
+country = "CRO"

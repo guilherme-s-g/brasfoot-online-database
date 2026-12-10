@@ -1,0 +1,13 @@
+name = "CA River Plate Montevideo"
+country = "URU"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Parque Federico Saroldi"
+capacity = 20000
+
+[coach]
+name = "Raúl Salazar"
+country = "URU"

@@ -1,0 +1,13 @@
+name = "FC Thun"
+country = "SUI"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#C00010"]
+
+[stadium]
+name = "Stockhorn Arena"
+capacity = 10000
+
+[coach]
+name = "Gian Luca Privitelli"
+country = "SUI"

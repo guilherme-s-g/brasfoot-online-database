@@ -1,0 +1,10 @@
+name: Pacote
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  pack:
+    uses: guilherme-s-g/brasfoot-online/.github/workflows/datapack.yml@main
+    permissions:
+      contents: write

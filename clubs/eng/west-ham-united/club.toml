@@ -1,0 +1,13 @@
+name = "West Ham United"
+country = "ENG"
+level = 16
+reputation = 4
+colors = ["#702030", "#20A0E0"]
+
+[stadium]
+name = "London Stadium"
+capacity = 62500
+
+[coach]
+name = "Scott Parker"
+country = "ENG"

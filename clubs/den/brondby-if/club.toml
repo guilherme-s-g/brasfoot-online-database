@@ -1,0 +1,13 @@
+name = "Brøndby IF"
+country = "DEN"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Brøndby Stadium"
+capacity = 28000
+
+[coach]
+name = "Thomas Nørgaard"
+country = "DEN"

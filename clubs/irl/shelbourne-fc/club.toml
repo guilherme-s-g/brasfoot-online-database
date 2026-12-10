@@ -1,0 +1,13 @@
+name = "Shelbourne FC"
+country = "IRL"
+level = 7
+reputation = 1
+colors = ["#C0C0C0", "#000000"]
+
+[stadium]
+name = "Tolka Park"
+capacity = 6450
+
+[coach]
+name = "John Russell"
+country = "IRL"

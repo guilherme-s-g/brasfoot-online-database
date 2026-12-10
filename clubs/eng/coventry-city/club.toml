@@ -1,0 +1,13 @@
+name = "Coventry City"
+country = "ENG"
+level = 17
+reputation = 3
+colors = ["#F0F0F0", "#808080"]
+
+[stadium]
+name = "Coventry Building Society Arena"
+capacity = 32609
+
+[coach]
+name = "Frank Lampard"
+country = "ENG"

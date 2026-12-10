@@ -1,0 +1,13 @@
+name = "Jamshedpur FC"
+country = "IND"
+level = 1
+reputation = 1
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "JRD Tata Sports Complex"
+capacity = 24424
+
+[coach]
+name = "Rei Barla"
+country = "BRA"

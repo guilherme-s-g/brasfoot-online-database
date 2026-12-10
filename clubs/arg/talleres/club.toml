@@ -1,0 +1,13 @@
+name = "Talleres"
+country = "ARG"
+level = 15
+reputation = 3
+colors = ["#002050", "#F0F0F0"]
+
+[stadium]
+name = "Mario Alberto Kempes"
+capacity = 57000
+
+[coach]
+name = "Omar De Felippe"
+country = "ARG"

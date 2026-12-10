@@ -1,0 +1,13 @@
+name = "Estudiantes de Mérida"
+country = "VEN"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000020"]
+
+[stadium]
+name = "Metropolitano de Mérida"
+capacity = 42200
+
+[coach]
+name = "Jesús Gómez"
+country = "VEN"

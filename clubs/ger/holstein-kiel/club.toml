@@ -1,0 +1,13 @@
+name = "Holstein Kiel"
+country = "GER"
+level = 13
+reputation = 3
+colors = ["#005090", "#F0F0F0"]
+
+[stadium]
+name = "Holstein-Stadion"
+capacity = 15034
+
+[coach]
+name = "Michél Kniat"
+country = "GER"

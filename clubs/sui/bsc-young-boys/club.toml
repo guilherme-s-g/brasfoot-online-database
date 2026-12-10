@@ -1,0 +1,13 @@
+name = "BSC Young Boys"
+country = "SUI"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Wankdorf Stadium"
+capacity = 32000
+
+[coach]
+name = "Gerardo Seoane"
+country = "SUI"

@@ -1,0 +1,13 @@
+name = "Yaracuyanos FC"
+country = "VEN"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Florentino Oropeza"
+capacity = 12000
+
+[coach]
+name = "Dayron Pérez"
+country = "VEN"

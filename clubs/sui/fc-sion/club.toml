@@ -1,0 +1,13 @@
+name = "FC Sion"
+country = "SUI"
+level = 11
+reputation = 2
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "Stade de Tourbillon"
+capacity = 14283
+
+[coach]
+name = "Didier Tholot"
+country = "FRA"

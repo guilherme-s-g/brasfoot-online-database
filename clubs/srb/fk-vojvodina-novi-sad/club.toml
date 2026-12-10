@@ -1,0 +1,13 @@
+name = "FK Vojvodina Novi Sad"
+country = "SRB"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Karađorđe Stadium"
+capacity = 14458
+
+[coach]
+name = "Marko Savić"
+country = "SRB"

@@ -1,0 +1,13 @@
+name = "FK TSC Backa Topola"
+country = "SRB"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "TSC Arena"
+capacity = 4500
+
+[coach]
+name = "Nenad Milijaš"
+country = "SRB"

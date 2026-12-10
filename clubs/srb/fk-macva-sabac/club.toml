@@ -1,0 +1,13 @@
+name = "FK Macva Sabac"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "FK Mačva Stadium"
+capacity = 5500
+
+[coach]
+name = "Nemanja Glušica"
+country = "SRB"

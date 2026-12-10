@@ -1,0 +1,13 @@
+name = "CFR Cluj"
+country = "ROU"
+level = 13
+reputation = 3
+colors = ["#A00020", "#FFFFFF"]
+
+[stadium]
+name = "Dr. Constantin Rădulescu"
+capacity = 22198
+
+[coach]
+name = "Marius Șumudică"
+country = "ROU"

@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Felipe,GK,R,42,BRA,5,true,false,false,penalty-saving,reflexes
+Raphaël Correia,GK,R,24,LUX,8,false,false,false,rushing-out,penalty-saving
+Hugo Wolf,GK,R,23,FRA,6,false,false,false,penalty-saving,reflexes
+Yrlès Kurzawa,CB,R,24,FRA,6,true,false,false,tackling,marking
+Kevin d'Anzico,CB,L,22,LUX,10,true,false,false,marking,finishing
+Juan Bedouret,CB,L,24,ARG,4,false,false,false,marking,pace
+Marco Grilo,CB,R,33,POR,6,false,false,false,tackling,stamina
+Fonseca Mendes,CB,R,24,ESP,3,false,false,false,tackling,pace
+Mhleli Mabuza,CB,R,24,RSA,9,false,false,false,tackling,pace
+João Ricciulli,FB,L,27,GNB,4,true,false,false,tackling,marking
+Geoffrey Franzoni,FB,R,32,FRA,5,true,false,false,crossing,marking
+Simão Melhôr,FB,R,24,POR,5,false,false,false,tackling,marking
+Tomazi,FB,R,24,BRA,5,false,false,false,heading,stamina
+Bruninho,MF,R,24,POR,8,true,false,false,marking,stamina
+Artur Abreu,MF,R,32,LUX,6,true,false,false,finishing,dribbling
+Marceu Delgado,MF,R,24,LUX,4,true,false,false,finishing,playmaking
+Rafa Pinto,MF,R,24,POR,4,true,false,false,playmaking,finishing
+Ludovic Rauch,MF,R,24,FRA,9,false,false,false,finishing,passing
+Sébastien Thill,MF,R,33,LUX,4,false,false,false,playmaking,finishing
+Tomas Barros,MF,R,24,LUX,8,false,false,false,tackling,heading
+Leandro Borges,MF,R,24,BRA,7,false,false,false,tackling,pace
+Boris Mfoumou,FW,R,24,CMR,5,true,false,false,finishing,passing
+Andreas Buch,FW,R,24,GER,4,true,false,false,finishing,pace
+Jude Sunday,FW,R,22,NGA,3,false,false,false,finishing,stamina
+Corentin Jean,FW,R,31,FRA,5,false,false,false,finishing,heading
+Elijah Benedict,FW,R,24,NGA,8,false,false,false,finishing,passing

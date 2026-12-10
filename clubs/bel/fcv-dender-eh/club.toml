@@ -1,0 +1,13 @@
+name = "FCV Dender EH"
+country = "BEL"
+level = 9
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Florent Beeckmanstadion,"
+capacity = 6429
+
+[coach]
+name = "Jonathan Alves"
+country = "BEL"

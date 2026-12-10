@@ -1,0 +1,13 @@
+name = "Waterford FC"
+country = "IRL"
+level = 5
+reputation = 1
+colors = ["#303060", "#FFFFFF"]
+
+[stadium]
+name = "RSC"
+capacity = 5160
+
+[coach]
+name = "Graham Coughlan"
+country = "IRL"

@@ -1,0 +1,13 @@
+name = "UTA Arad"
+country = "ROU"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Francisc von Neuman"
+capacity = 11500
+
+[coach]
+name = "Adrian Mihalcea"
+country = "ROU"

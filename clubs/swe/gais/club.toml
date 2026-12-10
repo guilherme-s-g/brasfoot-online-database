@@ -1,0 +1,13 @@
+name = "GAIS"
+country = "SWE"
+level = 9
+reputation = 2
+colors = ["#000000", "#007020"]
+
+[stadium]
+name = "Gamla Ullevi"
+capacity = 18454
+
+[coach]
+name = "Fredrik Holmberg"
+country = "SWE"

@@ -1,0 +1,13 @@
+name = "Seoul E-Land"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Mokdong Stadium"
+capacity = 15511
+
+[coach]
+name = "Kim Do-kyun"
+country = "KOR"

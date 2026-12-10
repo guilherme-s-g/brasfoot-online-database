@@ -1,0 +1,13 @@
+name = "Moreirense FC"
+country = "POR"
+level = 13
+reputation = 3
+colors = ["#E0C070", "#000000"]
+
+[stadium]
+name = "Estádio Comendador Joaquim de Almeida Freitas"
+capacity = 6150
+
+[coach]
+name = "Vasco Botelho da Costa"
+country = "POR"

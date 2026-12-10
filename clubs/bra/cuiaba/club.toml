@@ -1,0 +1,14 @@
+name = "Cuiabá"
+country = "BRA"
+state = "MT"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arena Pantanal"
+capacity = 44000
+
+[coach]
+name = "Eduardo Barros"
+country = "BRA"

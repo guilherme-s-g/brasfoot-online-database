@@ -1,0 +1,13 @@
+name = "Unión Española"
+country = "CHI"
+level = 14
+reputation = 2
+colors = ["#cc0000", "#ffffff"]
+
+[stadium]
+name = "Santa Laura-Universidad SEK"
+capacity = 19887
+
+[coach]
+name = "Miguel Ponce"
+country = "CHI"

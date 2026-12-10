@@ -1,0 +1,13 @@
+name = "Bukovyna Chernivtsi"
+country = "UKR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Bukovyna"
+capacity = 12076
+
+[coach]
+name = "Serhiy Shyshchenko"
+country = "UKR"

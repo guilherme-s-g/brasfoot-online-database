@@ -1,0 +1,13 @@
+name = "Blackburn Rovers"
+country = "ENG"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#008030"]
+
+[stadium]
+name = "Ewood Park"
+capacity = 31367
+
+[coach]
+name = "Mike Dodds"
+country = "ENG"

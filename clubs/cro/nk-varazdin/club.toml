@@ -1,0 +1,13 @@
+name = "NK Varazdin"
+country = "CRO"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Varteks"
+capacity = 8818
+
+[coach]
+name = "Nikola Šafarić"
+country = "CRO"

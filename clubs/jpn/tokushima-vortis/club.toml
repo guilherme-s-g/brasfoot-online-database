@@ -1,0 +1,13 @@
+name = "Tokushima Vortis"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000080"]
+
+[stadium]
+name = "Pocari Sweat Stadium"
+capacity = 17924
+
+[coach]
+name = "Takafumi Yoshimoto"
+country = "JPN"

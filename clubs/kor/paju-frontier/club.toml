@@ -1,0 +1,13 @@
+name = "Paju Frontier"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Paju Stadium"
+capacity = 23000
+
+[coach]
+name = "Gerard Nus"
+country = "ESP"

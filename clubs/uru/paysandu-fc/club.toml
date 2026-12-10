@@ -1,0 +1,13 @@
+name = "Paysandú FC"
+country = "URU"
+level = 8
+reputation = 2
+colors = ["#000090", "#FFFFFF"]
+
+[stadium]
+name = "Estadio Parque Artigas"
+capacity = 25000
+
+[coach]
+name = "Juan Silvera"
+country = "URU"

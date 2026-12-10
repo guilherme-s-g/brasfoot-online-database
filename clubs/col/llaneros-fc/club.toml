@@ -1,0 +1,13 @@
+name = "Llaneros FC"
+country = "COL"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Bello Horizonte – Rey Pelé"
+capacity = 15000
+
+[coach]
+name = "Wilmer Sandoval"
+country = "COL"

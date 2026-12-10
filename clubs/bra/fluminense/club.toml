@@ -1,0 +1,14 @@
+name = "Fluminense"
+country = "BRA"
+state = "RJ"
+level = 19
+reputation = 4
+colors = ["#600000", "#FFFFFF"]
+
+[stadium]
+name = "Maracanã"
+capacity = 78838
+
+[coach]
+name = "Marcão"
+country = "BRA"

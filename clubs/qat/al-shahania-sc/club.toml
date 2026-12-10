@@ -1,0 +1,13 @@
+name = "Al-Shahania SC"
+country = "QAT"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Grand Hamad Stadium"
+capacity = 13000
+
+[coach]
+name = "Younes Ali"
+country = "QAT"

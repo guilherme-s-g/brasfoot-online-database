@@ -1,0 +1,13 @@
+name = "Real Frontera SC"
+country = "VEN"
+level = 6
+reputation = 1
+colors = ["#F0F0F0", "#F02000"]
+
+[stadium]
+name = "Sede Deportiva Real Frontera"
+capacity = 2500
+
+[coach]
+name = "Ariel Guevara"
+country = "VEN"

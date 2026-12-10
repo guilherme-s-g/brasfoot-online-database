@@ -1,0 +1,13 @@
+name = "Grazer AK 1902"
+country = "AUT"
+level = 9
+reputation = 2
+colors = ["#C01010", "#F0F0F0"]
+
+[stadium]
+name = "Merkur-Arena"
+capacity = 16364
+
+[coach]
+name = "Gerald Scheiblehner"
+country = "AUT"

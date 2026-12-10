@@ -1,0 +1,13 @@
+name = "Macarthur FC"
+country = "AUS"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Campbelltown Sports Stadium"
+capacity = 17500
+
+[coach]
+name = "Sasa Ognenovski"
+country = "AUS"

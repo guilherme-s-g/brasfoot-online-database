@@ -1,0 +1,13 @@
+name = "Independiente del Valle"
+country = "ECU"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Banco Guayaquil"
+capacity = 12000
+
+[coach]
+name = "Joaquín Papa"
+country = "URU"

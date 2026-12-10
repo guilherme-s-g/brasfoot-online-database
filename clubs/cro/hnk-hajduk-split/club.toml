@@ -1,0 +1,13 @@
+name = "HNK Hajduk Split"
+country = "CRO"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Poljud"
+capacity = 33987
+
+[coach]
+name = "Gonzalo García"
+country = "URU"

@@ -1,0 +1,13 @@
+name = "CA Banfield"
+country = "ARG"
+level = 12
+reputation = 2
+colors = ["#007030", "#F0F0F0"]
+
+[stadium]
+name = "Florencio Sola"
+capacity = 21820
+
+[coach]
+name = "Pedro Troglio"
+country = "ARG"

@@ -1,0 +1,13 @@
+name = "Palermo FC"
+country = "ITA"
+level = 14
+reputation = 3
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Stadio Renzo Barbera"
+capacity = 36365
+
+[coach]
+name = "Filippo Inzaghi"
+country = "ITA"

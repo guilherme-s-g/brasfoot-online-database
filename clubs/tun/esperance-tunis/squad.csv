@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Amenallah Memmiche,GK,R,22,TUN,5,true,false,false,rushing-out,penalty-saving
+Montasser Essid,GK,R,24,TUN,8,false,false,false,rushing-out,penalty-saving
+Bechir Ben Saïd,GK,R,34,TUN,8,false,false,false,positioning,rushing-out
+Elies Araar,CB,R,24,TUN,7,true,false,false,tackling,marking
+Marouane Sahraoui,CB,R,30,TUN,6,true,false,false,tackling,pace
+Hamza Jelassi,CB,R,35,TUN,6,false,false,false,tackling,pace
+Nidhal Laifi,FB,L,24,TUN,5,true,false,false,tackling,stamina
+Mohamed Ben Ali,FB,R,31,TUN,3,true,false,false,marking,finishing
+Raed Chikhaoui,FB,R,22,TUN,6,false,false,false,tackling,pace
+Adem Alilet,FB,R,27,ALG,8,false,false,false,tackling,heading
+Hamza Rafia,MF,R,27,TUN,7,true,false,false,tackling,marking
+Mohamed Dräger,MF,R,30,TUN,4,true,false,false,playmaking,passing
+Khairi Meddaoui,MF,R,24,TUN,9,true,false,false,tackling,passing
+Khalil Guenichi,MF,R,24,TUN,6,true,false,false,finishing,passing
+Jesús Castillo,MF,R,25,PER,6,false,false,false,passing,marking
+Haytham Dhaou,MF,R,24,TUN,4,false,false,false,tackling,passing
+Moez Hadj Ali,MF,R,24,TUN,9,false,false,false,tackling,marking
+Mohamed Belhadj Mahmoud,MF,R,26,TUN,7,false,false,false,tackling,pace
+Abdramane Konaté,MF,R,24,CIV,8,false,false,false,marking,pace
+Chiheb Jebali,MF,R,24,TUN,6,false,false,false,tackling,finishing
+Arkem Taboubi,MF,R,24,TUN,5,false,false,false,tackling,marking
+Imad Faraj,FW,R,27,FRA,8,true,false,false,finishing,passing
+Florian Danho,FW,R,26,FRA,9,true,false,false,finishing,pace
+Youcef Belaïli,FW,R,34,ALG,5,false,false,false,finishing,heading
+Achref Jabri,FW,R,24,TUN,4,false,false,false,finishing,passing
+Namory Keita,FW,R,24,CIV,5,false,false,false,pace,dribbling
+Youssef Becha,FW,R,24,TUN,8,false,false,false,pace,dribbling
+Hazem Mastouri,FW,R,29,TUN,8,false,false,false,finishing,passing
+Maël Fernandez,FW,R,19,CMR,9,false,false,false,pace,dribbling

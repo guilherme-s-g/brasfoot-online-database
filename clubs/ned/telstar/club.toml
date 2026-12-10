@@ -1,0 +1,13 @@
+name = "Telstar"
+country = "NED"
+level = 9
+reputation = 2
+colors = ["#F00000", "#FFFFFF"]
+
+[stadium]
+name = "BUKO Stadion"
+capacity = 5338
+
+[coach]
+name = "Henk Brugge"
+country = "NED"

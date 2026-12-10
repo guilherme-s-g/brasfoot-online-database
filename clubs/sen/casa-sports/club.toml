@@ -1,0 +1,13 @@
+name = "Casa Sports"
+country = "SEN"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stade Aline Sitoe Diatta"
+capacity = 10000
+
+[coach]
+name = "Demba Ramata Ndiaye"
+country = "SEN"

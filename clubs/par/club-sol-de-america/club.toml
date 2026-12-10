@@ -1,0 +1,13 @@
+name = "Club Sol de América"
+country = "PAR"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Estadio Luis Alfonso Giagni"
+capacity = 11000
+
+[coach]
+name = "Ángel Martínez"
+country = "PAR"

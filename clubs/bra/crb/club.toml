@@ -1,0 +1,14 @@
+name = "CRB"
+country = "BRA"
+state = "AL"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rei Pelé"
+capacity = 17126
+
+[coach]
+name = "Fábio Matias"
+country = "BRA"

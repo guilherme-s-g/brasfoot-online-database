@@ -1,0 +1,13 @@
+name = "Grimsby Town"
+country = "ENG"
+level = 7
+reputation = 1
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Blundell Park"
+capacity = 9546
+
+[coach]
+name = "David Artell"
+country = "GIB"

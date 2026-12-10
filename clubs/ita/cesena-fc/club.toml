@@ -1,0 +1,13 @@
+name = "Cesena FC"
+country = "ITA"
+level = 12
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Stadio Dino Manuzzi"
+capacity = 20194
+
+[coach]
+name = "Alessandro Diamanti"
+country = "ITA"

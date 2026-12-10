@@ -1,0 +1,13 @@
+name = "Vissel Kobe"
+country = "JPN"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Noevir Stadium Kobe"
+capacity = 27974
+
+[coach]
+name = "Michael Skibbe"
+country = "GER"

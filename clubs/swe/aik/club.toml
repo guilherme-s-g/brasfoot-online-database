@@ -1,0 +1,13 @@
+name = "AIK"
+country = "SWE"
+level = 12
+reputation = 2
+colors = ["#102040", "#FFFFFF"]
+
+[stadium]
+name = "Nationalarenan"
+capacity = 50000
+
+[coach]
+name = "José Riveiro"
+country = "ESP"

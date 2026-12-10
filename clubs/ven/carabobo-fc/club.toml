@@ -1,0 +1,13 @@
+name = "Carabobo FC"
+country = "VEN"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#501000"]
+
+[stadium]
+name = "Misael Delgado"
+capacity = 10400
+
+[coach]
+name = "Daniel Farías"
+country = "VEN"

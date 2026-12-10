@@ -1,0 +1,13 @@
+name = "Hassania d'Agadir"
+country = "MAR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "El Bachir Stadium"
+capacity = 10000
+
+[coach]
+name = "Hilal Et-Tair"
+country = "MAR"

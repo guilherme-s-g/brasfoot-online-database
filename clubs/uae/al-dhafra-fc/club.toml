@@ -1,0 +1,13 @@
+name = "Al-Dhafra FC"
+country = "UAE"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Al Dhafra Stadium"
+capacity = 5020
+
+[coach]
+name = "Patrice Carteron"
+country = "FRA"

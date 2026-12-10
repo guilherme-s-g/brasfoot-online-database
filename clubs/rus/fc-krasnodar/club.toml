@@ -1,0 +1,13 @@
+name = "FC Krasnodar"
+country = "RUS"
+level = 20
+reputation = 4
+colors = ["#006030", "#FFFFFF"]
+
+[stadium]
+name = "Krasnodar Stadium"
+capacity = 35179
+
+[coach]
+name = "Murad Musayev"
+country = "RUS"

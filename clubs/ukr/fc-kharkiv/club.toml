@@ -1,0 +1,13 @@
+name = "FC Kharkiv"
+country = "UKR"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "OSC Metalist"
+capacity = 41307
+
+[coach]
+name = "Mladen Bartulović"
+country = "CRO"

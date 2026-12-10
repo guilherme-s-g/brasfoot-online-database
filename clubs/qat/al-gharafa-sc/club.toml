@@ -1,0 +1,13 @@
+name = "Al-Gharafa SC"
+country = "QAT"
+level = 13
+reputation = 3
+colors = ["#F0E000", "#000000"]
+
+[stadium]
+name = "Thani bin Jassim Stadium"
+capacity = 21872
+
+[coach]
+name = "Pedro Martins"
+country = "POR"

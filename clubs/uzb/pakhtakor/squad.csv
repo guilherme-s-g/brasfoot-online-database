@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vladimir Nazarov,GK,R,24,UZB,7,true,false,false,penalty-saving,reflexes
+Sanjar Kuvvatov,GK,R,36,UZB,6,false,false,false,penalty-saving,reflexes
+Zaid Tahseen,CB,R,25,IRQ,6,true,false,false,tackling,finishing
+Morteza Pouraliganji,CB,R,34,IRN,9,false,false,false,tackling,pace
+Dilshod Saitov,CB,R,27,UZB,8,true,false,false,tackling,stamina
+Dilshod Abdullaev,FB,L,24,UZB,6,true,false,false,tackling,heading
+Khojiakbar Alijonov,FB,R,29,UZB,9,true,false,false,crossing,pace
+Sherzod Nasrullaev,FB,R,28,UZB,3,false,false,false,tackling,stamina
+Mukhammadrasul Abdumazhidov,FB,R,24,UZB,5,false,false,false,marking,pace
+Ibrokhim Ibrokhimov,MF,R,24,UZB,5,true,false,false,playmaking,finishing
+Akmal Mozgovoy,MF,R,27,UZB,4,true,false,false,passing,finishing
+Abubakir Shukurullaev,MF,R,24,UZB,4,true,false,false,marking,pace
+Bashar Resan,MF,R,30,IRQ,5,true,false,false,tackling,pace
+Abdurauf Buriev,MF,R,24,UZB,5,false,false,false,tackling,finishing
+Sardor Sabirkhodjaev,MF,R,32,UZB,7,false,false,false,playmaking,finishing
+Khojimat Erkinov,FW,R,25,UZB,5,true,false,false,finishing,passing
+Rustam Turdimurodov,FW,R,22,UZB,7,true,false,false,finishing,dribbling
+Dostonbek Khamdamov,FW,R,30,UZB,8,false,false,false,finishing,stamina
+Aymen Hussein,FW,R,30,IRQ,5,false,false,false,finishing,pace
+Flamarion,FW,R,30,BRA,4,false,false,false,pace,dribbling
+Oybek Bozorov,FW,R,29,UZB,8,false,false,false,finishing,passing
+Stephen Chinedu,FW,R,26,UZB,7,false,false,false,finishing,heading

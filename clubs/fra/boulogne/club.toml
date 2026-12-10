@@ -1,0 +1,13 @@
+name = "Boulogne"
+country = "FRA"
+level = 7
+reputation = 1
+colors = ["#000000", "#E00010"]
+
+[stadium]
+name = "Stade de la Libération"
+capacity = 9534
+
+[coach]
+name = "Fabien Dagneaux"
+country = "FRA"

@@ -1,0 +1,13 @@
+name = "Livingston FC"
+country = "SCO"
+level = 6
+reputation = 2
+colors = ["#000000", "#F0F000"]
+
+[stadium]
+name = "Home of the Set Fare Arena"
+capacity = 9512
+
+[coach]
+name = "David Martindale"
+country = "SCO"

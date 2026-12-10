@@ -1,0 +1,13 @@
+name = "Alemannia Aachen"
+country = "GER"
+level = 9
+reputation = 2
+colors = ["#000000", "#706000"]
+
+[stadium]
+name = "Tivoli"
+capacity = 32960
+
+[coach]
+name = "Mersad Selimbegović"
+country = "BIH"

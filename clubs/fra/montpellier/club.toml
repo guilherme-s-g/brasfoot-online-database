@@ -1,0 +1,13 @@
+name = "Montpellier"
+country = "FRA"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#E06000"]
+
+[stadium]
+name = "Stade de la Mosson"
+capacity = 32900
+
+[coach]
+name = "Zoumana Camara"
+country = "FRA"

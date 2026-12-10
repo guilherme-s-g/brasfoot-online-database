@@ -1,0 +1,14 @@
+name = "Bragantino"
+country = "BRA"
+state = "SP"
+level = 18
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cícero de Souza Marques"
+capacity = 12000
+
+[coach]
+name = "Vagner Mancini"
+country = "BRA"

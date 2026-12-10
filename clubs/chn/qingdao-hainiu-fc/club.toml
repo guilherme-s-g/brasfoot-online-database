@@ -1,0 +1,13 @@
+name = "Qingdao Hainiu FC"
+country = "CHN"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#102050"]
+
+[stadium]
+name = "Qingdao Youth Football Stadium"
+capacity = 50000
+
+[coach]
+name = "Zheng Long"
+country = "CHN"

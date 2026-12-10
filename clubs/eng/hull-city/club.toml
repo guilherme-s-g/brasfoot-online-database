@@ -1,0 +1,13 @@
+name = "Hull City"
+country = "ENG"
+level = 17
+reputation = 3
+colors = ["#F08000", "#101020"]
+
+[stadium]
+name = "MKM Stadium"
+capacity = 24983
+
+[coach]
+name = "Sergej Jakirović"
+country = "BIH"

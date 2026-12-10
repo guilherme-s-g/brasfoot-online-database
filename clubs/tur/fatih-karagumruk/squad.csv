@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Marco Silvestri,GK,R,35,ITA,5,true,false,false,positioning,reflexes
+Batuhan Şen,GK,R,27,TUR,5,false,false,false,positioning,reflexes
+Berke Can Evli,GK,R,24,TUR,9,false,false,false,positioning,reflexes
+Atınç Nukan,CB,R,33,TUR,4,true,false,false,tackling,stamina
+Davide Biraschi,CB,R,32,ITA,6,true,false,false,tackling,pace
+Burhan Ersoy,CB,R,24,TUR,5,false,false,false,stamina,pace
+Muhammed Kadıoğlu,FB,L,24,TUR,5,true,false,false,tackling,heading
+Ramazan Civelek,FB,R,30,TUR,5,true,false,false,pace,marking
+Anıl Yiğit Çınar,FB,R,24,TUR,3,false,false,false,tackling,heading
+Çağtay Kurukalıp,FB,R,24,TUR,6,false,false,false,tackling,pace
+Emre Akbaba,MF,R,34,TUR,8,true,false,false,passing,pace
+Robin Yalçın,MF,R,32,GER,8,true,false,false,tackling,passing
+Barış Kalaycı,MF,R,21,TUR,4,true,false,false,playmaking,finishing
+Dorukhan Tokoz,MF,R,30,TUR,7,true,false,false,marking,stamina
+Marius Trésor Doh,MF,R,23,CIV,8,false,false,false,playmaking,passing
+Yaya Onogo,MF,R,24,CIV,7,false,false,false,finishing,playmaking
+Manolis Siopis,MF,R,32,GRE,8,false,false,false,marking,stamina
+Candan Başkale,MF,R,24,TUR,3,false,false,false,tackling,passing
+Muhammed Sarıkaya,MF,R,24,TUR,6,false,false,false,playmaking,dribbling
+Josh Esen,MF,R,24,WAL,3,false,false,false,playmaking,finishing
+Cenk Tosun,FW,R,35,TUR,4,false,false,false,finishing,dribbling
+Tiago Cukur,FW,R,24,TUR,4,true,false,false,pace,heading
+Tarık Buğra Kalpaklı,FW,R,24,TUR,4,false,false,false,finishing,heading
+Ahmed Traore,FW,R,24,CIV,7,false,false,false,dribbling,finishing
+Aleksandar Pešić,FW,R,34,SRB,6,false,false,false,finishing,pace

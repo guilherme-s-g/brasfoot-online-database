@@ -1,0 +1,13 @@
+name = "Lorient"
+country = "FRA"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stade du Moustoir"
+capacity = 18110
+
+[coach]
+name = "Alexandre Dujeux"
+country = "FRA"

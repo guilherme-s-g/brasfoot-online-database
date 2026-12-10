@@ -1,0 +1,13 @@
+name = "NEC Nijmegen"
+country = "NED"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Goffertstadion"
+capacity = 12650
+
+[coach]
+name = "Dick Schreuder"
+country = "NED"

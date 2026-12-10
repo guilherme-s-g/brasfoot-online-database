@@ -1,0 +1,13 @@
+name = "Academia Puerto Cabello"
+country = "VEN"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "La Bombonerita"
+capacity = 2500
+
+[coach]
+name = "Eduardo Saragó"
+country = "VEN"

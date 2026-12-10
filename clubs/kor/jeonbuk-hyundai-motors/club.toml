@@ -1,0 +1,13 @@
+name = "Jeonbuk Hyundai Motors"
+country = "KOR"
+level = 12
+reputation = 2
+colors = ["#105030", "#FFFFFF"]
+
+[stadium]
+name = "Jeonju World Cup Stadium"
+capacity = 34207
+
+[coach]
+name = "Chung Jung-yong"
+country = "KOR"

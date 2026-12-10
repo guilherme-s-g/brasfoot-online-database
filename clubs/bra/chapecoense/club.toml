@@ -1,0 +1,14 @@
+name = "Chapecoense"
+country = "BRA"
+state = "SC"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arena Condá"
+capacity = 20089
+
+[coach]
+name = "Vinícius Bergantin"
+country = "BRA"

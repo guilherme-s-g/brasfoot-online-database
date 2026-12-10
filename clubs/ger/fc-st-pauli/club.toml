@@ -1,0 +1,13 @@
+name = "FC St. Pauli"
+country = "GER"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Millerntor-Stadion"
+capacity = 29546
+
+[coach]
+name = "Marcel Rapp"
+country = "GER"

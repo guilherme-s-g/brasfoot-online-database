@@ -1,0 +1,13 @@
+name = "Alanyaspor"
+country = "TUR"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Alanya Oba Stadium"
+capacity = 9789
+
+[coach]
+name = "João Pereira"
+country = "POR"

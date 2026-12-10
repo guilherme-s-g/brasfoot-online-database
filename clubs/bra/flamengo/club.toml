@@ -1,0 +1,14 @@
+name = "Flamengo"
+country = "BRA"
+state = "RJ"
+level = 21
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Maracanã"
+capacity = 78838
+
+[coach]
+name = "Leonardo Jardim"
+country = "POR"

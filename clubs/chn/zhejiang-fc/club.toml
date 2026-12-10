@@ -1,0 +1,13 @@
+name = "Zhejiang FC"
+country = "CHN"
+level = 10
+reputation = 2
+colors = ["#B00000", "#FFFFFF"]
+
+[stadium]
+name = "Huanglong Sports Center Stadium"
+capacity = 51971
+
+[coach]
+name = "Ross Aloisi"
+country = "AUS"

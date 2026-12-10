@@ -1,0 +1,20 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Danilo Joya,GK,R,24,SLV,6,false,false,false,positioning,rushing-out
+Mario González,GK,R,29,SLV,8,true,false,false,positioning,penalty-saving
+Rodrigo Lazo,GK,R,24,SLV,7,false,false,false,positioning,penalty-saving
+Daniel Franco,GK,R,24,SLV,9,false,false,false,positioning,rushing-out
+Julio Sibrian,CB,R,24,SLV,8,true,false,false,tackling,stamina
+Henry Romero,CB,L,35,SLV,9,true,false,false,tackling,stamina
+Alejandro Henriquez,CB,R,24,SLV,7,false,false,false,tackling,heading
+Emerson Hernández,FB,L,19,SLV,9,true,false,false,marking,passing
+Bryan Tamacas,FB,R,31,SLV,3,true,false,false,crossing,marking
+Narciso Orellana,MF,R,31,SLV,4,true,false,false,tackling,pace
+Leonardo Menjívar,MF,R,25,SLV,5,true,false,false,marking,pace
+William Parra,MF,R,24,COL,4,true,false,false,finishing,playmaking
+Diego Bigueur,MF,R,24,SLV,5,true,false,false,tackling,passing
+Gustavo Souza,FW,R,24,BRA,9,true,false,false,pace,finishing
+Juan Carlos Portillo,FW,R,35,SLV,3,true,false,false,pace,dribbling
+Noel Rivera,FW,R,24,SLV,5,false,false,false,dribbling,passing
+Eduardo Rivas,FW,R,24,SLV,8,false,false,false,dribbling,passing
+Luis Tobar,FW,R,24,SLV,8,false,false,false,dribbling,passing
+David Leon,FW,R,24,SLV,4,false,false,false,finishing,passing

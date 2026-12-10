@@ -1,0 +1,13 @@
+name = "Plymouth Argyle"
+country = "ENG"
+level = 10
+reputation = 2
+colors = ["#103020", "#FFFFFF"]
+
+[stadium]
+name = "Home Park"
+capacity = 17900
+
+[coach]
+name = "Tom Cleverley"
+country = "ENG"

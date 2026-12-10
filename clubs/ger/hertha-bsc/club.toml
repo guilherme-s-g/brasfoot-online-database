@@ -1,0 +1,13 @@
+name = "Hertha BSC"
+country = "GER"
+level = 13
+reputation = 3
+colors = ["#004090", "#FFFFFF"]
+
+[stadium]
+name = "Olympiastadion"
+capacity = 74649
+
+[coach]
+name = "Stefan Leitl"
+country = "GER"

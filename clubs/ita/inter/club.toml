@@ -1,0 +1,13 @@
+name = "Inter"
+country = "ITA"
+level = 24
+reputation = 5
+colors = ["#002090", "#FFFFFF"]
+
+[stadium]
+name = "Stadio Giuseppe Meazza"
+capacity = 75710
+
+[coach]
+name = "Cristian Chivu"
+country = "ROU"

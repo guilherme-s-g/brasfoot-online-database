@@ -1,0 +1,13 @@
+name = "Independiente FBC"
+country = "PAR"
+level = 7
+reputation = 1
+colors = ["#F00000", "#F0F0F0"]
+
+[stadium]
+name = "Estadio Ricardo Gregor"
+capacity = 3500
+
+[coach]
+name = "Pablo Caballero"
+country = "PAR"

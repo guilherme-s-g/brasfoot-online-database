@@ -1,0 +1,13 @@
+name = "LASK Linz"
+country = "AUT"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Raiffeisen Arena"
+capacity = 19080
+
+[coach]
+name = "Dietmar Kühbauer"
+country = "AUT"

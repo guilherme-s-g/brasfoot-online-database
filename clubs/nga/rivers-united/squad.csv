@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Victor Soshima,GK,R,24,NGA,3,true,false,false,reflexes,positioning
+Osagie Onisodumeya,GK,R,24,NGA,8,false,false,false,positioning,rushing-out
+Muyiwa Fehintola,CB,R,24,NGA,7,true,false,false,marking,pace
+John Uche Akubueze,CB,R,24,NGA,3,true,false,false,tackling,finishing
+Ebedebiri Endurance,CB,R,24,NGA,3,false,false,false,tackling,stamina
+Temple Emekayi,FB,L,24,NGA,8,true,false,false,tackling,marking
+Emmanuel Ampiah,FB,R,31,GHA,5,true,false,false,marking,finishing
+Paul Odeh,FB,R,24,NGA,4,false,false,false,marking,pace
+Azeez Godswill,FB,R,24,NGA,1,false,false,false,crossing,marking
+Ukeme Williams,MF,R,24,NGA,5,true,false,false,passing,pace
+Shedrack Asiegbu,MF,R,24,NGA,7,true,false,false,passing,finishing
+Paul Onobi,MF,R,34,NGA,6,false,false,false,finishing,passing
+Farouk Mohammed,MF,R,28,GHA,6,true,false,false,tackling,marking
+Paul Acquah,MF,R,28,GHA,9,true,false,false,playmaking,pace
+Augustine Okejepha,MF,R,24,NGA,4,false,false,false,dribbling,passing
+Suleiman Abba,FW,R,24,NGA,3,true,false,false,pace,finishing
+Mark Gibson,FW,R,24,LBR,8,true,false,false,finishing,heading
+Alex Oyowah,FW,R,24,NGA,4,false,false,false,finishing,heading
+Albert Korvah,FW,R,24,LBR,7,false,false,false,finishing,heading
+Bernard Yao Kouassi,FW,R,24,CIV,8,false,false,false,dribbling,finishing
+Samuel Antwi,FW,R,24,GHA,6,false,false,false,finishing,heading
+Ossy Martins,FW,R,24,NGA,3,false,false,false,finishing,heading
+Chibuzor Ezeh,FW,R,24,NGA,4,false,false,false,finishing,passing
+Andy Okpe,FW,R,24,NGA,5,false,false,false,finishing,heading

@@ -1,0 +1,13 @@
+name = "Real Zaragoza"
+country = "ESP"
+level = 9
+reputation = 3
+colors = ["#E02030", "#FFFFFF"]
+
+[stadium]
+name = "Ibercaja Stadium"
+capacity = 20000
+
+[coach]
+name = "Ibai Gómez"
+country = "ESP"

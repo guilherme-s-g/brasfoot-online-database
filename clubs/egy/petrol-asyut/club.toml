@@ -1,0 +1,13 @@
+name = "Petrol Asyut"
+country = "EGY"
+level = 5
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Asiut University Stadium"
+capacity = 16000
+
+[coach]
+name = "Amr Younes"
+country = "BRA"

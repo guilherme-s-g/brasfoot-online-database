@@ -1,0 +1,13 @@
+name = "Genclerbirligi Ankara"
+country = "TUR"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Eryaman Stadium"
+capacity = 20672
+
+[coach]
+name = "Bernd Storck"
+country = "GER"

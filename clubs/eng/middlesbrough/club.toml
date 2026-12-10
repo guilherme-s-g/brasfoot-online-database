@@ -1,0 +1,13 @@
+name = "Middlesbrough"
+country = "ENG"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Riverside Stadium"
+capacity = 34742
+
+[coach]
+name = "Kim Hellberg"
+country = "SWE"

@@ -1,0 +1,13 @@
+name = "Charlton Athletic"
+country = "ENG"
+level = 12
+reputation = 2
+colors = ["#000000", "#D00010"]
+
+[stadium]
+name = "The Valley"
+capacity = 27111
+
+[coach]
+name = "Nathan Jones"
+country = "WAL"

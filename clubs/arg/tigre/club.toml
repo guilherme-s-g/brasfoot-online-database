@@ -1,0 +1,13 @@
+name = "Tigre"
+country = "ARG"
+level = 12
+reputation = 2
+colors = ["#104080", "#FFFFFF"]
+
+[stadium]
+name = "José Dellagiovanna"
+capacity = 26282
+
+[coach]
+name = "Juan Carlos Blengio"
+country = "ARG"

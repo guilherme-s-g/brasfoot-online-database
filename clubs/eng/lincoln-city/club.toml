@@ -1,0 +1,13 @@
+name = "Lincoln City"
+country = "ENG"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Sincil Bank"
+capacity = 11400
+
+[coach]
+name = "Shaun Pearson"
+country = "ENG"

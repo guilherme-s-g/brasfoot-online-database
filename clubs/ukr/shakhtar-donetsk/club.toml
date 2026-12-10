@@ -1,0 +1,13 @@
+name = "Shakhtar Donetsk"
+country = "UKR"
+level = 20
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arena Lviv, Lviv Oblast"
+capacity = 34915
+
+[coach]
+name = "Arda Turan"
+country = "TUR"

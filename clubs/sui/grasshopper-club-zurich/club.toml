@@ -1,0 +1,13 @@
+name = "Grasshopper Club Zürich"
+country = "SUI"
+level = 9
+reputation = 2
+colors = ["#005080", "#FFFFFF"]
+
+[stadium]
+name = "Letzigrund"
+capacity = 26104
+
+[coach]
+name = "Olaf Janßen"
+country = "GER"

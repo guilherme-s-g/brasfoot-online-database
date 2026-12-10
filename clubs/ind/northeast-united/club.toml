@@ -1,0 +1,13 @@
+name = "NorthEast United"
+country = "IND"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Sarusajai Stadium"
+capacity = 21600
+
+[coach]
+name = "Juan Pedro Benali"
+country = "ESP"

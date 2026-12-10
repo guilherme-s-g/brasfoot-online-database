@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lyova Karapetyan,GK,R,22,ARM,9,false,false,false,positioning,rushing-out
+Sokrat Hovhannisyan,GK,R,27,ARM,9,true,false,false,positioning,penalty-saving
+Hovhannes Pahlevanyan,CB,R,24,ARM,9,true,false,false,tackling,heading
+Ruben Karagulyan,CB,R,24,ARM,8,true,false,false,heading,stamina
+Hamlet Mnatsakanyan,CB,R,24,ARM,6,false,false,false,tackling,marking
+Tigran Sumbulyan,CB,R,24,ARM,8,false,false,false,heading,stamina
+Mher Tarloyan,CB,R,24,ARM,6,false,false,false,heading,stamina
+Suren Tsarukyan,CB,R,24,ARM,6,false,false,false,heading,stamina
+Aleksa Vidic,FB,L,32,SRB,3,true,false,false,tackling,stamina
+Gagik Akulyan,FB,R,24,ARM,6,true,false,false,tackling,stamina
+Tigran Karapetyan,FB,R,24,ARM,5,false,false,false,tackling,pace
+Yuri Vardanyan,FB,R,24,ARM,4,false,false,false,marking,pace
+Rafik Misakyan,MF,L,23,ARM,5,true,false,false,marking,pace
+Levon Darbinyan,MF,L,21,ARM,6,true,false,false,tackling,heading
+Sergey Manukyan,MF,R,24,ARM,8,true,false,false,dribbling,passing
+Vardan Tovmasyan,MF,R,24,ARM,8,true,false,false,tackling,passing
+Narek Janoyan,MF,R,24,ARM,4,false,false,false,marking,passing
+Samvel Ghukasyan,MF,R,21,ARM,3,false,false,false,tackling,finishing
+Rudik Mkrtchyan,MF,R,24,ARM,4,false,false,false,passing,pace
+Vazgen Sargsyan,MF,R,24,ARM,8,false,false,false,marking,passing
+Grigor Ghumashyan,MF,R,24,RUS,8,false,false,false,playmaking,finishing
+Lyova Mryan,FW,L,23,ARM,9,true,false,false,heading,pace
+Emil Papikyan,FW,R,24,ARM,4,true,false,false,heading,pace
+Donald Kodia,FW,R,24,CIV,4,false,false,false,finishing,stamina
+Jesse Akila,FW,R,21,NGA,4,false,false,false,finishing,pace

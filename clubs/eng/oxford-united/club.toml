@@ -1,0 +1,13 @@
+name = "Oxford United"
+country = "ENG"
+level = 11
+reputation = 2
+colors = ["#F0F000", "#102050"]
+
+[stadium]
+name = "Kassam Stadium"
+capacity = 12500
+
+[coach]
+name = "Aaron Ramsey"
+country = "WAL"

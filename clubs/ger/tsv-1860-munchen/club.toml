@@ -1,0 +1,13 @@
+name = "TSV 1860 München"
+country = "GER"
+level = 5
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Grünwalder Stadion"
+capacity = 15000
+
+[coach]
+name = "Alper Kayabunar"
+country = "GER"

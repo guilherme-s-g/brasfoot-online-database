@@ -1,0 +1,33 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Tawfiq Ali,GK,R,36,PLE,8,true,false,false,positioning,reflexes
+Talal Al Hussen,GK,R,24,SYR,3,false,false,false,positioning,reflexes
+Ahmad Al Sheikh,GK,R,24,SYR,7,false,false,false,positioning,penalty-saving
+Amjad Al Saeed,GK,R,24,SYR,5,false,false,false,penalty-saving,reflexes
+Qais Abdulkarim,GK,R,24,SYR,3,false,false,false,rushing-out,penalty-saving
+Karam Imran,CB,R,24,SYR,9,true,false,false,tackling,finishing
+Amro Jenyat,CB,R,33,SYR,6,true,false,false,tackling,pace
+Osama Jairoudi,CB,R,24,SYR,6,false,false,false,tackling,marking
+Louay Al Shareef,CB,L,23,SYR,8,false,false,false,tackling,stamina
+Moustapha Sémbène,CB,R,24,SEN,9,false,false,false,heading,stamina
+Belal Mooslee,CB,R,24,SYR,7,false,false,false,tackling,marking
+Abdulrahim Houshan,FB,L,24,SYR,5,true,false,false,tackling,stamina
+Muayad Al Khouli,FB,R,33,SYR,4,false,false,false,tackling,heading
+Al Laith Ali,FB,R,24,SYR,6,true,false,false,tackling,stamina
+Firas Al Hussein,FB,R,24,SYR,7,false,false,false,tackling,pace
+Ali Baaj,MF,R,24,SYR,5,true,false,false,finishing,playmaking
+Taha Bseis,MF,R,24,SYR,3,true,false,false,marking,passing
+Ousmane Diabaté,MF,R,32,NIG,7,true,false,false,tackling,passing
+Ahmed Amara,MF,R,24,SYR,8,true,false,false,passing,pace
+Omar Shoushara,MF,R,24,SYR,3,false,false,false,playmaking,finishing
+Momen Naji,MF,R,30,SYR,6,false,false,false,marking,pace
+Bassam Al Hamad,FW,R,24,SYR,8,true,false,false,finishing,passing
+Omar Al Somah,FW,R,37,SYR,5,false,false,false,finishing,pace
+Malang Faye,FW,R,24,GAM,5,true,false,false,finishing,heading
+Mohammed Othman,FW,R,24,SYR,7,false,false,false,finishing,pace
+Bassam Hamoud Al Hamad,FW,R,24,SYR,8,false,false,false,finishing,dribbling
+Anas Al Aji,FW,R,24,SYR,8,false,false,false,finishing,heading
+Hamza Sawas,FW,R,24,SYR,8,false,false,false,dribbling,finishing
+Kawa Issa,FW,R,24,SYR,8,false,false,false,dribbling,passing
+André Bukia,FW,R,31,COD,5,false,false,false,dribbling,passing
+Samer Khankan,FW,R,24,SYR,9,false,false,false,finishing,passing
+Laith Baalbaki,FW,R,24,SYR,3,false,false,false,dribbling,passing

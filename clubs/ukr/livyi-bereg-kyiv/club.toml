@@ -1,0 +1,13 @@
+name = "Livyi Bereg Kyiv"
+country = "UKR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arena Livyi Bereh"
+capacity = 4700
+
+[coach]
+name = "Oleksandr Ryabokon"
+country = "UKR"

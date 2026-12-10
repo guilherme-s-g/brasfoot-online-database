@@ -1,0 +1,13 @@
+name = "Cheonan City"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cheonan Stadium"
+capacity = 26000
+
+[coach]
+name = "Park Jin-sub"
+country = "KOR"

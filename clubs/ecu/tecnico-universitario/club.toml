@@ -1,0 +1,13 @@
+name = "Técnico Universitario"
+country = "ECU"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Bellavista Universidad Indoamérica"
+capacity = 16467
+
+[coach]
+name = "Francisco Usúcar"
+country = "URU"

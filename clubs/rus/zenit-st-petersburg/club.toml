@@ -1,0 +1,13 @@
+name = "Zenit St. Petersburg"
+country = "RUS"
+level = 21
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Krestovsky Stadium"
+capacity = 67800
+
+[coach]
+name = "Sergei Semak"
+country = "RUS"

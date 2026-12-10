@@ -1,0 +1,27 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Yu Yong-bom,GK,R,24,PRK,7,true,false,false,positioning,penalty-saving
+Sin Tae-song,GK,R,24,PRK,3,false,false,false,positioning,penalty-saving
+Kim Chung-jin,CB,R,24,PRK,7,true,false,false,marking,pace
+Cha Jin-hyok,CB,R,24,PRK,4,true,false,false,heading,stamina
+Kim Jin-hyok,FB,L,24,PRK,5,true,false,false,tackling,pace
+Jo Kuk-hyon,FB,R,24,PRK,5,true,false,false,tackling,pace
+Han Jin-myong,FB,R,24,PRK,8,false,false,false,tackling,marking
+Hong Il-guk,FB,R,24,PRK,3,false,false,false,tackling,marking
+Ri Il-hyok,MF,R,24,PRK,8,true,false,false,marking,passing
+Yun Su-ung,MF,R,24,PRK,6,true,false,false,tackling,passing
+Choe Ju-il,MF,R,24,PRK,4,true,false,false,playmaking,finishing
+Han Chung-guk,MF,R,24,PRK,5,true,false,false,passing,pace
+Pak Kwang-song,MF,R,24,PRK,5,false,false,false,playmaking,passing
+Ri Tae-myong,MF,R,24,PRK,3,false,false,false,finishing,passing
+Ri Jong-chol,MF,R,24,PRK,4,false,false,false,tackling,passing
+Min Bom-chol,MF,R,24,PRK,4,false,false,false,tackling,heading
+Kim Kuk-bom,MF,R,24,PRK,5,false,false,false,marking,passing
+Kim Kwang-song,FW,R,24,PRK,7,true,false,false,pace,finishing
+Kim Chol-byok,FW,R,24,PRK,6,true,false,false,heading,pace
+Hong Song-hyok,FW,R,24,PRK,3,false,false,false,finishing,heading
+Kim Yu-jin,FW,R,24,PRK,5,false,false,false,finishing,heading
+Ri Hyong-jin,FW,R,24,PRK,8,false,false,false,finishing,pace
+Choe Song-hyok,FW,R,28,PRK,4,false,false,false,dribbling,finishing
+Pak Jang-won,FW,R,24,PRK,9,false,false,false,finishing,heading
+Ryang Jin-sok,FW,R,24,PRK,9,false,false,false,finishing,heading
+Kim Sin-il,FW,R,24,PRK,7,false,false,false,finishing,dribbling

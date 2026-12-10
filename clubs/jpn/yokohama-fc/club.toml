@@ -1,0 +1,13 @@
+name = "Yokohama FC"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "NHK Spring Mitsuzawa Football Stadium"
+capacity = 15454
+
+[coach]
+name = "Daisuke Sudo"
+country = "JPN"

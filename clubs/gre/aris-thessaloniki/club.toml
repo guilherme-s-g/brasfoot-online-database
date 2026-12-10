@@ -1,0 +1,13 @@
+name = "Aris Thessaloniki"
+country = "GRE"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Kleanthis Vikelidis Stadium"
+capacity = 22800
+
+[coach]
+name = "Michalis Grigoriou"
+country = "GRE"

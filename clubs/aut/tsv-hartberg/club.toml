@@ -1,0 +1,13 @@
+name = "TSV Hartberg"
+country = "AUT"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#0090D0"]
+
+[stadium]
+name = "Profertil Arena Hartberg"
+capacity = 5024
+
+[coach]
+name = "Markus Schopp"
+country = "AUT"

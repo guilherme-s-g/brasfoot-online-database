@@ -1,0 +1,13 @@
+name = "Club Sportivo Trinidense"
+country = "PAR"
+level = 10
+reputation = 2
+colors = ["#002070", "#FFFFFF"]
+
+[stadium]
+name = "Martín Torres"
+capacity = 3000
+
+[coach]
+name = "José Arrúa"
+country = "PAR"

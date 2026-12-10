@@ -1,0 +1,14 @@
+name = "Mirassol"
+country = "BRA"
+state = "SP"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Campos Maia"
+capacity = 14534
+
+[coach]
+name = "Rafael Guanaes"
+country = "BRA"

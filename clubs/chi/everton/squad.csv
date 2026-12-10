@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ignacio González,GK,R,37,CHI,10,true,false,false,reflexes,positioning
+Isaac Esquenazi,GK,R,24,CHI,3,false,false,false,positioning,rushing-out
+Esteban Kirkman,GK,R,24,CHI,4,false,false,false,positioning,reflexes
+Excequiel Bustamante,GK,R,24,CHI,8,false,false,false,positioning,penalty-saving
+Pablo Martínez,CB,R,24,CHI,7,true,false,false,tackling,heading
+Hugo Magallanes,CB,R,29,URU,8,true,false,false,tackling,stamina
+Ramiro González,CB,R,36,ARG,3,false,false,false,tackling,finishing
+Cristopher Barrera,CB,R,28,CHI,5,false,false,false,marking,pace
+Óscar Opazo,FB,L,36,CHI,5,true,false,false,pace,passing
+Vicente Vega,FB,R,24,CHI,5,false,false,false,tackling,pace
+Diego Oyarzún,FB,R,33,CHI,8,true,false,false,heading,stamina
+Valentín Vidal,FB,R,22,CHI,8,false,false,false,tackling,marking
+Gustavo Charrupí,MF,R,22,COL,5,true,false,false,playmaking,passing
+Joaquín Moya,MF,R,33,CHI,5,false,false,false,tackling,pace
+Lucas Soto,MF,R,23,CHI,3,true,false,false,dribbling,playmaking
+Alan Medina,MF,R,28,URU,4,true,false,false,playmaking,passing
+Nicolás Baeza,MF,R,29,CHI,7,false,false,false,playmaking,dribbling
+Ricardo Rebolledo,MF,R,24,CHI,9,false,false,false,playmaking,pace
+Benjamín Berríos,MF,L,28,CHI,9,true,false,false,tackling,finishing
+Martín Guzmán,MF,R,24,CHI,5,false,false,false,finishing,passing
+Amaro León,MF,R,24,CHI,3,false,false,false,tackling,pace
+Julián Alfaro,FW,R,25,CHI,4,true,false,false,dribbling,passing
+Emiliano Ramos,FW,R,21,CHI,5,true,false,false,pace,finishing
+Vicente Fernández,FW,R,27,CHI,3,false,false,false,finishing,dribbling
+Josué Ovalle,FW,R,26,CHI,5,false,false,false,finishing,passing
+José Tomás Hernández,FW,R,24,CHI,6,false,false,false,heading,pace
+Santiago Reinoso,FW,R,24,CHI,7,false,false,false,finishing,dribbling
+Braian Martínez,FW,R,27,ARG,5,false,false,false,heading,pace
+Cristian Palacios,FW,R,36,URU,6,false,false,false,dribbling,finishing
+Félix Barrera,FW,R,24,CHI,7,false,false,false,finishing,heading
+Nicolás Montiel,FW,R,21,ARG,5,false,false,false,finishing,heading

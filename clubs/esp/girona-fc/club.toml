@@ -1,0 +1,13 @@
+name = "Girona FC"
+country = "ESP"
+level = 14
+reputation = 4
+colors = ["#C00020", "#FFFFFF"]
+
+[stadium]
+name = "Estadio Municipal de Montilivi"
+capacity = 14624
+
+[coach]
+name = "Quique Álvarez"
+country = "ESP"

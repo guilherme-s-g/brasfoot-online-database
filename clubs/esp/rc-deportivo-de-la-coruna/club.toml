@@ -1,0 +1,13 @@
+name = "RC Deportivo de La Coruña"
+country = "ESP"
+level = 15
+reputation = 3
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "Estadio ABANCA-Riazor"
+capacity = 32660
+
+[coach]
+name = "Antonio Hidalgo"
+country = "ESP"

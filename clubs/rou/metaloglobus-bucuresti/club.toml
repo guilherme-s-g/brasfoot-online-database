@@ -1,0 +1,13 @@
+name = "Metaloglobus București"
+country = "ROU"
+level = 6
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Clinceni"
+capacity = 4500
+
+[coach]
+name = "Ianis Zicu"
+country = "ROU"

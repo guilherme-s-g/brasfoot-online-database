@@ -1,0 +1,13 @@
+name = "Deportes Tolima"
+country = "COL"
+level = 12
+reputation = 2
+colors = ["#C0C000", "#800000"]
+
+[stadium]
+name = "Manuel Murillo Toro"
+capacity = 28100
+
+[coach]
+name = "Luis Fernando Suárez"
+country = "COL"

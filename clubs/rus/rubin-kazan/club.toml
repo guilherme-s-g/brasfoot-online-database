@@ -1,0 +1,13 @@
+name = "Rubin Kazan"
+country = "RUS"
+level = 17
+reputation = 3
+colors = ["#F0F0F0", "#801030"]
+
+[stadium]
+name = "Ak Bars Arena"
+capacity = 45379
+
+[coach]
+name = "Oleg Kuzmin"
+country = "RUS"

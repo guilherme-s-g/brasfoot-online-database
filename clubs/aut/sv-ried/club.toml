@@ -1,0 +1,13 @@
+name = "SV Ried"
+country = "AUT"
+level = 9
+reputation = 2
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Keine Sorgen Arena"
+capacity = 7680
+
+[coach]
+name = "Mario Despotović"
+country = "CRO"

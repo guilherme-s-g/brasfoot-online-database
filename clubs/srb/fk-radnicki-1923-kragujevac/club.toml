@@ -1,0 +1,13 @@
+name = "FK Radnicki 1923 Kragujevac"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Čika Dača Stadium"
+capacity = 15100
+
+[coach]
+name = "Feđa Dudić"
+country = "BIH"

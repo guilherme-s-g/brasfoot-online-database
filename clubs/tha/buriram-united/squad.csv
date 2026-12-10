@@ -1,0 +1,34 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Neil Etheridge,GK,R,36,PHI,8,true,false,false,positioning,rushing-out
+Korraphat Nareechan,GK,R,29,THA,4,false,false,false,positioning,reflexes
+Chatchai Budprom,GK,L,39,THA,2,false,false,false,rushing-out,penalty-saving
+Prapot Chongcharoen,GK,R,24,THA,9,false,false,false,rushing-out,penalty-saving
+Sasalak Haiprakhon,CB,R,30,THA,5,true,false,false,tackling,heading
+Pansa Hemviboon,CB,L,36,THA,4,true,false,false,tackling,marking
+Nathan Pelae,CB,R,31,BRA,8,false,false,false,tackling,heading
+Curtis Good,CB,R,33,AUS,4,false,false,false,tackling,marking
+Narubadin Weerawatnodom,CB,R,32,THA,9,false,false,false,tackling,marking
+Lucas Ahijado,CB,R,31,ESP,9,false,false,false,marking,pace
+Uros Radakovic,CB,R,24,SRB,6,false,false,false,tackling,finishing
+Wanderson Caju,CB,R,24,BRA,4,false,false,false,heading,stamina
+Eduardo Mancha,FB,L,31,BRA,3,true,false,false,heading,stamina
+Theerathon Bunmathan,FB,R,36,THA,6,false,false,false,marking,pace
+Shinnaphat Leeaoh,FB,R,29,THA,5,false,false,false,tackling,stamina
+Reza Asadi,MF,R,30,IRN,7,true,false,false,tackling,marking
+Paulinho,MF,R,32,BRA,9,true,false,false,passing,finishing
+Anan Yodsangwal,MF,R,25,THA,6,true,false,false,finishing,playmaking
+Kenny Dougall,MF,R,33,AUS,8,false,false,false,tackling,finishing
+Vukan Savićević,MF,R,32,MNE,4,false,false,false,dribbling,passing
+Kingsley Schindler,MF,R,33,GHA,3,false,false,false,tackling,finishing
+Iklas Sanron,MF,R,22,THA,4,false,false,false,tackling,finishing
+Goran Causic,MF,L,34,SRB,6,false,false,false,tackling,marking
+Phitiwat Sukjitthammakul,MF,R,31,THA,7,false,false,false,finishing,passing
+Thanakrit Chotmuangpak,MF,R,20,THA,3,false,false,false,tackling,finishing
+Darlan Mendes,MF,R,28,BRA,7,false,false,false,passing,pace
+Jakkapan Praisuwan,MF,R,32,THA,7,false,false,false,playmaking,passing
+Guilherme Bissoli,FW,R,28,BRA,4,true,false,false,finishing,dribbling
+Supachai Chaided,FW,R,28,THA,8,true,false,false,finishing,dribbling
+Rubén Sánchez,FW,R,32,ESP,5,false,false,false,stamina,pace
+Stefan Schimmer,FW,R,32,GER,5,false,false,false,pace,dribbling
+Nathakorn Ratthanasuwan,FW,R,24,THA,9,false,false,false,heading,pace
+Alexandru Tudorie,FW,R,30,ROU,5,false,false,false,finishing,heading

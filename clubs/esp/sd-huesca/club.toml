@@ -1,0 +1,13 @@
+name = "SD Huesca"
+country = "ESP"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Estadio El Alcoraz"
+capacity = 9100
+
+[coach]
+name = "Albert Rudé"
+country = "ESP"

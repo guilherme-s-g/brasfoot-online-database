@@ -1,0 +1,13 @@
+name = "Djurgårdens IF"
+country = "SWE"
+level = 11
+reputation = 2
+colors = ["#F0E000", "#1060A0"]
+
+[stadium]
+name = "3Arena, Stockholm"
+capacity = 30000
+
+[coach]
+name = "Ábel Lőrincz"
+country = "HUN"

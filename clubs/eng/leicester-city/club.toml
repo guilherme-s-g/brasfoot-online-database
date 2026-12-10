@@ -1,0 +1,13 @@
+name = "Leicester City"
+country = "ENG"
+level = 11
+reputation = 3
+colors = ["#F0F0F0", "#003090"]
+
+[stadium]
+name = "King Power Stadium"
+capacity = 32259
+
+[coach]
+name = "Russell Martin"
+country = "SCO"

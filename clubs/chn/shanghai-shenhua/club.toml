@@ -1,0 +1,13 @@
+name = "Shanghai Shenhua"
+country = "CHN"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Shanghai Stadium"
+capacity = 72436
+
+[coach]
+name = "Vladan Milojević"
+country = "SRB"

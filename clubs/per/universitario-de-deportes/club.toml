@@ -1,0 +1,13 @@
+name = "Universitario de Deportes"
+country = "PER"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Monumental"
+capacity = 80093
+
+[coach]
+name = "Fabián Bustos"
+country = "ARG"

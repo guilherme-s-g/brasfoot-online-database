@@ -1,0 +1,13 @@
+name = "Mushuc Runa SC"
+country = "ECU"
+level = 11
+reputation = 2
+colors = ["#306030", "#D0D0D0"]
+
+[stadium]
+name = "COAC Mushuc Runa"
+capacity = 8200
+
+[coach]
+name = "Paúl Vélez"
+country = "ECU"

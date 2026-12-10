@@ -1,0 +1,13 @@
+name = "Nagoya Grampus"
+country = "JPN"
+level = 13
+reputation = 3
+colors = ["#F0B000", "#FFFFFF"]
+
+[stadium]
+name = "Toyota Stadium"
+capacity = 42753
+
+[coach]
+name = "Mihailo Petrović"
+country = "SRB"

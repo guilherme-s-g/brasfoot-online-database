@@ -1,0 +1,13 @@
+name = "Club Libertad Asunción"
+country = "PAR"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "La Huerta"
+capacity = 14000
+
+[coach]
+name = "Nelson Haedo Valdez"
+country = "PAR"

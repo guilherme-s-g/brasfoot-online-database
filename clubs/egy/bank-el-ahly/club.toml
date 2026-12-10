@@ -1,0 +1,13 @@
+name = "Bank El Ahly"
+country = "EGY"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cairo International Stadium"
+capacity = 75000
+
+[coach]
+name = "Tarek Mostafa"
+country = "EGY"

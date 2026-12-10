@@ -1,0 +1,19 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jón Kristinn Elíasson,GK,R,24,ISL,9,true,false,false,positioning,rushing-out
+Kristófer Áki Hlinason,CB,R,24,ISL,4,true,false,false,tackling,stamina
+Daði Kárason,CB,R,24,ISL,8,true,false,false,tackling,stamina
+Ivan López Cristobal,CB,R,24,ESP,4,true,false,false,tackling,marking
+Gabriel Þór Þórðarson,CB,R,24,ISL,8,false,false,false,tackling,marking
+Björn Darri Ásmundsson,MF,R,24,ISL,5,true,false,false,tackling,finishing
+Anel Crnac,MF,R,24,BIH,7,true,false,false,playmaking,dribbling
+"Luis Diez ""Tato""",MF,R,34,ESP,3,false,false,false,tackling,passing
+Reynir Már Jónsson,MF,R,24,ISL,8,true,false,false,tackling,pace
+Björn Henry Kristjánsson,MF,R,24,ISL,6,true,false,false,playmaking,passing
+Kwame Quee,MF,R,30,SLE,3,false,false,false,dribbling,passing
+Luis Romero Jorge,MF,R,24,ESP,4,false,false,false,tackling,passing
+Ingólfur Sigurðsson,MF,R,24,ISL,8,false,false,false,playmaking,finishing
+Ingvar Freyr Þorsteinsson,MF,R,24,ISL,7,false,false,false,marking,pace
+Luke Williams,MF,R,33,ENG,6,false,false,false,playmaking,finishing
+Asmer Begić,FW,R,24,ISL,6,true,false,false,finishing,heading
+Hektor Bergmann Garðarsson,FW,R,24,ISL,5,true,false,false,finishing,stamina
+Ellert Gauti Heiðarsson,FW,R,24,ISL,8,true,false,false,pace,finishing

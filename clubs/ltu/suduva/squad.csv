@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Giedrius Zenkevičius,GK,R,24,LTU,8,true,false,false,penalty-saving,reflexes
+Ignas Plūkas,GK,R,33,LTU,4,false,false,false,reflexes,positioning
+Rokas Pacesa,GK,R,17,LTU,5,false,false,false,rushing-out,penalty-saving
+Žygimantas Baltrūnas,CB,R,24,LTU,3,true,false,false,tackling,finishing
+Aleksandar Živanović,CB,R,39,SRB,3,false,false,false,heading,stamina
+Yegor Tsykalo,CB,R,24,UKR,9,true,false,false,marking,pace
+Rati Grigalava,CB,R,24,GEO,7,false,false,false,tackling,pace
+Ernestas Stočkūnas,CB,R,24,LTU,7,false,false,false,tackling,heading
+Henry Uzochukwu,FB,L,27,NGA,4,true,false,false,crossing,pace
+Markas Beneta,FB,R,33,LTU,5,true,false,false,finishing,pace
+Yevhen Yefremov,FB,R,32,UKR,4,false,false,false,tackling,heading
+Dominykas Pudžemys,FB,R,24,LTU,8,false,false,false,tackling,pace
+Amadou Sabo,MF,R,26,LTU,3,true,false,false,playmaking,dribbling
+Steve Lawson,MF,R,32,TOG,4,true,false,false,playmaking,passing
+Moutir Chajia,MF,R,28,BEL,7,true,false,false,dribbling,passing
+Titas Milašius,MF,R,26,LTU,8,true,false,false,passing,pace
+Yusuke Omori,MF,R,24,JPN,8,false,false,false,playmaking,finishing
+Domantas Antanavičius,MF,R,28,LTU,7,false,false,false,tackling,marking
+Ignas Skamarakas,MF,R,24,LTU,6,false,false,false,playmaking,passing
+Pijus Bičkauskas,MF,R,24,LTU,3,false,false,false,tackling,finishing
+Sidy Sanokho,MF,R,29,FRA,8,false,false,false,tackling,marking
+Lucky Tom,FW,R,24,LTU,8,true,false,false,finishing,passing
+Omran Haydary,FW,R,28,AFG,8,true,false,false,dribbling,passing
+Faustas Steponavičius,FW,R,22,LTU,3,false,false,false,finishing,heading

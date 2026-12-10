@@ -1,0 +1,13 @@
+name = "United FC (UAE)"
+country = "UAE"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Al Maktoum Stadium"
+capacity = 15058
+
+[coach]
+name = "Andrea Pirlo"
+country = "ITA"

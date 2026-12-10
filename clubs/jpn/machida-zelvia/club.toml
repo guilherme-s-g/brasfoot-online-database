@@ -1,0 +1,13 @@
+name = "Machida Zelvia"
+country = "JPN"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#102060"]
+
+[stadium]
+name = "Machida GION Stadium"
+capacity = 15320
+
+[coach]
+name = "Go Kuroda"
+country = "JPN"

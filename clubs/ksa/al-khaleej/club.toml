@@ -1,0 +1,13 @@
+name = "Al Khaleej"
+country = "KSA"
+level = 14
+reputation = 3
+colors = ["#002010", "#FFFFFF"]
+
+[stadium]
+name = "Prince Mohamed bin Fahd Stadium"
+capacity = 22042
+
+[coach]
+name = "José Gomes"
+country = "POR"

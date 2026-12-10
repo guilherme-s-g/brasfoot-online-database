@@ -1,0 +1,13 @@
+name = "Laval"
+country = "FRA"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stade Francis Le Basser"
+capacity = 18607
+
+[coach]
+name = "David Vignes"
+country = "FRA"

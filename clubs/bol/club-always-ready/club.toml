@@ -1,0 +1,13 @@
+name = "Club Always Ready"
+country = "BOL"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#E02020"]
+
+[stadium]
+name = "Municipal de El Alto"
+capacity = 25000
+
+[coach]
+name = "Mauricio Soria"
+country = "BOL"

@@ -1,0 +1,13 @@
+name = "FC Andorra"
+country = "ESP"
+level = 10
+reputation = 2
+colors = ["#000070", "#FFFFFF"]
+
+[stadium]
+name = "Nou Estadi Encamp"
+capacity = 5108
+
+[coach]
+name = "Carles Manso"
+country = "ESP"

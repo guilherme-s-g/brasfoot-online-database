@@ -1,0 +1,13 @@
+name = "Oțelul Galați"
+country = "ROU"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Oțelul"
+capacity = 13500
+
+[coach]
+name = "Rui Duarte"
+country = "POR"

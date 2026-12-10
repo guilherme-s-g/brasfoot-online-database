@@ -1,0 +1,13 @@
+name = "Gil Vicente FC"
+country = "POR"
+level = 13
+reputation = 3
+colors = ["#E02020", "#FFFFFF"]
+
+[stadium]
+name = "Estádio Cidade de Barcelos"
+capacity = 12046
+
+[coach]
+name = "Luís Pinto"
+country = "POR"

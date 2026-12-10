@@ -1,0 +1,13 @@
+name = "Barcelona SC Guayaquil"
+country = "ECU"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Monumental Banco Pichincha"
+capacity = 57267
+
+[coach]
+name = "Pablo Trobbiani"
+country = "ARG"

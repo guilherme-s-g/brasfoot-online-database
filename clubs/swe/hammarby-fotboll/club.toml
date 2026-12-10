@@ -1,0 +1,13 @@
+name = "Hammarby Fotboll"
+country = "SWE"
+level = 12
+reputation = 2
+colors = ["#F0C000", "#007040"]
+
+[stadium]
+name = "3Arena, Stockholm"
+capacity = 30000
+
+[coach]
+name = "Henrik Rydström"
+country = "SWE"

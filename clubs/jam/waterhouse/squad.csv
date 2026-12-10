@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Kemar Foster,GK,R,34,JAM,7,false,false,false,rushing-out,penalty-saving
+John Wilson,GK,R,24,JAM,3,true,false,false,positioning,reflexes
+Javain Linton,CB,R,24,JAM,7,true,false,false,tackling,pace
+Elvis Wilson,CB,R,30,JAM,4,true,false,false,dribbling,finishing
+Orlando Brown,CB,R,24,JAM,8,false,false,false,tackling,pace
+Malika Cocking,FB,L,30,JAM,9,true,false,false,tackling,stamina
+Kenniel Hyde,FB,R,24,JAM,8,true,false,false,tackling,heading
+Shamarie Dallas,FB,R,24,JAM,6,false,false,false,tackling,finishing
+Delano Daley,FB,R,24,JAM,5,false,false,false,tackling,pace
+Devonte Walker,MF,R,24,JAM,5,true,false,false,marking,pace
+Duvaughn Dunkley,MF,L,25,JAM,5,true,false,false,playmaking,pace
+Denardo Thomas,MF,R,28,JAM,2,true,false,false,finishing,passing
+Andre Smith,MF,R,24,JAM,7,true,false,false,dribbling,passing
+Nickoy Christian,MF,R,24,JAM,4,false,false,false,marking,stamina
+Rojia Layne,MF,R,24,JAM,3,false,false,false,tackling,pace
+Javane Bryan,FW,R,30,JAM,7,true,false,false,dribbling,passing
+Andre Fletcher,FW,R,24,JAM,10,true,false,false,tackling,marking
+Donte Duncan,FW,R,24,JAM,7,false,false,false,finishing,heading
+Rochane Smith,FW,R,24,JAM,6,false,false,false,dribbling,finishing
+Kemar Reid,FW,R,24,JAM,6,false,false,false,heading,pace

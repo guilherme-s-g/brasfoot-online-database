@@ -1,0 +1,13 @@
+name = "Preston North End"
+country = "ENG"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#102050"]
+
+[stadium]
+name = "Deepdale"
+capacity = 23408
+
+[coach]
+name = "Graham Alexander"
+country = "SCO"

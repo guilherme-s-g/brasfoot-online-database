@@ -1,0 +1,13 @@
+name = "CA Peñarol"
+country = "URU"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#0000D0"]
+
+[stadium]
+name = "Campeón del Siglo"
+capacity = 20000
+
+[coach]
+name = "Diego Aguirre"
+country = "URU"

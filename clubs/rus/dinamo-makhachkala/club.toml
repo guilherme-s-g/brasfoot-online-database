@@ -1,0 +1,13 @@
+name = "Dinamo Makhachkala"
+country = "RUS"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Makhachkala"
+capacity = 5600
+
+[coach]
+name = "Vadim Yevseyev"
+country = "RUS"

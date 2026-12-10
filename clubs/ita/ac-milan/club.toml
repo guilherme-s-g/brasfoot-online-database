@@ -1,0 +1,13 @@
+name = "AC Milan"
+country = "ITA"
+level = 21
+reputation = 4
+colors = ["#D00010", "#F0F0F0"]
+
+[stadium]
+name = "San Siro"
+capacity = 75710
+
+[coach]
+name = "Ruben Amorim"
+country = "POR"

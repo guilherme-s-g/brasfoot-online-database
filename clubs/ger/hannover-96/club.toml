@@ -1,0 +1,13 @@
+name = "Hannover 96"
+country = "GER"
+level = 13
+reputation = 3
+colors = ["#000000", "#109030"]
+
+[stadium]
+name = "Heinz von Heiden Arena"
+capacity = 49000
+
+[coach]
+name = "Sandro Wagner"
+country = "GER"

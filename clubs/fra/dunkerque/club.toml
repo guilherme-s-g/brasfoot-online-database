@@ -1,0 +1,13 @@
+name = "Dunkerque"
+country = "FRA"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stade Marcel-Tribut"
+capacity = 4933
+
+[coach]
+name = "Basilio Llorente"
+country = "ESP"

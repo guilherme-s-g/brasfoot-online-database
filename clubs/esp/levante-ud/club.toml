@@ -1,0 +1,13 @@
+name = "Levante UD"
+country = "ESP"
+level = 15
+reputation = 3
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estadi Ciutat de València"
+capacity = 26354
+
+[coach]
+name = "Luís Castro"
+country = "POR"

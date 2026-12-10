@@ -1,0 +1,13 @@
+name = "WSG Tirol"
+country = "AUT"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Tivoli Stadion Tirol"
+capacity = 16008
+
+[coach]
+name = "Philipp Semlic"
+country = "AUT"

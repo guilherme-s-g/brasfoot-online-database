@@ -1,0 +1,13 @@
+name = "Spartak Moscow"
+country = "RUS"
+level = 19
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Lukoil Arena"
+capacity = 45360
+
+[coach]
+name = "Juan Carlos Carcedo"
+country = "ESP"

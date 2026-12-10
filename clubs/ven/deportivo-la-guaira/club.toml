@@ -1,0 +1,13 @@
+name = "Deportivo La Guaira"
+country = "VEN"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Olímpico de la UCV"
+capacity = 23940
+
+[coach]
+name = "Mariano Rodríguez"
+country = "VEN"

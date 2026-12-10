@@ -1,0 +1,13 @@
+name = "Lokomotiv Sofia"
+country = "BUL"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Lokomotiv"
+capacity = 22000
+
+[coach]
+name = "Aleksandar Georgiev"
+country = "BUL"

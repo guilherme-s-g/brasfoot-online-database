@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mattia Migani,GK,R,31,ITA,9,true,false,false,positioning,penalty-saving
+Mattia Cervellini,GK,R,24,SMR,8,false,false,false,positioning,reflexes
+Michael Munari,GK,R,24,ITA,3,false,false,false,positioning,reflexes
+Sebastián Mosquera,CB,R,20,COL,8,true,false,false,pace,finishing
+Angelo Gregorio,FB,L,35,ITA,8,true,false,false,tackling,finishing
+Manuel Ferrani,FB,R,24,ITA,3,true,false,false,tackling,stamina
+Giacomo Nigretti,FB,R,24,ITA,5,false,false,false,tackling,finishing
+Mirko Palazzi,FB,R,39,SMR,8,false,false,false,tackling,heading
+Lorenzo Pastorelli,MF,R,24,ITA,5,true,false,false,marking,stamina
+Simone Loiodice,MF,R,37,ITA,8,true,false,false,playmaking,passing
+Simone Errico,MF,R,24,ITA,6,true,false,false,marking,pace
+Filippo Fabbri,MF,R,24,ITA,4,false,false,false,finishing,passing
+Gianluca Turchetta,MF,R,35,ITA,4,false,false,false,playmaking,pace
+Patrick Casadio,MF,R,24,ITA,7,false,false,false,playmaking,pace
+Giacomo Zafferani,MF,R,27,SMR,10,true,false,false,playmaking,finishing
+Tommaso Bartoli,MF,R,24,ITA,6,false,false,false,tackling,heading
+Riccardo Pieri,FW,R,28,ITA,3,true,false,false,finishing,dribbling
+Lucio Peluso,FW,R,24,ITA,4,false,false,false,pace,dribbling
+Filippo Berardi,FW,R,29,SMR,5,false,false,false,dribbling,passing
+Maurice Kamouni,FW,R,24,SEN,8,false,false,false,finishing,stamina
+Imre Badalassi,FW,L,28,ITA,7,true,false,false,pace,finishing

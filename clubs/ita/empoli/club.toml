@@ -1,0 +1,13 @@
+name = "Empoli"
+country = "ITA"
+level = 12
+reputation = 2
+colors = ["#0050A0", "#FFFFFF"]
+
+[stadium]
+name = "Stadio Carlo Castellani"
+capacity = 16284
+
+[coach]
+name = "Lorenzo Tonelli"
+country = "ITA"

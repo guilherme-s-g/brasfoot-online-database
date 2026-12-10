@@ -1,0 +1,13 @@
+name = "Cultural Leonesa"
+country = "ESP"
+level = 9
+reputation = 2
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "Estadio Reino de León"
+capacity = 13346
+
+[coach]
+name = "Fernando Estévez"
+country = "ESP"

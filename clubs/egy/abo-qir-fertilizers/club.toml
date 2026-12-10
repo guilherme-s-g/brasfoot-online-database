@@ -1,0 +1,13 @@
+name = "Abo Qir Fertilizers"
+country = "EGY"
+level = 5
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Alexandria Stadium"
+capacity = 19676
+
+[coach]
+name = "Magdy Abdelaaty"
+country = "EGY"

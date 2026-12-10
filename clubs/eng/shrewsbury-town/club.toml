@@ -1,0 +1,13 @@
+name = "Shrewsbury Town"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#3050A0", "#FFFFFF"]
+
+[stadium]
+name = "New Meadow"
+capacity = 9875
+
+[coach]
+name = "Gavin Cowan"
+country = "ENG"

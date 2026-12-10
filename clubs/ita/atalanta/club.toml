@@ -1,0 +1,13 @@
+name = "Atalanta"
+country = "ITA"
+level = 20
+reputation = 4
+colors = ["#F0F0F0", "#0060B0"]
+
+[stadium]
+name = "New Balance Arena"
+capacity = 23439
+
+[coach]
+name = "Maurizio Sarri"
+country = "ITA"

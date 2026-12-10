@@ -1,0 +1,13 @@
+name = "Ulsan HD FC"
+country = "KOR"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ulsan Munsu Football Stadium"
+capacity = 37897
+
+[coach]
+name = "Kim Hyun-seok"
+country = "KOR"

@@ -1,0 +1,13 @@
+name = "Feyenoord"
+country = "NED"
+level = 17
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "De Kuip"
+capacity = 47500
+
+[coach]
+name = "Giovanni van Bronckhorst"
+country = "NED"

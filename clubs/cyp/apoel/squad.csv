@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Oliver Zelenika,GK,R,33,CRO,4,true,false,false,penalty-saving,reflexes
+Vid Belec,GK,R,36,SVN,6,false,false,false,reflexes,positioning
+Savvas Michos,GK,R,24,CYP,4,false,false,false,rushing-out,penalty-saving
+Stratos Voniatis,GK,R,24,CYP,4,false,false,false,positioning,penalty-saving
+Kostas Stafylidis,CB,R,33,GRE,5,false,false,false,tackling,marking
+Nikolas Angelopoulos,CB,R,24,CYP,6,true,false,false,tackling,stamina
+Miloš Degenek,CB,R,24,AUS,7,true,false,false,tackling,heading
+Ángel García,CB,R,24,ESP,6,false,false,false,tackling,marking
+Konstantinos Poursaitidis,FB,L,24,CYP,8,true,false,false,tackling,finishing
+Álvaro Carrillo,FB,R,24,ESP,7,true,false,false,tackling,marking
+Joan Sastre,FB,R,29,ESP,7,false,false,false,tackling,pace
+Konstantinos Giannakou,FB,R,24,CYP,7,false,false,false,tackling,heading
+Stylianos Vrontis,MF,R,22,CYP,8,true,false,false,tackling,marking
+Dálcio,MF,R,30,GNB,7,true,false,false,tackling,passing
+Dimitrios Limnios,MF,R,28,GRE,6,true,false,false,dribbling,passing
+Gustavo Manduca,MF,R,24,ITA,6,true,false,false,playmaking,passing
+Panayiotis Kattirtzis,MF,R,24,CYP,9,false,false,false,finishing,passing
+Filip Đuričić,MF,R,34,SRB,7,false,false,false,playmaking,dribbling
+Ioannis Avraamides,MF,R,24,CYP,6,false,false,false,marking,pace
+Konstantinos Laifis,MF,R,33,CYP,5,false,false,false,playmaking,passing
+Antonín Barák,MF,R,32,CZE,9,false,false,false,tackling,heading
+Facundo Pérez,MF,R,27,ARG,3,false,false,false,finishing,playmaking
+Daniel Mancini,FW,R,30,ARG,6,true,false,false,finishing,stamina
+Tasos Bakasetas,FW,R,24,GRE,4,false,false,false,dribbling,passing
+Marquinhos,FW,L,29,BRA,3,true,false,false,pace,dribbling
+Gabriel Maioli,FW,R,23,BRA,6,false,false,false,pace,finishing
+Stavros Georgiou,FW,R,24,CYP,3,false,false,false,heading,pace
+Pieros Sotiriou,FW,R,33,CYP,9,false,false,false,finishing,passing

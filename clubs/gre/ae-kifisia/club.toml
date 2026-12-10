@@ -1,0 +1,13 @@
+name = "AE Kifisia"
+country = "GRE"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Leoforos Alexandras Stadium"
+capacity = 16003
+
+[coach]
+name = "Sebastián Leto"
+country = "ARG"

@@ -1,0 +1,13 @@
+name = "Frosinone"
+country = "ITA"
+level = 15
+reputation = 2
+colors = ["#004090", "#F0D000"]
+
+[stadium]
+name = "Stadio Benito Stirpe"
+capacity = 16227
+
+[coach]
+name = "Massimiliano Alvini"
+country = "ITA"

@@ -1,0 +1,13 @@
+name = "Göztepe"
+country = "TUR"
+level = 18
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gürsel Aksel Stadium"
+capacity = 23376
+
+[coach]
+name = "Stanimir Stoilov"
+country = "BUL"

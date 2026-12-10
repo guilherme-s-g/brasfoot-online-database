@@ -1,0 +1,13 @@
+name = "FK Mlada Boleslav"
+country = "CZE"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Lokotrans Aréna"
+capacity = 5000
+
+[coach]
+name = "Aleš Majer"
+country = "CZE"

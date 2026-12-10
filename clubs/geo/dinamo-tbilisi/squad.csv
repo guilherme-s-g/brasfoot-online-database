@@ -1,0 +1,26 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lucas Flores,GK,R,24,BRA,8,true,false,false,positioning,reflexes
+Numan Kurdić,GK,R,27,BIH,8,false,false,false,positioning,penalty-saving
+Mikheil Makatsaria,GK,R,24,GEO,8,false,false,false,positioning,reflexes
+Giorgi Gvasalia,CB,R,24,GEO,6,true,false,false,tackling,marking
+Aleksandre Kalandadze,CB,R,25,GEO,5,true,false,false,tackling,heading
+Nikoloz Ugrekhelidze,CB,R,23,GEO,6,false,false,false,tackling,pace
+Marios Pourzitidis,CB,R,27,GRE,8,false,false,false,heading,stamina
+Levan Kharabadze,FB,L,26,GEO,9,true,false,false,finishing,passing
+Léo Santos,FB,R,29,BRA,7,true,false,false,stamina,tackling
+Paris Psaltis,FB,R,30,CYP,6,false,false,false,crossing,marking
+Welton,MF,R,24,BRA,9,true,false,false,tackling,marking
+Giorgi Kharaishvili,MF,R,30,GEO,9,true,false,false,finishing,passing
+Nikoloz Tkalia,MF,R,24,GEO,7,true,false,false,tackling,pace
+Nika Ninua,MF,R,27,GEO,8,false,false,false,tackling,heading
+Barnes Osei,MF,R,31,GHA,1,true,false,false,dribbling,finishing
+Luka Tsikolia,MF,R,24,GEO,9,false,false,false,marking,passing
+Lyes Houri,MF,L,30,FRA,7,false,false,false,finishing,passing
+Koba Kakashvili,MF,R,24,GEO,5,false,false,false,marking,passing
+Halid Doltmurziev,FW,R,24,GEO,4,true,false,false,dribbling,passing
+Mate Vatsadze,FW,L,38,GEO,7,true,false,false,finishing,dribbling
+Algassime Bah,FW,R,24,GUI,8,false,false,false,dribbling,finishing
+Maxime Do Couto,FW,R,30,FRA,4,false,false,false,finishing,dribbling
+Tornike Kvaratskhelia,FW,R,16,GEO,6,false,false,false,dribbling,passing
+Reziko Danelia,FW,R,24,GEO,6,false,false,false,finishing,pace
+Mathew Gbomadu,FW,R,24,GEO,4,false,false,false,finishing,heading

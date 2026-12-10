@@ -1,0 +1,13 @@
+name = "Galway United"
+country = "IRL"
+level = 5
+reputation = 1
+colors = ["#400000", "#5080B0"]
+
+[stadium]
+name = "Eamonn Deacy Park"
+capacity = 5000
+
+[coach]
+name = "John Caulfield"
+country = "IRL"

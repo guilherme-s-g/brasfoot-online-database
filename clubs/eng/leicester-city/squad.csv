@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jakub Stolarczyk,GK,R,26,POL,5,true,false,false,reflexes,penalty-saving
+David Cornell,GK,R,35,WAL,5,false,false,false,reflexes,penalty-saving
+Franco Ravizzoli,GK,R,29,ARG,6,false,false,false,positioning,reflexes
+Alex Mccarthy,GK,R,37,ENG,5,false,false,false,reflexes,penalty-saving
+Stevie Bausor,GK,R,24,ENG,6,false,false,false,positioning,reflexes
+Ben Nelson,CB,R,22,ENG,6,true,false,false,stamina,pace
+Caleb Okoli,CB,R,25,ITA,7,true,false,false,tackling,marking
+Harry Souttar,CB,R,28,AUS,5,false,false,false,heading,marking
+Warren O'Hora,CB,R,27,IRL,3,false,false,false,tackling,marking
+Christian McFarlane,CB,R,19,ENG,4,false,false,false,tackling,finishing
+Ilari Kangasniemi,CB,R,19,FIN,5,false,false,false,tackling,marking
+Olabade Aluko,FB,L,20,ENG,6,false,false,false,pace,stamina
+Luke Thomas,FB,L,25,ENG,4,true,false,false,stamina,pace
+Jayden Joseph,FB,R,20,ENG,6,true,false,false,pace,dribbling
+Woyo Coulibaly,FB,R,27,MLI,4,false,false,false,crossing,passing
+John Lundstram,MF,R,32,ENG,10,true,false,false,stamina,passing
+Wes Burns,MF,R,32,WAL,5,true,false,false,pace,stamina
+Conor Chaplin,MF,L,29,ENG,5,true,false,false,pace,finishing
+Liam Cullen,MF,L,27,WAL,1,true,false,false,pace,stamina
+Will Smallbone,MF,R,26,IRL,6,false,false,false,stamina,passing
+Harry Howell,MF,R,18,ENG,8,false,false,false,tackling,passing
+Tommy Watson,MF,R,20,ENG,8,false,false,false,playmaking,pace
+Louis Page,MF,R,18,ENG,7,false,false,false,pace,dribbling
+Kamari Doyle,MF,R,21,ENG,6,false,false,false,pace,dribbling
+Sammy Braybrooke,MF,R,22,ENG,7,false,false,false,passing,playmaking
+Will Alves,MF,L,21,ENG,5,false,false,false,dribbling,passing
+Admir Bristrić,FW,R,23,BIH,4,true,false,false,finishing,dribbling
+Bobby De Cordova Reid,FW,R,33,JAM,6,false,false,false,playmaking,dribbling
+Emil Riis,FW,R,28,DEN,7,true,false,false,pace,finishing

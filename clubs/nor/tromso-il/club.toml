@@ -1,0 +1,13 @@
+name = "Tromsø IL"
+country = "NOR"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Romssa Arena"
+capacity = 6691
+
+[coach]
+name = "Jørgen Vik"
+country = "NOR"

@@ -1,0 +1,13 @@
+name = "NK Hrvace"
+country = "CRO"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gradski stadion Hrvace"
+capacity = 2000
+
+[coach]
+name = "Grgica Kovač"
+country = "CRO"

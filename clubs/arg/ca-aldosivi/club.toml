@@ -1,0 +1,13 @@
+name = "CA Aldosivi"
+country = "ARG"
+level = 12
+reputation = 2
+colors = ["#F0C000", "#000000"]
+
+[stadium]
+name = "José María Minella"
+capacity = 35180
+
+[coach]
+name = "Javier Sanguinetti"
+country = "ARG"

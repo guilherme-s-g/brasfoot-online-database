@@ -1,0 +1,13 @@
+name = "Kyoto Sanga"
+country = "JPN"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Sanga Stadium by Kyocera"
+capacity = 21269
+
+[coach]
+name = "Ranko Popović"
+country = "SRB"

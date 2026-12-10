@@ -1,0 +1,13 @@
+name = "Club A.B.B."
+country = "BOL"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Municipal de El Alto"
+capacity = 25000
+
+[coach]
+name = "Sebastián Núñez"
+country = "BOL"

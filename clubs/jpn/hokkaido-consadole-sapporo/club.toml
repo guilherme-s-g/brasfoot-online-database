@@ -1,0 +1,13 @@
+name = "Hokkaido Consadole Sapporo"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Sapporo Dome"
+capacity = 38794
+
+[coach]
+name = "Kenta Kawai"
+country = "JPN"

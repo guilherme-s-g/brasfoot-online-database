@@ -1,0 +1,13 @@
+name = "MAS Fès"
+country = "MAR"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "El Bachir Stadium"
+capacity = 20000
+
+[coach]
+name = "Amine El Karma"
+country = "MAR"

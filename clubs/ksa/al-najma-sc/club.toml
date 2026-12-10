@@ -1,0 +1,13 @@
+name = "Al-Najma SC"
+country = "KSA"
+level = 9
+reputation = 2
+colors = ["#106030", "#FFFFFF"]
+
+[stadium]
+name = "Al-Najma Club Stadium"
+capacity = 3000
+
+[coach]
+name = "Jorge Mendonça"
+country = "KSA"

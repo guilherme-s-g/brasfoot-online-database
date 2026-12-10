@@ -1,0 +1,13 @@
+name = "FCSB"
+country = "ROU"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arena Națională"
+capacity = 55634
+
+[coach]
+name = "Laurențiu Reghecampf"
+country = "ROU"

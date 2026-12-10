@@ -1,0 +1,13 @@
+name = "Atlético Madrid"
+country = "ESP"
+level = 23
+reputation = 5
+colors = ["#201050", "#F0F0F0"]
+
+[stadium]
+name = "Estadio Riyadh Air Metropolitano"
+capacity = 70813
+
+[coach]
+name = "Diego Simeone"
+country = "ARG"

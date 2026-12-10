@@ -1,0 +1,13 @@
+name = "KV Mechelen"
+country = "BEL"
+level = 13
+reputation = 3
+colors = ["#E0B040", "#FFFFFF"]
+
+[stadium]
+name = "AFAS-stadion Achter de Kazerne"
+capacity = 16700
+
+[coach]
+name = "Frederik Vanderbiest"
+country = "BEL"

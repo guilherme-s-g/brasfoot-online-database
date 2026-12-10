@@ -1,0 +1,13 @@
+name = "Polissya Zhytomyr"
+country = "UKR"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Tsentralnyi Stadion, Zhytomyr"
+capacity = 5928
+
+[coach]
+name = "Ruslan Rotan"
+country = "UKR"

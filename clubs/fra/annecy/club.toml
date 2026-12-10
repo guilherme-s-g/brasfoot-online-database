@@ -1,0 +1,13 @@
+name = "Annecy"
+country = "FRA"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#E00000"]
+
+[stadium]
+name = "Parc des Sports"
+capacity = 15660
+
+[coach]
+name = "Laurent Guyot"
+country = "FRA"

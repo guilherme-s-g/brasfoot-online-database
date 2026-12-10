@@ -1,0 +1,13 @@
+name = "RC Celta"
+country = "ESP"
+level = 18
+reputation = 4
+colors = ["#F00020", "#FFFFFF"]
+
+[stadium]
+name = "Estadio ABANCA Balaídos"
+capacity = 24870
+
+[coach]
+name = "Claudio Giráldez"
+country = "ESP"

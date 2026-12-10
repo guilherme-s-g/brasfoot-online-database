@@ -1,0 +1,13 @@
+name = "Northampton Town"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#A01030", "#FFFFFF"]
+
+[stadium]
+name = "Sixfields Stadium"
+capacity = 8203
+
+[coach]
+name = "Neo Hoskins"
+country = "BRA"

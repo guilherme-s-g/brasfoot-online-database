@@ -1,0 +1,14 @@
+name = "Sport"
+country = "BRA"
+state = "PE"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ilha do Retiro"
+capacity = 32983
+
+[coach]
+name = "Mariano Soso"
+country = "ARG"

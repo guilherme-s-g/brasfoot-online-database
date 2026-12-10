@@ -1,0 +1,13 @@
+name = "Tochigi City"
+country = "JPN"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "City Football Station"
+capacity = 5129
+
+[coach]
+name = "Naoki Imaya"
+country = "JPN"

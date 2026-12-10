@@ -1,0 +1,13 @@
+name = "Liaoning Tieren"
+country = "CHN"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Tiexi Stadium"
+capacity = 40000
+
+[coach]
+name = "Seo Jung-won"
+country = "CHN"

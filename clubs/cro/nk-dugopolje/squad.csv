@@ -1,0 +1,24 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Borna Buljan,GK,R,24,CRO,4,true,false,false,positioning,rushing-out
+Petar Mijatović,GK,R,24,CRO,3,false,false,false,reflexes,positioning
+Ante Gagula,CB,R,24,CRO,4,false,false,false,tackling,marking
+Roko Kurtovic,CB,R,28,CRO,3,true,false,false,tackling,marking
+Dominik Balic,CB,R,30,CRO,7,true,false,false,marking,heading
+Luka Kuvačić,FB,L,24,CRO,6,true,false,false,tackling,marking
+Marin Karabatic,FB,R,27,CRO,7,true,false,false,pace,crossing
+Haris Kozarac,FB,R,24,SUI,4,false,false,false,tackling,stamina
+Bruno Knežević,FB,R,24,CRO,8,false,false,false,tackling,stamina
+Ante Bašić,MF,R,24,CRO,8,true,false,false,playmaking,dribbling
+Andrija Balic,MF,R,29,CRO,5,true,false,false,tackling,passing
+Mijo Caktas,MF,L,34,CRO,5,true,false,false,dribbling,pace
+Sacha Marasović,MF,R,28,CRO,3,true,false,false,tackling,finishing
+Jonan Tan,MF,R,20,SGP,9,false,false,false,tackling,passing
+Josip Vuković,MF,R,34,CRO,7,false,false,false,dribbling,passing
+Andro Sokač,MF,R,24,CRO,6,false,false,false,dribbling,passing
+Festim Shatri,MF,R,24,CRO,7,false,false,false,tackling,heading
+Roko Ančić,MF,R,24,CRO,7,false,false,false,tackling,marking
+Bruno Zdunic,FW,R,26,CRO,7,true,false,false,dribbling,finishing
+Ante Živković,FW,R,33,CRO,4,true,false,false,dribbling,passing
+Stipe Musura,FW,R,20,CRO,6,false,false,false,pace,finishing
+Brice Ghussein,FW,R,24,FRA,6,false,false,false,finishing,heading
+Leo Peric,FW,L,25,SUI,4,false,false,false,dribbling,finishing

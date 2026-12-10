@@ -1,0 +1,13 @@
+name = "FC Ingolstadt 04"
+country = "GER"
+level = 9
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Audi Sportpark"
+capacity = 15200
+
+[coach]
+name = "Achim Beierlorzer"
+country = "GER"

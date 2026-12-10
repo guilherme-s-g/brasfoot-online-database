@@ -1,0 +1,13 @@
+name = "Internacional de Bogotá"
+country = "COL"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Metropolitano de Techo"
+capacity = 10000
+
+[coach]
+name = "Ricardo Valiño"
+country = "ARG"

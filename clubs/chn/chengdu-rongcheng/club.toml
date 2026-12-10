@@ -1,0 +1,13 @@
+name = "Chengdu Rongcheng"
+country = "CHN"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Phoenix Hill Football Stadium"
+capacity = 50695
+
+[coach]
+name = "John Aloisi"
+country = "AUS"

@@ -1,0 +1,14 @@
+name = "Juventude"
+country = "BRA"
+state = "RS"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Alfredo Jaconi"
+capacity = 19924
+
+[coach]
+name = "Maurício Barbieri"
+country = "BRA"

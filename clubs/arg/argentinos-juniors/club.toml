@@ -1,0 +1,13 @@
+name = "Argentinos Juniors"
+country = "ARG"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#005090"]
+
+[stadium]
+name = "Diego Armando Maradona"
+capacity = 25000
+
+[coach]
+name = "Nicolás Diez"
+country = "ARG"

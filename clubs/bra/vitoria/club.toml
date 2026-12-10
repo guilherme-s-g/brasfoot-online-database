@@ -1,0 +1,14 @@
+name = "Vitória"
+country = "BRA"
+state = "BA"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Barradão"
+capacity = 30793
+
+[coach]
+name = "Rafael Lacerda"
+country = "BRA"

@@ -1,0 +1,13 @@
+name = "Gyeongnam FC"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Changwon Football Center"
+capacity = 15071
+
+[coach]
+name = "Bae Sung-jae"
+country = "KOR"

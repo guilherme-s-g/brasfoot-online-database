@@ -1,0 +1,13 @@
+name = "FC Rostov"
+country = "RUS"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rostov Arena"
+capacity = 45000
+
+[coach]
+name = "Dmitri Kirichenko"
+country = "RUS"

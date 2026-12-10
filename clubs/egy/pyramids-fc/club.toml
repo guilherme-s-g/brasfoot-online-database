@@ -1,0 +1,13 @@
+name = "Pyramids FC"
+country = "EGY"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "30 June Stadium"
+capacity = 30000
+
+[coach]
+name = "Rhulani Mokwena"
+country = "EGY"

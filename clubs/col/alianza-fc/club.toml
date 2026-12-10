@@ -1,0 +1,13 @@
+name = "Alianza FC"
+country = "COL"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Armando Maestre Pavajeau"
+capacity = 11000
+
+[coach]
+name = "Flabio Torres"
+country = "COL"

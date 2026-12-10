@@ -1,0 +1,13 @@
+name = "NK Veres Rivne"
+country = "UKR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Avanhard Stadium"
+capacity = 20000
+
+[coach]
+name = "Oleh Shandruk"
+country = "UKR"

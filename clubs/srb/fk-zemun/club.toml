@@ -1,0 +1,13 @@
+name = "FK Zemun"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadium Dragan Džajić"
+capacity = 4000
+
+[coach]
+name = "Gjorgji Mojsov"
+country = "MKD"

@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Haralds Kalnins,GK,R,24,LVA,4,true,false,false,positioning,rushing-out
+Ralfs Sakalis,GK,R,24,LVA,9,false,false,false,penalty-saving,reflexes
+Toki Yamamura,CB,R,24,JPN,3,true,false,false,tackling,marking
+Ernests Kalnins,CB,R,24,LVA,9,true,false,false,tackling,stamina
+Mārcis Ērglis,CB,R,24,LVA,5,false,false,false,marking,pace
+Lenny Manisa,CB,R,24,FRA,5,false,false,false,tackling,heading
+Rodzers Krasts,FB,L,24,LVA,3,true,false,false,tackling,finishing
+Ņikita Cepeļevs,FB,R,24,LVA,3,true,false,false,heading,stamina
+Rinalds Freilihs,FB,R,24,LVA,8,false,false,false,heading,stamina
+Matiss Jurka,FB,R,24,LVA,6,false,false,false,heading,stamina
+Vladimirs Stepanovs,MF,R,24,LVA,6,true,false,false,playmaking,finishing
+Fraj Kayramani,MF,L,24,TUN,7,true,false,false,passing,finishing
+Jekabs Vagars,MF,R,24,LVA,5,true,false,false,marking,pace
+Adrians Bannikovs,MF,R,24,LVA,6,true,false,false,tackling,pace
+Arturs Berzins,MF,R,24,LVA,5,false,false,false,marking,pace
+Igors Kulitis,MF,R,24,LVA,7,false,false,false,playmaking,passing
+Alekss Tkacenko,MF,R,24,LVA,6,false,false,false,tackling,passing
+Wataru Abe,MF,R,24,JPN,4,false,false,false,playmaking,finishing
+Rojs Buss,MF,R,24,LVA,5,false,false,false,tackling,passing
+Ralfs Streiba,MF,R,24,LVA,4,false,false,false,playmaking,passing
+Gleilson Lopes,FW,R,24,BRA,3,true,false,false,finishing,heading
+Daniils Cepelevs,FW,R,24,LVA,7,true,false,false,finishing,heading
+Mahamadou Dembele,FW,R,24,MLI,3,false,false,false,heading,pace
+Pape Doudou,FW,R,24,SEN,8,false,false,false,pace,dribbling

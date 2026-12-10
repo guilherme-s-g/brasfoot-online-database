@@ -1,0 +1,13 @@
+name = "Notts County"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#A09060", "#000000"]
+
+[stadium]
+name = "Meadow Lane"
+capacity = 19841
+
+[coach]
+name = "Martin Paterson"
+country = "NIR"

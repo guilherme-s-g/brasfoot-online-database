@@ -1,0 +1,13 @@
+name = "FC Seoul"
+country = "KOR"
+level = 13
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Seoul World Cup Stadium"
+capacity = 66704
+
+[coach]
+name = "Kim Gi-dong"
+country = "KOR"

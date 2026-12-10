@@ -1,0 +1,13 @@
+name = "Real Betis Balompié"
+country = "ESP"
+level = 20
+reputation = 4
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Estadio La Cartuja de Sevilla"
+capacity = 70000
+
+[coach]
+name = "Manuel Pellegrini"
+country = "CHI"

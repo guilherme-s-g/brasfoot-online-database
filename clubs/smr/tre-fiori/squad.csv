@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Michele Nardi,GK,R,40,ITA,4,false,false,false,penalty-saving,reflexes
+Massimo Francioni,GK,R,24,SMR,6,true,false,false,positioning,rushing-out
+Michele Berardi,GK,R,24,SMR,8,false,false,false,positioning,reflexes
+Alessandro D'Addario,CB,R,29,SMR,8,true,false,false,marking,pace
+Mattia Sancisi,CB,R,24,SMR,5,true,false,false,heading,stamina
+Simone Rea,CB,R,24,ITA,8,false,false,false,heading,stamina
+Tom Syku,CB,R,24,ITA,7,false,false,false,tackling,marking
+Alex Sirri,FB,L,24,ITA,4,true,false,false,tackling,marking
+Federico Pesaresi,FB,R,24,ITA,7,true,false,false,tackling,marking
+Alberto Guerra,FB,R,24,SMR,9,false,false,false,tackling,pace
+Simone Giocondi,FB,R,24,ITA,5,false,false,false,tackling,marking
+Brando Sami,MF,R,24,ITA,5,true,false,false,finishing,passing
+Luca Censoni,MF,R,30,SMR,5,true,false,false,tackling,marking
+"ill|Дольчини, Федерико|ru|lt=Federico Dolcini",MF,R,24,SMR,9,true,false,false,dribbling,passing
+Federico Benedettini,MF,R,24,ITA,5,true,false,false,playmaking,passing
+Pietro Mengucci,MF,R,24,ITA,4,false,false,false,finishing,passing
+Nicko Sensoli,MF,R,24,SMR,5,false,false,false,tackling,finishing
+Luca Terenzi,MF,R,24,SMR,5,false,false,false,playmaking,finishing
+Federico Ciccione,FW,R,24,ITA,9,true,false,false,heading,pace
+Matteo Prandelli,FW,R,38,ITA,5,false,false,false,dribbling,finishing
+Tommaso Bernardi,FW,R,24,ITA,8,true,false,false,finishing,dribbling
+Joas van Nek,FW,R,24,NED,8,false,false,false,finishing,dribbling
+Filippo Mancini,FW,R,24,ITA,7,false,false,false,heading,pace
+Mario Ferri,FW,R,39,ITA,8,false,false,false,finishing,passing

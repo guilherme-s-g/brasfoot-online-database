@@ -1,0 +1,13 @@
+name = "Crewe Alexandra"
+country = "ENG"
+level = 7
+reputation = 1
+colors = ["#F0F0F0", "#000020"]
+
+[stadium]
+name = "Gresty Road"
+capacity = 10153
+
+[coach]
+name = "Lee Bell"
+country = "ENG"

@@ -1,0 +1,13 @@
+name = "NK Istra 1961"
+country = "CRO"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Aldo Drosina"
+capacity = 9921
+
+[coach]
+name = "Javier Cabello"
+country = "ESP"

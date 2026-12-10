@@ -1,0 +1,13 @@
+name = "Colo-Colo"
+country = "CHI"
+level = 18
+reputation = 3
+colors = ["#efefef", "#000000"]
+
+[stadium]
+name = "Monumental David Arellano"
+capacity = 43667
+
+[coach]
+name = "Fernando Ortiz"
+country = "ARG"

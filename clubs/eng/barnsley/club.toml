@@ -1,0 +1,13 @@
+name = "Barnsley"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Oakwell"
+capacity = 23287
+
+[coach]
+name = "Daniel Stendel"
+country = "GER"

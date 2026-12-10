@@ -1,0 +1,13 @@
+name = "FC Tokyo"
+country = "JPN"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ajinomoto Stadium"
+capacity = 47851
+
+[coach]
+name = "Rikizo Matsuhashi"
+country = "JPN"

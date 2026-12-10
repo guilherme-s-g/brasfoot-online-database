@@ -1,0 +1,13 @@
+name = "Al-Rayyan SC"
+country = "QAT"
+level = 17
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ahmad bin Ali Stadium"
+capacity = 47343
+
+[coach]
+name = "Vicente Moreno"
+country = "ESP"

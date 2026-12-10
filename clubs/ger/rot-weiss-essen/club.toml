@@ -1,0 +1,13 @@
+name = "Rot-Weiss Essen"
+country = "GER"
+level = 10
+reputation = 2
+colors = ["#F00000", "#F0F0F0"]
+
+[stadium]
+name = "Stadion an der Hafenstraße"
+capacity = 19962
+
+[coach]
+name = "Uwe Koschinat"
+country = "GER"

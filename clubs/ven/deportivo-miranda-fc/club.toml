@@ -1,0 +1,13 @@
+name = "Deportivo Miranda FC"
+country = "VEN"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Estadio Brígido Iriarte"
+capacity = 10000
+
+[coach]
+name = "Andrea Fabri"
+country = "VEN"

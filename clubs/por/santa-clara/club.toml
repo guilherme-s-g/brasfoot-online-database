@@ -1,0 +1,13 @@
+name = "Santa Clara"
+country = "POR"
+level = 13
+reputation = 3
+colors = ["#C03020", "#F0F0F0"]
+
+[stadium]
+name = "Estádio de São Miguel"
+capacity = 12500
+
+[coach]
+name = "Petit"
+country = "POR"

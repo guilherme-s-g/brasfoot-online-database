@@ -1,0 +1,13 @@
+name = "Baltika Kaliningrad"
+country = "RUS"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Kaliningrad Stadium"
+capacity = 35016
+
+[coach]
+name = "Andrey Talalayev"
+country = "RUS"

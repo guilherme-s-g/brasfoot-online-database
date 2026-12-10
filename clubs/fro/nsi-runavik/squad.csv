@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Kristian Joensen,GK,R,24,FRO,7,true,false,false,positioning,penalty-saving
+Tom Amos,GK,R,28,SWE,7,false,false,false,positioning,penalty-saving
+Dánial Danielsen,GK,R,24,FRO,6,false,false,false,positioning,penalty-saving
+Viljormur Davidsen,CB,R,35,FRO,9,false,false,false,tackling,stamina
+Daniel Obbekjær,CB,R,24,DEN,6,true,false,false,tackling,marking
+Alex Freyr Elísson,CB,R,24,ISL,5,true,false,false,tackling,pace
+Pætur Hentze,FB,L,24,FRO,6,true,false,false,tackling,pace
+Filip Drinic,FB,R,24,SWE,6,true,false,false,marking,pace
+Jann Benjaminsen,FB,R,29,FRO,3,false,false,false,tackling,heading
+Bárður Hansen,FB,R,34,FRO,4,false,false,false,tackling,pace
+Sammy Skytte,MF,R,29,DEN,7,true,false,false,playmaking,passing
+Beinir Nolsøe,MF,R,20,FRO,9,true,false,false,marking,passing
+Aron Knudsen,MF,R,23,FRO,8,true,false,false,finishing,playmaking
+Brandur Hendriksson,MF,R,31,FRO,5,true,false,false,playmaking,dribbling
+Marius Kryger Lindh,MF,R,27,DEN,3,false,false,false,playmaking,pace
+Morits Heini Mortensen,MF,R,24,FRO,7,false,false,false,tackling,marking
+Benadiktus Olsen,MF,R,24,FRO,9,false,false,false,finishing,passing
+Emil Weihe Joensen,MF,R,24,FRO,5,false,false,false,marking,pace
+Tobias Hestad,FW,R,26,NOR,5,true,false,false,finishing,passing
+Klæmint Andrasson Olsen,FW,R,24,FRO,7,true,false,false,finishing,stamina
+Petur Knudsen,FW,R,28,FRO,5,false,false,false,heading,pace
+Markus Danielsen,FW,R,24,FRO,8,false,false,false,finishing,heading
+Michał Przybylski,FW,R,29,POL,6,false,false,false,finishing,heading
+Meinhard Olsen,FW,R,29,FRO,5,false,false,false,finishing,passing

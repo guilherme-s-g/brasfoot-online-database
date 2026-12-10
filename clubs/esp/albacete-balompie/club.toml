@@ -1,0 +1,13 @@
+name = "Albacete Balompié"
+country = "ESP"
+level = 13
+reputation = 3
+colors = ["#505050", "#FFFFFF"]
+
+[stadium]
+name = "Estadio Carlos Belmonte"
+capacity = 17524
+
+[coach]
+name = "Joseba Etxeberria"
+country = "ESP"

@@ -1,0 +1,31 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Alan Liebeskind,GK,R,41,VEN,5,false,false,false,rushing-out,penalty-saving
+Daniel Iemma,GK,R,24,VEN,6,true,false,false,positioning,rushing-out
+Edixson González,GK,R,36,VEN,5,false,false,false,penalty-saving,reflexes
+Adrián Martínez,CB,L,34,VEN,4,false,false,false,tackling,heading
+Karin Saab,CB,R,25,VEN,7,true,false,false,tackling,marking
+Luis Vergara,CB,R,24,COL,6,true,false,false,tackling,marking
+Julio Machado,CB,R,24,VEN,8,false,false,false,tackling,stamina
+Johan Micolta,CB,R,24,VEN,4,false,false,false,tackling,stamina
+Anthony Matos,CB,R,24,VEN,5,false,false,false,tackling,pace
+Danny Hernández,CB,R,24,VEN,6,false,false,false,tackling,pace
+José González,CB,R,24,VEN,6,false,false,false,tackling,heading
+Ángel Faria,CB,R,24,VEN,7,false,false,false,heading,stamina
+Jorbert Trillo,FB,R,24,VEN,6,true,false,false,tackling,finishing
+Christian Gómez,FB,R,24,VEN,6,false,false,false,tackling,marking
+José Luis Granados,FB,R,40,VEN,6,false,false,false,tackling,heading
+Argenis Gómez,MF,R,24,VEN,4,true,false,false,tackling,pace
+Édgar Jiménez,MF,R,42,VEN,7,true,false,false,playmaking,dribbling
+Pierangelo Pagnano,MF,R,24,VEN,7,true,false,false,playmaking,passing
+Francisco Pol Hurtado,MF,R,39,VEN,8,false,false,false,tackling,finishing
+Andrés Godoy,MF,R,24,VEN,7,false,false,false,tackling,pace
+Arnold López,MF,R,24,VEN,9,false,false,false,marking,passing
+Josmar Zambrano,MF,R,34,VEN,5,false,false,false,pace,crossing
+Alfredo Mendoza,FW,R,24,VEN,6,true,false,false,pace,finishing
+Richard Blanco,FW,R,44,VEN,6,true,false,false,dribbling,pace
+Darwin Gómez,FW,R,35,VEN,6,false,false,false,crossing,pace
+Gustavo Páez,FW,R,36,VEN,4,false,false,false,heading,pace
+Pedro Zaragoza,FW,R,24,VEN,4,false,false,false,finishing,heading
+Mynor Escoe,FW,R,35,CRC,6,false,false,false,heading,pace
+Andrés Saavedra,FW,R,26,VEN,5,false,false,false,passing,finishing
+Víctor Navas,FW,R,26,VEN,5,false,false,false,finishing,pace

@@ -1,0 +1,13 @@
+name = "SC Freiburg"
+country = "GER"
+level = 17
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Europa-Park Stadion"
+capacity = 34700
+
+[coach]
+name = "Julian Schuster"
+country = "GER"

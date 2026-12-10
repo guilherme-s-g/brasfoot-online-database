@@ -1,0 +1,13 @@
+name = "SK Sturm Graz"
+country = "AUT"
+level = 13
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Merkur-Arena"
+capacity = 16364
+
+[coach]
+name = "Fabio Ingolitsch"
+country = "AUT"

@@ -1,0 +1,13 @@
+name = "Bolton Wanderers"
+country = "ENG"
+level = 12
+reputation = 2
+colors = ["#203070", "#FFFFFF"]
+
+[stadium]
+name = "Toughsheet Community Stadium"
+capacity = 28723
+
+[coach]
+name = "Steven Schumacher"
+country = "ENG"

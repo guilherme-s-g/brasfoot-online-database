@@ -1,0 +1,13 @@
+name = "FC Viktoria Plzen"
+country = "CZE"
+level = 17
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Doosan Arena"
+capacity = 11700
+
+[coach]
+name = "Radoslav Kováč"
+country = "CZE"

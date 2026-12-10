@@ -1,0 +1,13 @@
+name = "Strasbourg"
+country = "FRA"
+level = 17
+reputation = 3
+colors = ["#0090E0", "#F0F0F0"]
+
+[stadium]
+name = "Stade de la Meinau"
+capacity = 32000
+
+[coach]
+name = "Vítor Matos"
+country = "POR"

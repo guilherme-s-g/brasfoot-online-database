@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Ilija Đilas,GK,R,24,CRO,8,true,false,false,positioning,rushing-out
+Filip Kovačević,GK,R,24,CRO,5,false,false,false,reflexes,positioning
+Ivan Kovacic,GK,R,20,CRO,6,false,false,false,positioning,reflexes
+Luka Miletić,CB,R,24,BIH,6,false,false,false,tackling,marking
+Luka Cubel,CB,L,28,CRO,7,true,false,false,tackling,pace
+Zarko Dominik Jakovljevic,CB,R,21,CRO,5,false,false,false,tackling,stamina
+Rino Grubisic,CB,R,22,CRO,5,false,false,false,marking,tackling
+Adam Benic,FB,L,27,CRO,6,true,false,false,tackling,stamina
+Ante Bolanča,FB,R,24,CRO,5,true,false,false,tackling,pace
+Chigozie Ihejiofor,FB,R,20,NGA,6,false,false,false,tackling,pace
+Guilherme,FB,R,23,BRA,3,false,false,false,heading,passing
+Mateo Pajić,MF,R,24,CRO,4,true,false,false,tackling,passing
+Aleksa Raca,MF,R,21,BIH,6,false,false,false,passing,tackling
+Filip Hrs,MF,R,23,CRO,4,true,false,false,tackling,passing
+Fran Svraka,MF,L,21,CRO,6,true,false,false,pace,dribbling
+Luka Romac,MF,R,24,CRO,6,false,false,false,marking,stamina
+Fran Pecek,MF,R,20,CRO,1,false,false,false,dribbling,passing
+Damjan Mugoša,FW,R,23,MNE,8,true,false,false,finishing,heading
+Samid Akanni,FW,L,23,USA,7,false,false,false,finishing,stamina
+Róbert Rétyi,FW,R,26,HUN,5,true,false,false,finishing,pace
+Petar Korov,FW,R,22,CRO,6,false,false,false,pace,crossing

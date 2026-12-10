@@ -1,0 +1,13 @@
+name = "Wigan Athletic"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#006030"]
+
+[stadium]
+name = "Brick Community Stadium"
+capacity = 25138
+
+[coach]
+name = "Gary Caldwell"
+country = "SCO"

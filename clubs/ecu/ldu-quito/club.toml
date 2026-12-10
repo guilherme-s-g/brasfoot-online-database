@@ -1,0 +1,13 @@
+name = "LDU Quito"
+country = "ECU"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rodrigo Paz Delgado"
+capacity = 41575
+
+[coach]
+name = "Gustavo Álvarez"
+country = "ARG"

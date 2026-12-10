@@ -1,0 +1,13 @@
+name = "FK Cukaricki"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Čukarički Stadium"
+capacity = 4070
+
+[coach]
+name = "Mihajlo Trajković"
+country = "SRB"

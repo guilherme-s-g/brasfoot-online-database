@@ -1,0 +1,13 @@
+name = "Monza"
+country = "ITA"
+level = 15
+reputation = 3
+colors = ["#E00020", "#F0F0F0"]
+
+[stadium]
+name = "Stadio Brianteo"
+capacity = 17102
+
+[coach]
+name = "Ivan Jurić"
+country = "CRO"

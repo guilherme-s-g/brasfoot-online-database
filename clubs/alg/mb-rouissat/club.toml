@@ -1,0 +1,13 @@
+name = "MB Rouissat"
+country = "ALG"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "18 February Stadium"
+capacity = 18000
+
+[coach]
+name = "Abdelhaq Belaid"
+country = "ALG"

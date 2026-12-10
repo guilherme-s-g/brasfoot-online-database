@@ -1,0 +1,13 @@
+name = "Independiente"
+country = "ARG"
+level = 15
+reputation = 3
+colors = ["#E01020", "#F0F0F0"]
+
+[stadium]
+name = "Libertadores de América - Ricardo Enrique Bochini"
+capacity = 52853
+
+[coach]
+name = "Jadson Viera"
+country = "BRA"

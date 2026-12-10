@@ -1,0 +1,13 @@
+name = "Tranmere Rovers"
+country = "ENG"
+level = 7
+reputation = 1
+colors = ["#F0F0F0", "#003090"]
+
+[stadium]
+name = "Prenton Park"
+capacity = 16587
+
+[coach]
+name = "Darrell Clarke"
+country = "ENG"

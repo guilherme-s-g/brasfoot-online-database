@@ -1,0 +1,13 @@
+name = "Odisha FC"
+country = "IND"
+level = 4
+reputation = 1
+colors = ["#101040", "#FFFFFF"]
+
+[stadium]
+name = "Kalinga Stadium"
+capacity = 15000
+
+[coach]
+name = "TG Purushothaman"
+country = "IND"

@@ -1,0 +1,13 @@
+name = "Celtic"
+country = "SCO"
+level = 18
+reputation = 4
+colors = ["#80C0A0", "#FFFFFF"]
+
+[stadium]
+name = "Celtic Park"
+capacity = 60411
+
+[coach]
+name = "Martin O'Neill"
+country = "NIR"

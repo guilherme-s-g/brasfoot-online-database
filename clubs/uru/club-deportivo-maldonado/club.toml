@@ -1,0 +1,13 @@
+name = "Club Deportivo Maldonado"
+country = "URU"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Estadio Domingo Burgueño, Maldonado, Uruguay"
+capacity = 22000
+
+[coach]
+name = "Gabriel Di Noia"
+country = "URU"

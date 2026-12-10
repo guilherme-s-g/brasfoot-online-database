@@ -1,0 +1,13 @@
+name = "Suwon Samsung Bluewings"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Suwon World Cup Stadium"
+capacity = 44031
+
+[coach]
+name = "Lee Jung-hyo"
+country = "KOR"

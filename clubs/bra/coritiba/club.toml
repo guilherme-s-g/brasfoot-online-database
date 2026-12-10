@@ -1,0 +1,14 @@
+name = "Coritiba"
+country = "BRA"
+state = "PR"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Couto Pereira"
+capacity = 40502
+
+[coach]
+name = "Guilherme Bossle"
+country = "BRA"

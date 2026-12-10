@@ -1,0 +1,13 @@
+name = "Bastia"
+country = "FRA"
+level = 6
+reputation = 2
+colors = ["#0050D0", "#F0F0F0"]
+
+[stadium]
+name = "Stade Armand-Cesari"
+capacity = 16048
+
+[coach]
+name = "Laurent Peyrelade"
+country = "FRA"

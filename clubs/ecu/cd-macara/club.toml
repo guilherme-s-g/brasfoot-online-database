@@ -1,0 +1,13 @@
+name = "CD Macará"
+country = "ECU"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Bellavista Universidad Indoamérica"
+capacity = 16467
+
+[coach]
+name = "Guillermo Sanguinetti"
+country = "URU"

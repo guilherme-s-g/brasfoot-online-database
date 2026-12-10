@@ -1,0 +1,13 @@
+name = "Roma"
+country = "ITA"
+level = 21
+reputation = 4
+colors = ["#800010", "#F0B000"]
+
+[stadium]
+name = "Stadio Olimpico"
+capacity = 70634
+
+[coach]
+name = "Gian Piero Gasperini"
+country = "ITA"

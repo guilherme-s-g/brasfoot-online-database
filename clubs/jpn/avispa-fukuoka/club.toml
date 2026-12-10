@@ -1,0 +1,13 @@
+name = "Avispa Fukuoka"
+country = "JPN"
+level = 12
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Best Denki Stadium"
+capacity = 21546
+
+[coach]
+name = "Hiroshi Jofuku"
+country = "JPN"

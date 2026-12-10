@@ -1,0 +1,13 @@
+name = "SC Preußen Münster"
+country = "GER"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#101010"]
+
+[stadium]
+name = "LVM-Preußenstadion"
+capacity = 14300
+
+[coach]
+name = "Kieran Schulze-Marmeling"
+country = "GER"

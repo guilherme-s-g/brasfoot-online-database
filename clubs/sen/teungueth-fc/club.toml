@@ -1,0 +1,13 @@
+name = "Teungueth FC"
+country = "SEN"
+level = 8
+reputation = 2
+colors = ["#B09000", "#FFFFFF"]
+
+[stadium]
+name = "Stade Ngalandou Diouf"
+capacity = 7500
+
+[coach]
+name = "Beau Saliou Touré"
+country = "SEN"

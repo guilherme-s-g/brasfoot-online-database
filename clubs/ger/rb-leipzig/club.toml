@@ -1,0 +1,13 @@
+name = "RB Leipzig"
+country = "GER"
+level = 20
+reputation = 4
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Red Bull Arena"
+capacity = 47800
+
+[coach]
+name = "Martín Demichelis"
+country = "ARG"

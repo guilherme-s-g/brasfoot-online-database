@@ -1,0 +1,13 @@
+name = "Casa Pia"
+country = "POR"
+level = 13
+reputation = 3
+colors = ["#000000", "#C0C0C0"]
+
+[stadium]
+name = "Estádio Municipal de Rio Maior, at Rio Maior"
+capacity = 7000
+
+[coach]
+name = "Garcia Magalhães"
+country = "POR"

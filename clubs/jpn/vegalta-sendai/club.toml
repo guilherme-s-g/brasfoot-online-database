@@ -1,0 +1,13 @@
+name = "Vegalta Sendai"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#000050", "#C09000"]
+
+[stadium]
+name = "Yurtec Stadium Sendai"
+capacity = 19694
+
+[coach]
+name = "Yoshiro Moriyama"
+country = "JPN"

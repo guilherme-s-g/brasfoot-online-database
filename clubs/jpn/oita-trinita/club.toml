@@ -1,0 +1,13 @@
+name = "Oita Trinita"
+country = "JPN"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#100080"]
+
+[stadium]
+name = "Crasus Dome Oita"
+capacity = 31997
+
+[coach]
+name = "Shuhei Yomoda"
+country = "JPN"

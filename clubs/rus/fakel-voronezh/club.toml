@@ -1,0 +1,13 @@
+name = "Fakel Voronezh"
+country = "RUS"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Fakel Stadium"
+capacity = 10052
+
+[coach]
+name = "Khasanbi Bidzhiyev"
+country = "RUS"

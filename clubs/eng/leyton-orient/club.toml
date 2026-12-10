@@ -1,0 +1,13 @@
+name = "Leyton Orient"
+country = "ENG"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#E02020"]
+
+[stadium]
+name = "Brisbane Road"
+capacity = 9271
+
+[coach]
+name = "Richie Wellens"
+country = "ENG"

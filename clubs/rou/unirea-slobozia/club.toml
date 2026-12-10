@@ -1,0 +1,13 @@
+name = "Unirea Slobozia"
+country = "ROU"
+level = 6
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "1 Mai"
+capacity = 6000
+
+[coach]
+name = "Ilie Poenaru"
+country = "ROU"

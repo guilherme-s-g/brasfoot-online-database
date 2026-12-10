@@ -1,0 +1,13 @@
+name = "FC Anyang"
+country = "KOR"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Anyang Sports Complex"
+capacity = 17143
+
+[coach]
+name = "Ryu Byeong-hoon"
+country = "KOR"

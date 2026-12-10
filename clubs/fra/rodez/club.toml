@@ -1,0 +1,13 @@
+name = "Rodez"
+country = "FRA"
+level = 9
+reputation = 2
+colors = ["#E02030", "#FFFFFF"]
+
+[stadium]
+name = "Stade Paul-Lignon"
+capacity = 5955
+
+[coach]
+name = "Didier Santini"
+country = "FRA"

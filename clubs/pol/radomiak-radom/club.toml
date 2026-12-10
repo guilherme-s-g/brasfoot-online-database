@@ -1,0 +1,13 @@
+name = "Radomiak Radom"
+country = "POL"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Czachor Brothers Stadium"
+capacity = 14440
+
+[coach]
+name = "John Carver"
+country = "ENG"

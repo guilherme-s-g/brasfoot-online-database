@@ -1,0 +1,13 @@
+name = "FK Partizan Belgrade"
+country = "SRB"
+level = 17
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Partizan Stadium"
+capacity = 29775
+
+[coach]
+name = "Aleksandar Stanojević"
+country = "SRB"

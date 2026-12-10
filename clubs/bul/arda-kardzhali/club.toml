@@ -1,0 +1,13 @@
+name = "Arda Kardzhali"
+country = "BUL"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arena Arda"
+capacity = 12000
+
+[coach]
+name = "Aleksandar Tunchev"
+country = "BUL"

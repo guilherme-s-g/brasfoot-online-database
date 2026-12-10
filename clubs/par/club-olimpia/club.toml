@@ -1,0 +1,13 @@
+name = "Club Olimpia"
+country = "PAR"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#303090"]
+
+[stadium]
+name = "Defensores del Chaco"
+capacity = 42354
+
+[coach]
+name = "Vitamina Sánchez"
+country = "PAR"

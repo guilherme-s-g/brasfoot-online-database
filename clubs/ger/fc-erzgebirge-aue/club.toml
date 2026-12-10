@@ -1,0 +1,13 @@
+name = "FC Erzgebirge Aue"
+country = "GER"
+level = 5
+reputation = 2
+colors = ["#503080", "#E0C000"]
+
+[stadium]
+name = "eins Erzgebirgsstadion"
+capacity = 15500
+
+[coach]
+name = "Khvicha Shubitidze"
+country = "GEO"

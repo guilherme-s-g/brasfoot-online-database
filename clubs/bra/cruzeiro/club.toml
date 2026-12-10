@@ -1,0 +1,14 @@
+name = "Cruzeiro"
+country = "BRA"
+state = "MG"
+level = 20
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Mineirão"
+capacity = 66658
+
+[coach]
+name = "Artur Jorge"
+country = "POR"

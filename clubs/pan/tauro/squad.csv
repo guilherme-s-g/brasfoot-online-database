@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Jose Guerra,GK,R,24,PAN,6,true,false,false,positioning,reflexes
+Celino Hinojosa,GK,R,23,PAN,2,false,false,false,reflexes,positioning
+Humberto Ramos,CB,R,24,PAN,9,true,false,false,tackling,stamina
+Ángel Díaz,CB,R,24,PAN,3,false,false,false,tackling,finishing
+Omar Murillo,CB,R,24,PAN,3,false,false,false,heading,stamina
+Carlos Batista,FB,L,24,PAN,6,true,false,false,tackling,marking
+Jan Carlos Vargas,FB,R,31,PAN,8,true,false,false,tackling,marking
+Perea,FB,R,24,PAN,3,false,false,false,heading,stamina
+Molina,FB,R,24,PAN,8,false,false,false,tackling,pace
+Jerónimo Rodríguez,MF,R,24,COL,7,true,false,false,tackling,marking
+Nicholas Anderson,MF,R,24,PAN,4,true,false,false,playmaking,finishing
+Rudy Yearwood,MF,R,24,PAN,7,true,false,false,passing,pace
+Blas Pérez Jr.,MF,R,24,PAN,5,true,false,false,marking,passing
+Jamal Gonzalez,MF,R,24,PAN,4,false,false,false,tackling,marking
+Sergio Villareal,MF,R,24,COL,3,false,false,false,playmaking,passing
+Gaby Torres,FW,R,24,PAN,7,true,false,false,pace,finishing
+Víctor Medina,FW,R,22,PAN,2,true,false,false,passing,finishing
+Cristian Quintero,FW,R,24,PAN,6,false,false,false,heading,pace
+Jhojan Amaya,FW,R,24,COL,6,false,false,false,finishing,dribbling
+Juan Pablo Muñoz,FW,R,24,COL,3,false,false,false,dribbling,finishing
+Josué Vergara,FW,R,20,PAN,7,false,false,false,heading,pace

@@ -1,0 +1,13 @@
+name = "Hearts"
+country = "SCO"
+level = 13
+reputation = 3
+colors = ["#800000", "#FFFFFF"]
+
+[stadium]
+name = "Tynecastle Park"
+capacity = 19852
+
+[coach]
+name = "Wouter Vrancken"
+country = "BEL"

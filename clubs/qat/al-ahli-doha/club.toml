@@ -1,0 +1,13 @@
+name = "Al-Ahli Doha"
+country = "QAT"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Hamad bin Khalifa Stadium"
+capacity = 12000
+
+[coach]
+name = "Nebojsa Jovovic"
+country = "MNE"

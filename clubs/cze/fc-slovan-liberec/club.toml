@@ -1,0 +1,13 @@
+name = "FC Slovan Liberec"
+country = "CZE"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stadion u Nisy, Liberec"
+capacity = 9900
+
+[coach]
+name = "Branislav Fodrek"
+country = "SVK"

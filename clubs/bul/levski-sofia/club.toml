@@ -1,0 +1,13 @@
+name = "Levski Sofia"
+country = "BUL"
+level = 16
+reputation = 3
+colors = ["#F0F0F0", "#005090"]
+
+[stadium]
+name = "Stadion Georgi Asparuhov"
+capacity = 17688
+
+[coach]
+name = "Julio Velázquez"
+country = "BUL"

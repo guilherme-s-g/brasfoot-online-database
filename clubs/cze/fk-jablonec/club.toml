@@ -1,0 +1,13 @@
+name = "FK Jablonec"
+country = "CZE"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Střelnice"
+capacity = 5690
+
+[coach]
+name = "Luboš Kozel"
+country = "CZE"

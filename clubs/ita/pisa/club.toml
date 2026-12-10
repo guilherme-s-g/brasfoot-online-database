@@ -1,0 +1,13 @@
+name = "Pisa"
+country = "ITA"
+level = 14
+reputation = 3
+colors = ["#000000", "#0060A0"]
+
+[stadium]
+name = "Arena Garibaldi"
+capacity = 12508
+
+[coach]
+name = "Paolo Bianco"
+country = "ITA"

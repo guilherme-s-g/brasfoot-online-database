@@ -1,0 +1,13 @@
+name = "1. FC Magdeburg"
+country = "GER"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#0060B0"]
+
+[stadium]
+name = "Avnet Arena"
+capacity = 30098
+
+[coach]
+name = "Petrik Sander"
+country = "GER"

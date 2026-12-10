@@ -1,0 +1,13 @@
+name = "Dynamo Kyiv"
+country = "UKR"
+level = 18
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Olimpiyskiy National Sports Complex"
+capacity = 70050
+
+[coach]
+name = "Maciej Kędziorek"
+country = "POL"

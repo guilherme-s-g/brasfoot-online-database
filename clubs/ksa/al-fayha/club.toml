@@ -1,0 +1,13 @@
+name = "Al Fayha"
+country = "KSA"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#203070"]
+
+[stadium]
+name = "Majmaah Sports City Stadium"
+capacity = 6843
+
+[coach]
+name = "Fábio Carille"
+country = "BRA"

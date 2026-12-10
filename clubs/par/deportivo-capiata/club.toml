@@ -1,0 +1,13 @@
+name = "Deportivo Capiatá"
+country = "PAR"
+level = 7
+reputation = 1
+colors = ["#0000B0", "#F0F000"]
+
+[stadium]
+name = "Estadio Lic. Erico Galeano Segovia"
+capacity = 10000
+
+[coach]
+name = "Julio Irrazábal"
+country = "PAR"

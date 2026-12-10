@@ -1,0 +1,13 @@
+name = "Manta FC"
+country = "ECU"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Jocay"
+capacity = 21000
+
+[coach]
+name = "Raúl Duarte"
+country = "PAR"

@@ -1,0 +1,13 @@
+name = "Punjab FC"
+country = "IND"
+level = 2
+reputation = 0
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Jawaharlal Nehru Stadium"
+capacity = 60254
+
+[coach]
+name = "Pavlos Dermitzakis"
+country = "GRE"

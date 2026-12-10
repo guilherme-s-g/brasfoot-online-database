@@ -1,0 +1,13 @@
+name = "Al Hazem FC"
+country = "KSA"
+level = 10
+reputation = 2
+colors = ["#F0B000", "#FFFFFF"]
+
+[stadium]
+name = "Al-Hazem Club Stadium"
+capacity = 5100
+
+[coach]
+name = "Jalel Kadri"
+country = "TUN"

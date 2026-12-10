@@ -1,0 +1,13 @@
+name = "New York City FC"
+country = "USA"
+level = 13
+reputation = 3
+colors = ["#000020", "#90C0F0"]
+
+[stadium]
+name = "Yankee StadiumCiti Field"
+capacity = 120000
+
+[coach]
+name = "Pascal Jansen"
+country = "NED"

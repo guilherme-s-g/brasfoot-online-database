@@ -1,0 +1,13 @@
+name = "Zaglebie Lubin"
+country = "POL"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "KGHM Zagłębie Arena"
+capacity = 16068
+
+[coach]
+name = "Leszek Ojrzyński"
+country = "POL"

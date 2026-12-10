@@ -1,0 +1,14 @@
+name = "Operário-PR"
+country = "BRA"
+state = "PR"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Germano Krüger"
+capacity = 10632
+
+[coach]
+name = "Alberto Valentim"
+country = "BRA"

@@ -1,0 +1,13 @@
+name = "Dalian Yingbo"
+country = "CHN"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Dalian Suoyuwan Football Stadium"
+capacity = 63671
+
+[coach]
+name = "Li Guoxu"
+country = "CHN"

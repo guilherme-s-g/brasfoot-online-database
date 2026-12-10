@@ -1,0 +1,13 @@
+name = "SV Werder Bremen"
+country = "GER"
+level = 17
+reputation = 3
+colors = ["#109050", "#F0F0F0"]
+
+[stadium]
+name = "Weserstadion"
+capacity = 42100
+
+[coach]
+name = "Daniel Thioune"
+country = "GER"

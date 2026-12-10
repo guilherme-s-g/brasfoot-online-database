@@ -1,0 +1,32 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matías Bórquez,GK,R,28,CHI,6,true,false,false,reflexes,positioning
+Mártin Smith,GK,R,24,CHI,7,false,false,false,positioning,reflexes
+Claudio González,GK,R,36,CHI,3,false,false,false,reflexes,positioning
+César Dutra,GK,R,34,BRA,4,false,false,false,positioning,penalty-saving
+Augusto Aguirre,CB,R,27,ARG,3,true,false,false,tackling,stamina
+Benjamín Molina,CB,R,24,CHI,5,true,false,false,marking,pace
+Marcelo Flores,CB,R,25,CHI,9,false,false,false,tackling,pace
+Axel Alfonzo,CB,R,22,PAR,5,false,false,false,tackling,marking
+Carlos Morales,CB,R,24,CHI,8,false,false,false,tackling,heading
+Dylan Escobar,FB,L,26,CHI,4,true,false,false,tackling,marking
+Javier Rojas,FB,R,24,CHI,6,true,false,false,tackling,heading
+Alfonso Parot,FB,R,37,CHI,5,false,false,false,crossing,passing
+"Yerko González <!--UNDER CONTRACT, INJURED-->",FB,R,24,CHI,3,false,false,false,tackling,pace
+César Fuentes,MF,L,33,CHI,4,true,false,false,tackling,marking
+Leonardo Valencia,MF,R,35,CHI,3,true,false,false,marking,passing
+Hugo Martínez,MF,R,26,PAR,3,true,false,false,playmaking,passing
+Flavio Moya,MF,R,21,CHI,4,true,false,false,tackling,heading
+Misael Llantén,MF,R,27,CHI,4,false,false,false,passing,finishing
+Tiago Galletto,MF,R,24,URU,3,false,false,false,playmaking,finishing
+Vicente Vargas,MF,R,24,CHI,3,false,false,false,marking,stamina
+Vicente Cárcamo,MF,R,24,CHI,4,false,false,false,passing,finishing
+Ramón Martínez,MF,R,24,PAR,5,false,false,false,tackling,pace
+Gonzalo Sosa,FW,R,37,ARG,4,true,false,false,finishing,passing
+Vicente Álvarez,FW,R,24,CHI,7,true,false,false,finishing,heading
+Jean Meneses,FW,R,33,CHI,5,false,false,false,finishing,stamina
+Gonzalo Abán,FW,R,24,ARG,5,false,false,false,pace,finishing
+Daniel Castro,FW,R,32,CHI,6,false,false,false,heading,pace
+Marcos Arturia,FW,R,28,ARG,6,false,false,false,pace,finishing
+Franco Oyarzún,FW,R,24,CHI,4,false,false,false,finishing,heading
+Giovanni Hernández,FW,R,24,CHI,8,false,false,false,finishing,passing
+Darío Martínez,FW,R,24,CHI,3,false,false,false,finishing,stamina

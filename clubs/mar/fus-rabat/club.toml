@@ -1,0 +1,13 @@
+name = "FUS Rabat"
+country = "MAR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Moulay Hassan Stadium"
+capacity = 22000
+
+[coach]
+name = "Ricardo Formosinho"
+country = "POR"

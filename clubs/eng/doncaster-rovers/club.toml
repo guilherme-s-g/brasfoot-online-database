@@ -1,0 +1,13 @@
+name = "Doncaster Rovers"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#000000", "#E0B000"]
+
+[stadium]
+name = "Eco-Power Stadium"
+capacity = 15231
+
+[coach]
+name = "Grant McCann"
+country = "NIR"

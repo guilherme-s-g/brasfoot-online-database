@@ -1,0 +1,13 @@
+name = "ASO Chlef"
+country = "ALG"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Mohamed Boumezrag Stadium"
+capacity = 18000
+
+[coach]
+name = "Mounir Zeghdoud"
+country = "ALG"

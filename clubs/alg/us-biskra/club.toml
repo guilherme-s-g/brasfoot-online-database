@@ -1,0 +1,13 @@
+name = "US Biskra"
+country = "ALG"
+level = 3
+reputation = 0
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Bouhafs Chabi Stadium"
+capacity = 5400
+
+[coach]
+name = "Abdelkrim Messaoudi"
+country = "ALG"

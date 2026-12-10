@@ -1,0 +1,13 @@
+name = "Crawley Town"
+country = "ENG"
+level = 7
+reputation = 1
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Broadfield Stadium"
+capacity = 6134
+
+[coach]
+name = "Kevin Blackwell"
+country = "ENG"

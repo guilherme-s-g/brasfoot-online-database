@@ -1,0 +1,13 @@
+name = "Burton Albion"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0F000", "#000000"]
+
+[stadium]
+name = "Pirelli Stadium"
+capacity = 6912
+
+[coach]
+name = "Gary Bowyer"
+country = "ENG"

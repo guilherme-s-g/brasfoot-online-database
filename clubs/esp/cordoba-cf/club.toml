@@ -1,0 +1,13 @@
+name = "Córdoba CF"
+country = "ESP"
+level = 12
+reputation = 2
+colors = ["#E0E0E0", "#000000"]
+
+[stadium]
+name = "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba"
+capacity = 20989
+
+[coach]
+name = "Iván Ania"
+country = "ESP"

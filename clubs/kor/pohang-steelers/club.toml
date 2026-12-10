@@ -1,0 +1,13 @@
+name = "Pohang Steelers"
+country = "KOR"
+level = 12
+reputation = 2
+colors = ["#000000", "#C0C0C0"]
+
+[stadium]
+name = "Pohang Steel Yard"
+capacity = 15546
+
+[coach]
+name = "Kim Seong-jae"
+country = "KOR"

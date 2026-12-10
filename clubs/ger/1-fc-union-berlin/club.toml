@@ -1,0 +1,13 @@
+name = "1. FC Union Berlin"
+country = "GER"
+level = 17
+reputation = 3
+colors = ["#E01020", "#F0F0B0"]
+
+[stadium]
+name = "Stadion An der Alten Försterei"
+capacity = 22012
+
+[coach]
+name = "Jess Thorup"
+country = "DEN"

@@ -1,0 +1,13 @@
+name = "OFK Beograd"
+country = "SRB"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "SC FSS"
+capacity = 3000
+
+[coach]
+name = "Radoslav Batak"
+country = "MNE"

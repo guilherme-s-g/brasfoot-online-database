@@ -1,0 +1,13 @@
+name = "SS Juve Stabia"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#F0D000", "#002050"]
+
+[stadium]
+name = "Stadio Comunale Romeo Menti"
+capacity = 7642
+
+[coach]
+name = "Pietro De Giorgio"
+country = "ITA"

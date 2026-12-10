@@ -1,0 +1,13 @@
+name = "Meizhou Hakka"
+country = "CHN"
+level = 8
+reputation = 2
+colors = ["#003080", "#F0F0F0"]
+
+[stadium]
+name = "Huitang Stadium, Wuhua"
+capacity = 27000
+
+[coach]
+name = "Zhu Jiong"
+country = "CHN"

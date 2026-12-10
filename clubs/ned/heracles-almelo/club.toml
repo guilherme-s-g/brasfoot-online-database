@@ -1,0 +1,13 @@
+name = "Heracles Almelo"
+country = "NED"
+level = 8
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Asito Stadion"
+capacity = 12080
+
+[coach]
+name = "Vincent Heilmann"
+country = "NED"

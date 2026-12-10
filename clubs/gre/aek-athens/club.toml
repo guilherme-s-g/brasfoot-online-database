@@ -1,0 +1,13 @@
+name = "AEK Athens"
+country = "GRE"
+level = 18
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Agia Sophia Stadium"
+capacity = 31100
+
+[coach]
+name = "Marko Nikolić"
+country = "SRB"

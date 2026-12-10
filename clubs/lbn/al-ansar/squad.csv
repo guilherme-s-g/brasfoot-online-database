@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Hadi Kanj,GK,R,24,LBN,7,true,false,false,reflexes,positioning
+Ibrahim Mokdad,GK,R,24,LBN,4,false,false,false,positioning,penalty-saving
+William Sanan,GK,R,24,LBN,5,false,false,false,positioning,rushing-out
+Mohamad El Dor,CB,R,24,LBN,6,true,false,false,tackling,finishing
+Kassem Watfa,CB,R,24,LBN,9,true,false,false,tackling,stamina
+Maxime Aoun,CB,R,25,LBN,8,false,false,false,tackling,marking
+Rafik Mednini,CB,R,24,TUN,9,false,false,false,heading,stamina
+Mostafa Kassab,FB,L,24,LBN,4,true,false,false,tackling,finishing
+Nassar Nassar,FB,R,34,LBN,6,true,false,false,finishing,passing
+Joseph Daher,FB,R,24,LBN,5,false,false,false,tackling,marking
+Mohammad Taabani,FB,R,24,LBN,6,false,false,false,tackling,pace
+Mohamad Bou Saleh,MF,R,24,LBN,8,true,false,false,playmaking,finishing
+Ali Tneich,MF,R,34,LBN,8,true,false,false,playmaking,passing
+Majed Osman,MF,R,32,LBN,8,true,false,false,playmaking,dribbling
+Ahmad Kheir El Dine,MF,R,31,LBN,6,true,false,false,tackling,passing
+Mahdi Zein,MF,R,26,LBN,6,false,false,false,playmaking,finishing
+Mohammad Al Massri,MF,R,25,LBN,4,false,false,false,tackling,pace
+Fahmi Kacem,MF,R,24,TUN,7,false,false,false,playmaking,passing
+Nathaniel Nangolo,MF,R,24,CMR,4,false,false,false,marking,passing
+Akuki Jibrin,MF,R,24,NGA,6,false,false,false,tackling,pace
+Hassan Mokdad,MF,R,24,LBN,5,false,false,false,dribbling,passing
+Hassan Nasser,MF,R,24,LBN,8,false,false,false,playmaking,pace
+Nader Matar,FW,R,34,LBN,4,true,false,false,finishing,passing
+Khalil Bader,FW,R,27,LBN,6,true,false,false,pace,dribbling
+Elhadji Malick Tall,FW,R,31,SEN,4,false,false,false,finishing,heading
+Mohamed Mahdi Sabbah,FW,R,24,LBN,5,false,false,false,finishing,stamina
+Hicham Khalf Allah,FW,R,24,ALG,7,false,false,false,finishing,heading
+Fouad Hebous,FW,R,24,PLE,8,false,false,false,finishing,heading
+Khaled Al Hajjar,FW,R,24,LBN,7,false,false,false,pace,finishing

@@ -1,0 +1,13 @@
+name = "Valencia CF"
+country = "ESP"
+level = 18
+reputation = 4
+colors = ["#000000", "#F0D010"]
+
+[stadium]
+name = "Camp de Mestalla"
+capacity = 49430
+
+[coach]
+name = "Javier Aguirre"
+country = "MEX"

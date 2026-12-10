@@ -1,0 +1,13 @@
+name = "Monaco"
+country = "FRA"
+level = 19
+reputation = 4
+colors = ["#F0F0F0", "#A00000"]
+
+[stadium]
+name = "Stade Louis II"
+capacity = 16360
+
+[coach]
+name = "Filipe Luís"
+country = "BRA"

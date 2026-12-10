@@ -1,0 +1,13 @@
+name = "CR Temouchent"
+country = "ALG"
+level = 6
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Omar Oucief Stadium"
+capacity = 11500
+
+[coach]
+name = "Moustapha Djallit"
+country = "ALG"

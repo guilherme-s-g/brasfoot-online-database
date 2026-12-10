@@ -1,0 +1,13 @@
+name = "NK Sesvete"
+country = "CRO"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Sv. Josip Radnik"
+capacity = 1200
+
+[coach]
+name = "Rajko Vidović"
+country = "CRO"

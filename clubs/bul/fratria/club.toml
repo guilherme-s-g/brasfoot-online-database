@@ -1,0 +1,13 @@
+name = "Fratria"
+country = "BUL"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Spartak Stadium, Varna"
+capacity = 7000
+
+[coach]
+name = "Renārs Rode"
+country = "BUL"

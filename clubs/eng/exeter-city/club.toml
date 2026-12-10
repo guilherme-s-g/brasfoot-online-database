@@ -1,0 +1,13 @@
+name = "Exeter City"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#000000", "#E00030"]
+
+[stadium]
+name = "St James Park"
+capacity = 8219
+
+[coach]
+name = "Matt Taylor"
+country = "ENG"

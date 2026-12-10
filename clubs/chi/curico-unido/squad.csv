@@ -1,0 +1,36 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Thomas Vergara,GK,R,24,CHI,6,true,false,false,rushing-out,penalty-saving
+Juan Ruz,GK,R,24,CHI,6,false,false,false,positioning,penalty-saving
+Damián Tello,GK,R,31,ARG,4,false,false,false,positioning,reflexes
+Diego Muñoz,CB,R,24,CHI,8,true,false,false,tackling,marking
+Gabriel Sarria,CB,R,24,CHI,5,true,false,false,heading,stamina
+Henry Sanhueza,CB,R,30,CHI,9,false,false,false,heading,stamina
+Lucas López,CB,R,24,CHI,9,false,false,false,tackling,marking
+Williams Sáez,CB,R,24,CHI,5,false,false,false,tackling,marking
+Cristopher Medina,FB,L,25,CHI,6,true,false,false,marking,passing
+Ronald Guzmán,FB,R,26,CHI,9,true,false,false,tackling,stamina
+Francisco Oliver,FB,R,31,ARG,6,false,false,false,tackling,marking
+Felipe Gutiérrez,FB,R,24,CHI,4,false,false,false,tackling,heading
+Bruno Veglio,MF,R,28,URU,8,true,false,false,tackling,pace
+Dilan Acevedo,MF,R,24,CHI,4,true,false,false,tackling,passing
+Joaquín Romo,MF,R,27,CHI,7,true,false,false,playmaking,dribbling
+Javier Retamales,MF,R,24,CHI,8,true,false,false,finishing,passing
+Ronald de la Fuente,MF,R,35,CHI,6,false,false,false,tackling,passing
+Enzo Ormeño,MF,R,24,CHI,7,false,false,false,marking,pace
+Jorge Caroca,MF,R,24,CHI,5,false,false,false,finishing,playmaking
+Hans Ibarra,MF,R,24,CHI,9,false,false,false,playmaking,passing
+Juan Pablo Gómez,MF,R,35,ARG,7,false,false,false,dribbling,passing
+Dylan Millañir,MF,R,24,CHI,4,false,false,false,marking,pace
+"Braulio Guisolfo <!--UNDER CONTRACT, INJURED-->",MF,R,24,URU,5,false,false,false,playmaking,finishing
+Nicolas Fernandez,FW,R,31,ARG,2,true,false,false,pace,stamina
+Leandro Benegas,FW,R,38,CHI,7,false,false,false,finishing,heading
+Ian Aliaga,FW,R,24,CHI,3,true,false,false,heading,pace
+Cristian Bustamante,FW,R,24,CHI,4,false,false,false,heading,pace
+Benjamín Inostroza,FW,R,29,CHI,3,false,false,false,heading,pace
+Francis Pérez,FW,R,24,CHI,6,false,false,false,finishing,pace
+Antonio Ramírez,FW,R,28,CHI,4,false,false,false,finishing,stamina
+Mauro Lopes,FW,R,24,CHI,4,false,false,false,pace,finishing
+Joaquín Alfaro,FW,R,24,CHI,4,false,false,false,pace,finishing
+Diego Avendaño,FW,R,24,CHI,5,false,false,false,dribbling,passing
+Vicente Saldivia,FW,R,24,CHI,8,false,false,false,finishing,dribbling
+Ryann Eduardo,FW,R,24,BRA,4,false,false,false,finishing,heading

@@ -1,0 +1,13 @@
+name = "Chicago Fire"
+country = "USA"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Soldier Field"
+capacity = 24955
+
+[coach]
+name = "Gregg Berhalter"
+country = "USA"

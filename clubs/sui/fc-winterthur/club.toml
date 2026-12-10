@@ -1,0 +1,13 @@
+name = "FC Winterthur"
+country = "SUI"
+level = 8
+reputation = 2
+colors = ["#C0C0C0", "#000000"]
+
+[stadium]
+name = "Stadion Schützenwiese"
+capacity = 8700
+
+[coach]
+name = "Patrick Rahmen"
+country = "SUI"

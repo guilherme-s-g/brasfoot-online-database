@@ -1,0 +1,13 @@
+name = "RSC Anderlecht"
+country = "BEL"
+level = 15
+reputation = 3
+colors = ["#401070", "#E0B060"]
+
+[stadium]
+name = "Constant Vanden Stock Stadium"
+capacity = 21500
+
+[coach]
+name = "Vítor Bruno"
+country = "POR"

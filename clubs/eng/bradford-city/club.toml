@@ -1,0 +1,13 @@
+name = "Bradford City"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Valley Parade"
+capacity = 24840
+
+[coach]
+name = "Michael Duff"
+country = "NIR"

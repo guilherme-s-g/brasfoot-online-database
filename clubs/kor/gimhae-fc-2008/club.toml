@@ -1,0 +1,13 @@
+name = "Gimhae FC 2008"
+country = "KOR"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gimhae Sports Complex"
+capacity = 15066
+
+[coach]
+name = "Seol Ki-hyeon"
+country = "KOR"

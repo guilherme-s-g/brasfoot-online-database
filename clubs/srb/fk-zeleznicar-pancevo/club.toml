@@ -1,0 +1,13 @@
+name = "FK Zeleznicar Pancevo"
+country = "SRB"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "SC Mladost Stadium"
+capacity = 2967
+
+[coach]
+name = "Radomir Koković"
+country = "SRB"

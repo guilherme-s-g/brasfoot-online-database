@@ -1,0 +1,13 @@
+name = "Chesterfield"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#004090"]
+
+[stadium]
+name = "SMH Group Stadium"
+capacity = 10292
+
+[coach]
+name = "Paul Cook"
+country = "ENG"

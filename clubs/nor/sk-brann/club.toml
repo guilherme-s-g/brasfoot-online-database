@@ -1,0 +1,13 @@
+name = "SK Brann"
+country = "NOR"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Brann Stadion, Bergen"
+capacity = 17950
+
+[coach]
+name = "Eirik Horneland"
+country = "NOR"

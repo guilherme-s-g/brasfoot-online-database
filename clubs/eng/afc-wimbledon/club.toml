@@ -1,0 +1,13 @@
+name = "AFC Wimbledon"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Plough Lane"
+capacity = 9215
+
+[coach]
+name = "Johnnie Jackson"
+country = "ENG"

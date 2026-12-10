@@ -1,0 +1,13 @@
+name = "Club Sportivo San Lorenzo"
+country = "PAR"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gunther Vogel"
+capacity = 6200
+
+[coach]
+name = "Sergio Órteman"
+country = "PAR"

@@ -1,0 +1,13 @@
+name = "Viborg FF"
+country = "DEN"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Energi Viborg Arena"
+capacity = 10000
+
+[coach]
+name = "Nickolai Lund"
+country = "DEN"

@@ -1,0 +1,13 @@
+name = "FK Mladost Lucani"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "SRC Mr Radoš Milovanović"
+capacity = 6000
+
+[coach]
+name = "Radovan Ćurčić"
+country = "SRB"

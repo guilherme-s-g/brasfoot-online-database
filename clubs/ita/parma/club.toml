@@ -1,0 +1,13 @@
+name = "Parma"
+country = "ITA"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#203070"]
+
+[stadium]
+name = "Stadio Ennio Tardini"
+capacity = 22352
+
+[coach]
+name = "Alberto Gilardino"
+country = "ITA"

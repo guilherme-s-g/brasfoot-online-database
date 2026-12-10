@@ -1,0 +1,14 @@
+name = "Internacional"
+country = "BRA"
+state = "RS"
+level = 14
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Beira-Rio"
+capacity = 49055
+
+[coach]
+name = "Eduardo Baptista"
+country = "BRA"

@@ -1,0 +1,13 @@
+name = "Mito HollyHock"
+country = "JPN"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#303090"]
+
+[stadium]
+name = "Mito Shinkin Bank Stadium"
+capacity = 17034
+
+[coach]
+name = "Naoki Mori"
+country = "JPN"

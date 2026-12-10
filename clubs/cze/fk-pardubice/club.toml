@@ -1,0 +1,13 @@
+name = "FK Pardubice"
+country = "CZE"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "CFIG Arena"
+capacity = 4620
+
+[coach]
+name = "Jan Trousil"
+country = "CZE"

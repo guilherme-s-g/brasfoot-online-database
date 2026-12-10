@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Tiago Pereira Cardoso,GK,R,20,LUX,4,false,false,false,positioning,reflexes
+Marcos Peano,GK,R,28,ARG,6,true,false,false,reflexes,rushing-out
+Lucas Monteiro,GK,R,24,POR,5,false,false,false,positioning,penalty-saving
+Théo Radelet,GK,R,24,BEL,4,false,false,false,positioning,rushing-out
+Nolan Gillot,CB,R,24,FRA,7,true,false,false,tackling,marking
+Wagane Faye,CB,R,33,SEN,9,false,false,false,tackling,heading
+Shaquil Delos,CB,R,27,FRA,5,false,false,false,marking,pace
+Siad Gourville,CB,R,24,FRA,7,false,false,false,tackling,heading
+Djibril Lamego,CB,L,23,FRA,5,true,false,false,pace,stamina
+Thierry Lutonda,FB,L,26,BEL,1,true,false,false,pace,dribbling
+Patrick Nkoa,FB,R,24,GER,4,false,false,false,tackling,heading
+Mehdi Boukamir,FB,R,22,MAR,7,false,false,false,tackling,pace
+Yllan Okou,FB,R,24,FRA,6,true,false,false,pace,heading
+Mátyás Kovács,MF,R,24,HUN,8,true,false,false,passing,pace
+Mame Wade,MF,R,24,SEN,9,true,false,false,playmaking,finishing
+Timéo Kerckhofs,MF,R,24,BEL,8,true,false,false,playmaking,dribbling
+Noah Makembo-Ntemo,MF,R,19,BEL,5,false,false,false,playmaking,finishing
+Joel Ito,MF,R,29,BEL,8,true,false,false,pace,stamina
+Bryan Soumaré,MF,R,27,FRA,8,false,false,false,playmaking,passing
+Marius Courcoul,MF,R,19,FRA,4,false,false,false,tackling,marking
+Quentin Benaets,MF,R,24,BEL,6,false,false,false,playmaking,pace
+Ismaila Coulibaly,MF,R,26,MLI,3,false,false,false,tackling,heading
+Anas Tajaouart,MF,R,21,MAR,4,false,false,false,finishing,passing
+Elias Filet,FW,R,24,FRA,5,true,false,false,pace,finishing
+Mustapha Isah,FW,R,22,NGA,6,true,false,false,pace,dribbling
+Mouhamed Belkheir,FW,L,27,ALG,4,false,false,false,finishing,dribbling
+Zsombor Gruber,FW,R,22,HUN,8,false,false,false,pace,finishing
+Léandro Rousseau,FW,R,24,BEL,4,false,false,false,finishing,heading

@@ -1,0 +1,13 @@
+name = "Shabab Al-Ahli Club"
+country = "UAE"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rashid Stadium"
+capacity = 8015
+
+[coach]
+name = "André Jardine"
+country = "BRA"

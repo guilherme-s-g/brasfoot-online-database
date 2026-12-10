@@ -1,0 +1,13 @@
+name = "Cruz Azul"
+country = "MEX"
+level = 17
+reputation = 2
+colors = ["#ffffff", "#0000cc"]
+
+[stadium]
+name = "Azteca"
+capacity = 87523
+
+[coach]
+name = "Joel Huiqui"
+country = "MEX"

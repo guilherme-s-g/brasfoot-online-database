@@ -1,0 +1,13 @@
+name = "Le Havre"
+country = "FRA"
+level = 14
+reputation = 3
+colors = ["#002050", "#F0F0F0"]
+
+[stadium]
+name = "Stade Océane"
+capacity = 25181
+
+[coach]
+name = "Valérien Ismaël"
+country = "FRA"

@@ -1,0 +1,13 @@
+name = "Kolos Kovalivka"
+country = "UKR"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Kolos Stadium"
+capacity = 5000
+
+[coach]
+name = "Ruslan Kostyshyn"
+country = "UKR"

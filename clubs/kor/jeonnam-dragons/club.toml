@@ -1,0 +1,13 @@
+name = "Jeonnam Dragons"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Gwangyang Football Stadium"
+capacity = 13496
+
+[coach]
+name = "Lim Kwan-sik"
+country = "KOR"

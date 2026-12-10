@@ -1,0 +1,13 @@
+name = "Sligo Rovers"
+country = "IRL"
+level = 4
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "The Showgrounds"
+capacity = 3873
+
+[coach]
+name = "Darren Purse"
+country = "ENG"

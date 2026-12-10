@@ -1,0 +1,13 @@
+name = "Orense SC"
+country = "ECU"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Estadio 9 de Mayo"
+capacity = 17800
+
+[coach]
+name = "Juan Pablo Buch"
+country = "COL"

@@ -1,0 +1,13 @@
+name = "Oldham Athletic"
+country = "ENG"
+level = 6
+reputation = 1
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Boundary Park"
+capacity = 13186
+
+[coach]
+name = "Micky Mellon"
+country = "SCO"

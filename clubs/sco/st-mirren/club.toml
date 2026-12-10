@@ -1,0 +1,13 @@
+name = "St. Mirren"
+country = "SCO"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "St Mirren Park"
+capacity = 8000
+
+[coach]
+name = "Craig McLeish"
+country = "SCO"

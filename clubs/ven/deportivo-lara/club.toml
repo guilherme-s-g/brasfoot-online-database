@@ -1,0 +1,13 @@
+name = "Deportivo Lara"
+country = "VEN"
+level = 7
+reputation = 1
+colors = ["#F00000", "#000000"]
+
+[stadium]
+name = "Estadio Metropolitano de Lara"
+capacity = 40312
+
+[coach]
+name = "José María Morr"
+country = "VEN"

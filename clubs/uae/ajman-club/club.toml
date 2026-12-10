@@ -1,0 +1,13 @@
+name = "Ajman Club"
+country = "UAE"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ajman Stadium"
+capacity = 5141
+
+[coach]
+name = "Goran Tufegdžić"
+country = "SRB"

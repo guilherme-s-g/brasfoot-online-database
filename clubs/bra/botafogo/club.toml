@@ -1,0 +1,14 @@
+name = "Botafogo"
+country = "BRA"
+state = "RJ"
+level = 14
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Olímpico Nilton Santos"
+capacity = 44661
+
+[coach]
+name = "Tite"
+country = "BRA"

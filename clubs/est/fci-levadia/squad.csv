@@ -1,0 +1,21 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Oliver Ani,GK,R,24,EST,3,true,false,false,rushing-out,penalty-saving
+Karl Andre Vallner,GK,R,28,EST,8,false,false,false,positioning,reflexes
+Tanel Tammik,CB,R,24,EST,7,true,false,false,tackling,marking
+Abraham Nwankwo,CB,R,24,NGA,6,true,false,false,tackling,heading
+Victory Iboro,CB,R,24,NGA,5,false,false,false,tackling,marking
+Kauã Davi,CB,R,24,BRA,8,false,false,false,tackling,heading
+Joseph Saliste,FB,L,31,EST,8,true,false,false,finishing,pace
+Mark Oliver Roosnupp,MF,R,29,EST,7,true,false,false,tackling,finishing
+Rasmus Peetson,MF,L,31,EST,5,true,false,false,marking,pace
+Aleksandr Zakarliuka,MF,R,24,RUS,8,true,false,false,playmaking,passing
+Mihkel Ainsalu,MF,R,30,EST,5,true,false,false,playmaking,finishing
+Maksimilian Skvortsov,MF,R,19,EST,7,false,false,false,tackling,passing
+Frank Liivak,MF,R,30,EST,9,false,false,false,tackling,heading
+Enock Otoo,MF,R,22,GHA,8,false,false,false,playmaking,finishing
+Gregor Lehtmets,FW,R,24,EST,9,true,false,false,finishing,heading
+Nikoloz Kutateladze,FW,R,25,GEO,7,true,false,false,finishing,stamina
+Wendell,FW,R,24,BRA,5,true,false,false,finishing,heading
+Robert Kirss,FW,L,32,EST,3,false,false,false,pace,finishing
+Geovani,FW,R,25,BRA,6,false,false,false,finishing,stamina
+Mollo Bessala,FW,R,24,CMR,4,false,false,false,finishing,heading

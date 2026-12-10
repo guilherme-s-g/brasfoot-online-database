@@ -1,0 +1,13 @@
+name = "Malmö FF"
+country = "SWE"
+level = 14
+reputation = 3
+colors = ["#2090D0", "#F0F0F0"]
+
+[stadium]
+name = "Stadion"
+capacity = 22500
+
+[coach]
+name = "Gaute Helstrup"
+country = "NOR"

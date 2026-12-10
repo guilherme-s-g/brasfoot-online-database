@@ -1,0 +1,13 @@
+name = "Kawasaki Frontale"
+country = "JPN"
+level = 14
+reputation = 3
+colors = ["#201010", "#FFFFFF"]
+
+[stadium]
+name = "Uvance Todoroki Stadium by Fujitsu"
+capacity = 26827
+
+[coach]
+name = "Shigetoshi Hasebe"
+country = "JPN"

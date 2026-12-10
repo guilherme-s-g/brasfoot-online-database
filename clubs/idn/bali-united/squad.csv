@@ -1,0 +1,29 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mike Hauptmeijer,GK,R,29,NED,7,true,false,false,reflexes,positioning
+Wayan Arta,GK,R,24,IDN,6,false,false,false,positioning,reflexes
+Fitrul Dwi Rustapa,GK,R,31,IDN,6,false,false,false,reflexes,positioning
+Kadek Arel,CB,R,21,IDN,5,true,false,false,marking,pace
+Bagas Adi Nugroho,CB,R,29,IDN,6,true,false,false,tackling,stamina
+Thomas Lam,CB,R,33,FIN,7,false,false,false,tackling,marking
+Ricky Fajrin,FB,L,31,IDN,3,true,false,false,finishing,pace
+Tim Geypens,FB,R,21,IDN,5,true,false,false,tackling,stamina
+Putu Panji,FB,R,24,IDN,9,false,false,false,tackling,stamina
+Agung Dwi,FB,R,24,IDN,4,false,false,false,tackling,heading
+Brandon Wilson,MF,R,29,AUS,9,true,false,false,playmaking,finishing
+Thijmen Goppel,MF,R,29,NED,7,true,false,false,tackling,heading
+Teppei Yachida,MF,R,25,JPN,8,true,false,false,tackling,passing
+Jay Herdman,MF,R,22,NZL,3,true,false,false,playmaking,passing
+Tim Receveur,MF,R,35,NED,4,false,false,false,tackling,finishing
+Rizky Dwi Febrianto,MF,R,29,IDN,7,false,false,false,tackling,passing
+Kadek Agung,MF,L,28,IDN,7,false,false,false,playmaking,finishing
+Reyner Barusu,MF,R,24,IDN,6,false,false,false,playmaking,passing
+Irfan Jaya,MF,R,30,IDN,3,false,false,false,passing,finishing
+Maouri Simon,MF,R,20,IDN,6,false,false,false,marking,pace
+Rahmat Arjuna,MF,R,22,IDN,7,false,false,false,playmaking,passing
+Made Tito,MF,R,23,IDN,3,false,false,false,marking,pace
+Aris Sanjaya,MF,R,24,IDN,6,false,false,false,passing,pace
+Queven,MF,R,28,BRA,5,false,false,false,finishing,playmaking
+Remco Balk,FW,R,25,NED,8,true,false,false,heading,pace
+Jens Raven,FW,R,21,IDN,4,false,false,false,heading,pace
+Jort van der Sande,FW,R,30,IDN,8,true,false,false,dribbling,finishing
+Marko Dugandžić,FW,R,32,CRO,4,false,false,false,heading,pace

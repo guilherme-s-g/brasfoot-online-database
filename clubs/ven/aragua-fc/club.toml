@@ -1,0 +1,13 @@
+name = "Aragua FC"
+country = "VEN"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Hermanos Ghersi"
+capacity = 12000
+
+[coach]
+name = "Javier Villafraz"
+country = "VEN"

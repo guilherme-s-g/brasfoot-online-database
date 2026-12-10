@@ -1,0 +1,13 @@
+name = "Boyacá Chicó FC"
+country = "COL"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "La Independencia"
+capacity = 20630
+
+[coach]
+name = "Jhon Jaime Gómez"
+country = "COL"

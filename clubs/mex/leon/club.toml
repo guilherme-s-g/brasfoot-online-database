@@ -1,0 +1,13 @@
+name = "León"
+country = "MEX"
+level = 17
+reputation = 2
+colors = ["#006231", "#ffffff"]
+
+[stadium]
+name = "León"
+capacity = 31297
+
+[coach]
+name = "Javier Gandolfi"
+country = "ARG"

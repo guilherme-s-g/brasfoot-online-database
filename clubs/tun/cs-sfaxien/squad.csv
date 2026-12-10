@@ -1,0 +1,30 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Mohamed Hedi Gaaloul,GK,R,37,TUN,7,false,false,false,positioning,reflexes
+Abdessalem Hallaoui,GK,R,37,TUN,7,false,false,false,positioning,reflexes
+Aymen Dahmen,GK,R,29,TUN,6,true,false,false,positioning,penalty-saving
+Mohamed Ali Jamiaa,GK,R,24,TUN,3,false,false,false,rushing-out,penalty-saving
+Mohamed Amine Ben Ali,CB,R,24,TUN,7,true,false,false,tackling,finishing
+Abdessalem Akid,CB,R,24,TUN,4,true,false,false,tackling,marking
+Ali Maâloul,CB,R,36,TUN,7,false,false,false,heading,stamina
+Rayane Derbali,CB,R,24,TUN,5,false,false,false,tackling,marking
+Kévin Mondeko,CB,R,31,COD,4,false,false,false,tackling,stamina
+Hichem Baccar,FB,L,24,TUN,3,true,false,false,tackling,finishing
+Mohamed Salah Mhadhebi,FB,R,24,TUN,8,true,false,false,tackling,stamina
+Hamza Mathlouthi,FB,R,34,TUN,6,false,false,false,marking,pace
+Mohamed Amine Ben Ncir,FB,R,24,TUN,8,false,false,false,marking,pace
+Youssef Habchia,MF,R,24,TUN,8,true,false,false,dribbling,passing
+Mohamed Absi,MF,R,24,TUN,6,true,false,false,tackling,passing
+Ghaith Sghaier,MF,R,24,TUN,5,true,false,false,marking,pace
+Rayan Chaâban,MF,R,24,TUN,6,false,false,false,playmaking,pace
+Travis Mutyaba,MF,R,21,UGA,5,false,false,false,dribbling,passing
+Nour Karoui,MF,R,24,TUN,4,false,false,false,passing,finishing
+Walid Dhouib,MF,R,24,TUN,5,false,false,false,marking,pace
+Mohamed Amine Aidi,MF,R,24,TUN,6,false,false,false,dribbling,passing
+Hakim Mutebi,MF,R,24,UGA,7,false,false,false,tackling,pace
+Bouara Diarra,MF,R,24,MLI,9,false,false,false,playmaking,dribbling
+Hasamadou Ouédraogo,MF,R,24,BFA,8,false,false,false,playmaking,finishing
+Mohamed Trabelsi,MF,L,33,TUN,9,true,false,false,dribbling,finishing
+Josna Loulendo,FW,R,24,CGO,3,true,false,false,finishing,pace
+Iyed Belwafi,FW,R,23,TUN,4,true,false,false,finishing,dribbling
+Emmanuel Agaba Ogbole,FW,R,24,NGA,5,false,false,false,dribbling,passing
+Noomen Rahmani,FW,R,24,TUN,7,false,false,false,dribbling,finishing

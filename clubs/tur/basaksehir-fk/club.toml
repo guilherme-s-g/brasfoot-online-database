@@ -1,0 +1,13 @@
+name = "Basaksehir FK"
+country = "TUR"
+level = 17
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Başakşehir Fatih Terim Stadium"
+capacity = 17067
+
+[coach]
+name = "Nuri Şahin"
+country = "TUR"

@@ -1,0 +1,13 @@
+name = "Chornomorets Odesa"
+country = "UKR"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Chornomorets Stadium"
+capacity = 34164
+
+[coach]
+name = "Roman Hryhorchuk"
+country = "UKR"

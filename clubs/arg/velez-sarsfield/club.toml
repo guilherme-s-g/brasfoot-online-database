@@ -1,0 +1,13 @@
+name = "Vélez Sarsfield"
+country = "ARG"
+level = 16
+reputation = 3
+colors = ["#0060A0", "#F0F0F0"]
+
+[stadium]
+name = "José Amalfitani"
+capacity = 49540
+
+[coach]
+name = "Guillermo Barros Schelotto"
+country = "ARG"

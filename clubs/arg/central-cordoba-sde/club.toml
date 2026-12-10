@@ -1,0 +1,13 @@
+name = "Central Cordoba SdE"
+country = "ARG"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#101010"]
+
+[stadium]
+name = "Único Madre de Ciudades"
+capacity = 34000
+
+[coach]
+name = "Juan Carlos Roldán"
+country = "ARG"

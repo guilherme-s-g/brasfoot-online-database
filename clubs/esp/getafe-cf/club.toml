@@ -1,0 +1,13 @@
+name = "Getafe CF"
+country = "ESP"
+level = 17
+reputation = 3
+colors = ["#005090", "#FFFFFF"]
+
+[stadium]
+name = "Estadio Coliseum"
+capacity = 16500
+
+[coach]
+name = "José Bordalás"
+country = "ESP"

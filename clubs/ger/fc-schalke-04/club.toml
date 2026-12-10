@@ -1,0 +1,13 @@
+name = "FC Schalke 04"
+country = "GER"
+level = 16
+reputation = 3
+colors = ["#F0F0F0", "#004090"]
+
+[stadium]
+name = "Veltins-Arena"
+capacity = 62271
+
+[coach]
+name = "Miron Muslić"
+country = "AUT"

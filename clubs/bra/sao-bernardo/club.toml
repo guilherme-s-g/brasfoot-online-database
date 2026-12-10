@@ -1,0 +1,14 @@
+name = "São Bernardo"
+country = "BRA"
+state = "SP"
+level = 11
+reputation = 2
+colors = ["#000000", "#F0D000"]
+
+[stadium]
+name = "1º de Maio"
+capacity = 12578
+
+[coach]
+name = "Márcio Simon"
+country = "BRA"

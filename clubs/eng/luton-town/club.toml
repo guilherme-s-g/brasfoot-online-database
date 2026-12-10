@@ -1,0 +1,13 @@
+name = "Luton Town"
+country = "ENG"
+level = 11
+reputation = 3
+colors = ["#002060", "#F0F0F0"]
+
+[stadium]
+name = "Kenilworth Road"
+capacity = 12056
+
+[coach]
+name = "Jack Wilshere"
+country = "ENG"

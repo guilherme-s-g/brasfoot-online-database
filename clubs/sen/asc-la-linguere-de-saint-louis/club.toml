@@ -1,0 +1,13 @@
+name = "ASC La Linguère de Saint-Louis"
+country = "SEN"
+level = 6
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stade de Linguère"
+capacity = 8000
+
+[coach]
+name = "Amara Traore"
+country = "SEN"

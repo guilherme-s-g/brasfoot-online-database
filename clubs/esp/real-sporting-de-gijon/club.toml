@@ -1,0 +1,13 @@
+name = "Real Sporting de Gijón"
+country = "ESP"
+level = 13
+reputation = 3
+colors = ["#E00010", "#FFFFFF"]
+
+[stadium]
+name = "Estadio El Molinón-Enrique Castro \"Quini\""
+capacity = 29371
+
+[coach]
+name = "Nicolás Larcamón"
+country = "ARG"

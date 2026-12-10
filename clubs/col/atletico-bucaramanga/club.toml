@@ -1,0 +1,13 @@
+name = "Atlético Bucaramanga"
+country = "COL"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Américo Montanini"
+capacity = 28000
+
+[coach]
+name = "Pablo Peirano"
+country = "URU"

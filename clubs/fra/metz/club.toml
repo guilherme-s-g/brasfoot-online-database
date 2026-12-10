@@ -1,0 +1,13 @@
+name = "Metz"
+country = "FRA"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stade Saint-Symphorien"
+capacity = 28786
+
+[coach]
+name = "Grégory Proment"
+country = "FRA"

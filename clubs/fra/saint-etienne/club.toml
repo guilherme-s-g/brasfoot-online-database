@@ -1,0 +1,13 @@
+name = "Saint-Étienne"
+country = "FRA"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stade Geoffroy-Guichard"
+capacity = 41965
+
+[coach]
+name = "Ian Cathro"
+country = "SCO"

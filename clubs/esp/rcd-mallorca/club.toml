@@ -1,0 +1,13 @@
+name = "RCD Mallorca"
+country = "ESP"
+level = 14
+reputation = 4
+colors = ["#5050C0", "#D0D0D0"]
+
+[stadium]
+name = "Estadi Mallorca Son Moix"
+capacity = 23142
+
+[coach]
+name = "Luis García"
+country = "ESP"

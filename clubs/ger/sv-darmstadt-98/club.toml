@@ -1,0 +1,13 @@
+name = "SV Darmstadt 98"
+country = "GER"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#004090"]
+
+[stadium]
+name = "Merck-Stadion am Böllenfalltor"
+capacity = 17650
+
+[coach]
+name = "Florian Kohfeldt"
+country = "GER"

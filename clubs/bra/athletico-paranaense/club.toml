@@ -1,0 +1,15 @@
+name = "Athletico Paranaense"
+country = "BRA"
+state = "PR"
+level = 18
+reputation = 4
+colors = ["#202020", "#FFFFFF"]
+rivals = ["bra/coritiba"]
+
+[stadium]
+name = "Arena da Baixada"
+capacity = 42372
+
+[coach]
+name = "Odair Hellmann"
+country = "BRA"

@@ -1,0 +1,13 @@
+name = "TSV Havelse"
+country = "GER"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Eilenriedestadion"
+capacity = 5001
+
+[coach]
+name = "Samir Ferchichi"
+country = "GER"

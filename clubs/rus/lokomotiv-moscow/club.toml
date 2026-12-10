@@ -1,0 +1,13 @@
+name = "Lokomotiv Moscow"
+country = "RUS"
+level = 19
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "RZD Arena"
+capacity = 27320
+
+[coach]
+name = "Sergei Ovchinnikov"
+country = "RUS"

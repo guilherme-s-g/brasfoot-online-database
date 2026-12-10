@@ -1,0 +1,13 @@
+name = "Millonarios FC"
+country = "COL"
+level = 15
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Nemesio Camacho El Campín"
+capacity = 39512
+
+[coach]
+name = "Alberto Gamero"
+country = "COL"

@@ -1,0 +1,13 @@
+name = "FK Radnik Surdulica"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Surdulica City Stadium"
+capacity = 3312
+
+[coach]
+name = "Zoran Rendulić"
+country = "SRB"

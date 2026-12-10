@@ -1,0 +1,13 @@
+name = "Shandong Taishan"
+country = "CHN"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Jinan Olympic Sports Center Stadium"
+capacity = 56808
+
+[coach]
+name = "Tang Tian"
+country = "CHN"

@@ -1,0 +1,13 @@
+name = "Chongqing Tonglianglong"
+country = "CHN"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Longxing Football Stadium"
+capacity = 60295
+
+[coach]
+name = "Liu Jianye"
+country = "CHN"

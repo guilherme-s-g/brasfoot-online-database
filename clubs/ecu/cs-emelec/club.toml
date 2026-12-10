@@ -1,0 +1,13 @@
+name = "CS Emelec"
+country = "ECU"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "George Capwell Banco del Austro"
+capacity = 40020
+
+[coach]
+name = "Ezequiel Medrán"
+country = "ARG"

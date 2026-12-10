@@ -1,0 +1,13 @@
+name = "Stevenage"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#A01020", "#F0F0F0"]
+
+[stadium]
+name = "Broadhall Way"
+capacity = 7318
+
+[coach]
+name = "Alex Revell"
+country = "ENG"

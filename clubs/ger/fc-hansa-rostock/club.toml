@@ -1,0 +1,13 @@
+name = "FC Hansa Rostock"
+country = "GER"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#E04020"]
+
+[stadium]
+name = "Ostseestadion"
+capacity = 29000
+
+[coach]
+name = "André Breitenreiter"
+country = "GER"

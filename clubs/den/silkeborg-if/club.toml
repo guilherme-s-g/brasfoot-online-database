@@ -1,0 +1,13 @@
+name = "Silkeborg IF"
+country = "DEN"
+level = 11
+reputation = 2
+colors = ["#0090D0", "#F0F0F0"]
+
+[stadium]
+name = "JYSK Park"
+capacity = 10000
+
+[coach]
+name = "Morten Dahm Kjærgaard"
+country = "DEN"

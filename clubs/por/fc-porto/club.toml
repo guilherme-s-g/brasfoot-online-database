@@ -1,0 +1,13 @@
+name = "FC Porto"
+country = "POR"
+level = 23
+reputation = 5
+colors = ["#F0F0F0", "#204060"]
+
+[stadium]
+name = "Estádio do Dragão"
+capacity = 50033
+
+[coach]
+name = "Francesco Farioli"
+country = "ITA"

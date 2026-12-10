@@ -1,0 +1,13 @@
+name = "Randers FC"
+country = "DEN"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#000050"]
+
+[stadium]
+name = "Cepheus Park Randers"
+capacity = 10300
+
+[coach]
+name = "Rasmus Bertelsen"
+country = "DEN"

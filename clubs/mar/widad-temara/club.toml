@@ -1,0 +1,13 @@
+name = "Widad Témara"
+country = "MAR"
+level = 4
+reputation = 0
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rabat Olympic Stadium"
+capacity = 21000
+
+[coach]
+name = "Abdessalam Benjelloun"
+country = "MAR"

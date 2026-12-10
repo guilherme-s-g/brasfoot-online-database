@@ -1,0 +1,13 @@
+name = "SSC Bari"
+country = "ITA"
+level = 10
+reputation = 3
+colors = ["#C02020", "#F0F0F0"]
+
+[stadium]
+name = "Stadio Comunale San Nicola"
+capacity = 58270
+
+[coach]
+name = "Massimo Rastelli"
+country = "ITA"

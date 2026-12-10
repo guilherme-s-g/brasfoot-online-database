@@ -1,0 +1,13 @@
+name = "Rotherham United"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#E01020", "#F0F0F0"]
+
+[stadium]
+name = "New York Stadium"
+capacity = 12021
+
+[coach]
+name = "Alex Bruce"
+country = "ENG"

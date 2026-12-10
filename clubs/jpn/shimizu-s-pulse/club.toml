@@ -1,0 +1,13 @@
+name = "Shimizu S-Pulse"
+country = "JPN"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#004090"]
+
+[stadium]
+name = "IAI Stadium Nihondaira"
+capacity = 19594
+
+[coach]
+name = "Takayuki Yoshida"
+country = "JPN"

@@ -1,0 +1,13 @@
+name = "VfB Stuttgart"
+country = "GER"
+level = 19
+reputation = 4
+colors = ["#F0F0F0", "#900000"]
+
+[stadium]
+name = "MHPArena"
+capacity = 60058
+
+[coach]
+name = "Sebastian Hoeneß"
+country = "GER"

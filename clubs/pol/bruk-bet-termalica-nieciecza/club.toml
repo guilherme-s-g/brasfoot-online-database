@@ -1,0 +1,13 @@
+name = "Bruk-Bet Termalica Nieciecza"
+country = "POL"
+level = 9
+reputation = 2
+colors = ["#004080", "#FFFFFF"]
+
+[stadium]
+name = "Stadion Sportowy Bruk-Bet Termalica"
+capacity = 4595
+
+[coach]
+name = "Marcin Brosz"
+country = "POL"

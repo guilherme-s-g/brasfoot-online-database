@@ -1,0 +1,13 @@
+name = "Hamburger SV"
+country = "GER"
+level = 16
+reputation = 3
+colors = ["#1050B0", "#F0F0F0"]
+
+[stadium]
+name = "Volksparkstadion"
+capacity = 57000
+
+[coach]
+name = "Merlin Polzin"
+country = "GER"

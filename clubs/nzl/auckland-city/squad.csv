@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Lewis Caunter,GK,R,24,ENG,5,true,false,false,positioning,reflexes
+Areya Prasad,GK,R,24,FIJ,7,false,false,false,positioning,rushing-out
+Matthew Foord,GK,R,20,NZL,7,false,false,false,positioning,rushing-out
+Adam Mitchell,CB,R,30,NZL,3,true,false,false,tackling,marking
+Christian Gray,CB,R,30,NZL,7,true,false,false,tackling,pace
+Nathan Rostron,CB,R,22,NZL,8,false,false,false,tackling,pace
+Regont Murati,FB,L,30,KVX,9,true,false,false,tackling,stamina
+Nathan Lobo,FB,R,20,NZL,9,true,false,false,marking,pace
+Rhys Davies,FB,R,24,NZL,6,false,false,false,tackling,marking
+Alfred Rogers,FB,R,24,NZL,5,false,false,false,tackling,pace
+Mario Ilich,MF,L,31,NZL,7,true,false,false,marking,passing
+Gerard Garriga,MF,L,33,ESP,9,true,false,false,tackling,heading
+Fergus Gillion,MF,R,21,NZL,5,true,false,false,tackling,marking
+Ryan Watson,MF,R,24,NZL,6,true,false,false,playmaking,passing
+Kieren Richards,FW,R,24,NZL,3,true,false,false,finishing,passing
+Michal Doudera,FW,R,24,CZE,7,false,false,false,finishing,dribbling
+Angus Kilkolly,FW,R,30,NZL,3,true,false,false,finishing,dribbling
+Dylan Manickum,FW,L,34,NZL,10,false,false,false,pace,finishing
+Ryan De Vries,FW,R,35,NZL,6,false,false,false,pace,finishing
+Nicolas Zambrano,FW,R,24,CHI,7,false,false,false,finishing,heading
+Pavel Osmančík,FW,R,24,CZE,7,false,false,false,finishing,pace
+Bono Kačurov,FW,R,24,NZL,8,false,false,false,finishing,pace
+Zhou Tong,FW,R,36,CHN,6,false,false,false,heading,pace
+Thomas Golding,FW,R,24,NZL,3,false,false,false,finishing,stamina

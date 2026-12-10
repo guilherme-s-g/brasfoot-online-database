@@ -1,0 +1,13 @@
+name = "Al Hilal"
+country = "KSA"
+level = 21
+reputation = 4
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Kingdom Arena"
+capacity = 26090
+
+[coach]
+name = "Simone Inzaghi"
+country = "ITA"

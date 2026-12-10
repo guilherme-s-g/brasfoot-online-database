@@ -1,0 +1,13 @@
+name = "Oud-Heverlee Leuven"
+country = "BEL"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Den Dreef"
+capacity = 10000
+
+[coach]
+name = "Dirk Kuijt"
+country = "BEL"

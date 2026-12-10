@@ -1,0 +1,13 @@
+name = "Mansfield Town"
+country = "ENG"
+level = 9
+reputation = 2
+colors = ["#F0A000", "#FFFFFF"]
+
+[stadium]
+name = "Field Mill"
+capacity = 10022
+
+[coach]
+name = "Nigel Clough"
+country = "ENG"

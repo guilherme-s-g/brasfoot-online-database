@@ -1,0 +1,13 @@
+name = "Sanfrecce Hiroshima"
+country = "JPN"
+level = 14
+reputation = 3
+colors = ["#503080", "#FFFFFF"]
+
+[stadium]
+name = "Edion Peace Wing Hiroshima"
+capacity = 28407
+
+[coach]
+name = "Bartosch Gaul"
+country = "GER"

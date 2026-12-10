@@ -1,0 +1,13 @@
+name = "PEC Zwolle"
+country = "NED"
+level = 11
+reputation = 2
+colors = ["#60C0E0", "#1050A0"]
+
+[stadium]
+name = "MAC³PARK stadion"
+capacity = 14000
+
+[coach]
+name = "Alex Pastoor"
+country = "NED"

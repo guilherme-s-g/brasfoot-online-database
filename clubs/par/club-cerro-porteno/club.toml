@@ -1,0 +1,13 @@
+name = "Club Cerro Porteño"
+country = "PAR"
+level = 15
+reputation = 3
+colors = ["#900010", "#FFFFFF"]
+
+[stadium]
+name = "General Pablo Rojas"
+capacity = 45000
+
+[coach]
+name = "Gustavo Costas"
+country = "PAR"

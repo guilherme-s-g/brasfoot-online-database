@@ -1,0 +1,13 @@
+name = "Amiens"
+country = "FRA"
+level = 6
+reputation = 2
+colors = ["#F0F0F0", "#707070"]
+
+[stadium]
+name = "Stade de la Licorne"
+capacity = 12097
+
+[coach]
+name = "Alain Pochat"
+country = "FRA"

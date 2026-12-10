@@ -1,0 +1,23 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Dave Tomare,GK,R,26,PNG,9,true,false,false,rushing-out,penalty-saving
+Nabo Pongi,GK,R,24,PNG,5,false,false,false,positioning,penalty-saving
+Christinus Biasu,GK,L,32,PNG,2,false,false,false,positioning,rushing-out
+Godfrey Haro,CB,R,25,PNG,1,true,false,false,marking,pace
+Shane Sakael,CB,R,24,PNG,5,true,false,false,heading,stamina
+Joseph Joe,CB,R,28,PNG,9,false,false,false,heading,pace
+Nelson Karaun,CB,R,24,PNG,8,false,false,false,tackling,stamina
+Kasum Gabriel,FB,L,24,PNG,4,true,false,false,tackling,pace
+Naime Reggy,FB,R,24,PNG,5,true,false,false,tackling,finishing
+Nigel Yaka,FB,R,24,PNG,7,false,false,false,tackling,heading
+Leon Kofana,FB,R,24,SOL,6,false,false,false,tackling,marking
+Lekima Gonerau,MF,R,24,FIJ,4,true,false,false,playmaking,finishing
+Judah Asar,MF,R,24,PNG,8,true,false,false,marking,pace
+Ritzoki Tamgol,MF,R,24,PNG,8,true,false,false,tackling,finishing
+John Alick,MF,L,35,VAN,4,true,false,false,tackling,finishing
+Hudson Oreinima,MF,R,24,SOL,5,false,false,false,marking,pace
+Ati Kepo,FW,R,30,PNG,5,true,false,false,pace,finishing
+John Orobulu,FW,R,26,SOL,8,true,false,false,finishing,stamina
+Rex Naime,FW,R,24,PNG,6,false,false,false,pace,finishing
+Nathan Eddie,FW,R,24,PNG,4,false,false,false,finishing,dribbling
+Logan Biwa,FW,R,24,PNG,5,false,false,false,pace,dribbling
+Walter Leoru,FW,R,24,VAN,5,false,false,false,dribbling,passing

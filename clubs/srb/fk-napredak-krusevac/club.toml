@@ -1,0 +1,13 @@
+name = "FK Napredak Krusevac"
+country = "SRB"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Mladost Stadium"
+capacity = 10331
+
+[coach]
+name = "Saša Mićović"
+country = "SRB"

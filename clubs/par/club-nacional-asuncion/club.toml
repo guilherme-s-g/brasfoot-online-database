@@ -1,0 +1,13 @@
+name = "Club Nacional Asunción"
+country = "PAR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Arsenio Erico"
+capacity = 7500
+
+[coach]
+name = "Pedro Sarabia"
+country = "PAR"

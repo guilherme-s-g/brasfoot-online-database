@@ -1,0 +1,13 @@
+name = "Júbilo Iwata"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Yamaha Stadium"
+capacity = 15156
+
+[coach]
+name = "Tadahiro Akiba"
+country = "JPN"

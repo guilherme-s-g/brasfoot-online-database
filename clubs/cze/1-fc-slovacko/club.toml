@@ -1,0 +1,13 @@
+name = "1.FC Slovacko"
+country = "CZE"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Městský fotbalový stadion"
+capacity = 8121
+
+[coach]
+name = "Jan Jelínek"
+country = "CZE"

@@ -1,0 +1,13 @@
+name = "Dundalk FC"
+country = "IRL"
+level = 8
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Oriel Park"
+capacity = 4500
+
+[coach]
+name = "Ciarán Kilduff"
+country = "IRL"

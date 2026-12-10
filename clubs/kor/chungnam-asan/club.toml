@@ -1,0 +1,13 @@
+name = "Chungnam Asan"
+country = "KOR"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Yi Sun-sin Stadium"
+capacity = 19283
+
+[coach]
+name = "André"
+country = "BRA"

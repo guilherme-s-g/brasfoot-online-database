@@ -1,0 +1,13 @@
+name = "Deportivo Cuenca"
+country = "ECU"
+level = 11
+reputation = 2
+colors = ["#007020", "#FFFFFF"]
+
+[stadium]
+name = "Banco del Austro Alejandro Serrano Aguilar"
+capacity = 18549
+
+[coach]
+name = "Andrés Yllana"
+country = "ARG"

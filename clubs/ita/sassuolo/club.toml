@@ -1,0 +1,13 @@
+name = "Sassuolo"
+country = "ITA"
+level = 16
+reputation = 3
+colors = ["#101010", "#00A050"]
+
+[stadium]
+name = "Mapei Stadium – Città del Tricolore"
+capacity = 21515
+
+[coach]
+name = "Roberto D'Aversa"
+country = "ITA"

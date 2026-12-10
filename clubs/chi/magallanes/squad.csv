@@ -1,0 +1,35 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Joaquín Muñoz,GK,L,34,CHI,1,true,false,false,rushing-out,penalty-saving
+Martín Riffo,GK,R,24,CHI,5,false,false,false,positioning,penalty-saving
+Juan Pablo Zozaya,GK,R,25,ARG,4,false,false,false,positioning,reflexes
+Benjamín Sánchez,GK,R,24,CHI,6,false,false,false,positioning,reflexes
+Diego Figueroa,CB,R,24,CHI,8,true,false,false,tackling,pace
+Alonso Walters,CB,R,24,CHI,8,true,false,false,tackling,pace
+Matías Vásquez,CB,R,23,CHI,9,false,false,false,tackling,marking
+Jeremías James,CB,R,25,ARG,3,false,false,false,tackling,stamina
+Martín López,CB,R,24,CHI,7,false,false,false,tackling,stamina
+Maximilliano Bezanilla,FB,L,24,CHI,6,true,false,false,heading,stamina
+Elías Berríos,FB,R,24,CHI,6,true,false,false,tackling,marking
+Felipe Yáñez,FB,R,22,CHI,7,false,false,false,marking,pace
+Rocco Abruzzese,FB,R,24,CHI,4,false,false,false,tackling,heading
+Bruno Liuzzi,MF,R,26,ARG,3,true,false,false,tackling,pace
+Diego Fernández,MF,R,28,CHI,7,true,false,false,marking,passing
+Cristóbal Jorquera,MF,R,38,CHI,5,true,false,false,playmaking,pace
+Martín Arévalo,MF,R,24,CHI,5,true,false,false,playmaking,passing
+Esteban Neira,MF,R,24,CHI,9,false,false,false,playmaking,passing
+Javier Quiroz,MF,R,24,CHI,6,false,false,false,playmaking,dribbling
+Gamalier Guzmán,MF,R,24,CHI,5,false,false,false,playmaking,passing
+Matías Cofré,MF,R,24,CHI,9,false,false,false,tackling,passing
+Hans Salinas,MF,R,36,CHI,5,false,false,false,playmaking,passing
+Santiago Coronel,MF,R,26,ARG,8,false,false,false,marking,passing
+Víctor González,MF,R,24,CHI,9,false,false,false,tackling,marking
+Vicente Cabezas,MF,R,24,CHI,7,false,false,false,tackling,passing
+Alessandro Toledo,FW,R,24,CHI,8,true,false,false,finishing,pace
+Facundo Peraza,FW,R,34,URU,5,false,false,false,pace,finishing
+Matías Fredes,FW,R,24,CHI,8,true,false,false,pace,finishing
+Máximo Espínola,FW,R,24,CHI,4,false,false,false,heading,pace
+Matías Osorio,FW,R,24,CHI,7,false,false,false,finishing,passing
+Rubén Farfán,FW,R,35,CHI,9,false,false,false,heading,pace
+Milton Alegre,FW,R,35,ARG,9,false,false,false,finishing,heading
+Ian Sanzana,FW,R,24,CHI,9,false,false,false,finishing,stamina
+Ignacio Serpa,FW,R,24,ARG,7,false,false,false,pace,dribbling

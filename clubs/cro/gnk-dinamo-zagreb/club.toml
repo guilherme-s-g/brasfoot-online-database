@@ -1,0 +1,13 @@
+name = "GNK Dinamo Zagreb"
+country = "CRO"
+level = 18
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Maksimir"
+capacity = 24851
+
+[coach]
+name = "Jerko Leko"
+country = "CRO"

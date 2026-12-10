@@ -1,0 +1,13 @@
+name = "Queens Park Rangers"
+country = "ENG"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#005090"]
+
+[stadium]
+name = "Loftus Road"
+capacity = 18439
+
+[coach]
+name = "Julien Stéphan"
+country = "FRA"

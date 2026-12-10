@@ -1,0 +1,13 @@
+name = "Botev Plovdiv"
+country = "BUL"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Hristo Botev"
+capacity = 18777
+
+[coach]
+name = "Aleksandar Tomash"
+country = "BUL"

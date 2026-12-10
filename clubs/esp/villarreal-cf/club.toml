@@ -1,0 +1,13 @@
+name = "Villarreal CF"
+country = "ESP"
+level = 20
+reputation = 4
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Estadio de la Cerámica"
+capacity = 23008
+
+[coach]
+name = "Iñigo Pérez"
+country = "ESP"

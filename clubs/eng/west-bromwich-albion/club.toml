@@ -1,0 +1,13 @@
+name = "West Bromwich Albion"
+country = "ENG"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#001050"]
+
+[stadium]
+name = "The Hawthorns"
+capacity = 26850
+
+[coach]
+name = "James Morrison"
+country = "SCO"

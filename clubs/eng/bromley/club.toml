@@ -1,0 +1,13 @@
+name = "Bromley"
+country = "ENG"
+level = 9
+reputation = 1
+colors = ["#000000", "#F00000"]
+
+[stadium]
+name = "Hayes Lane"
+capacity = 6100
+
+[coach]
+name = "Karl Robinson"
+country = "ENG"

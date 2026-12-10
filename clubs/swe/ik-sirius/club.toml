@@ -1,0 +1,13 @@
+name = "IK Sirius"
+country = "SWE"
+level = 9
+reputation = 2
+colors = ["#1050A0", "#FFFFFF"]
+
+[stadium]
+name = "Studenternas IP"
+capacity = 10522
+
+[coach]
+name = "Andreas Engelmark"
+country = "SWE"

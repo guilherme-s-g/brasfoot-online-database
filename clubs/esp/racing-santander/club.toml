@@ -1,0 +1,13 @@
+name = "Racing Santander"
+country = "ESP"
+level = 15
+reputation = 3
+colors = ["#F0F0F0", "#208020"]
+
+[stadium]
+name = "Campos de Sport de El Sardinero"
+capacity = 22308
+
+[coach]
+name = "José Alberto"
+country = "ESP"

@@ -1,0 +1,13 @@
+name = "Al Qadsiah FC"
+country = "KSA"
+level = 18
+reputation = 4
+colors = ["#F0D000", "#000000"]
+
+[stadium]
+name = "Prince Mohamed bin Fahd Stadium"
+capacity = 20000
+
+[coach]
+name = "Brendan Rodgers"
+country = "NIR"

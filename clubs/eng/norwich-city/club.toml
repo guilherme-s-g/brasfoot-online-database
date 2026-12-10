@@ -1,0 +1,13 @@
+name = "Norwich City"
+country = "ENG"
+level = 14
+reputation = 3
+colors = ["#008040", "#F0F000"]
+
+[stadium]
+name = "Carrow Road"
+capacity = 27359
+
+[coach]
+name = "Philippe Clement"
+country = "BEL"

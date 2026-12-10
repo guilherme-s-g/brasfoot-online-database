@@ -1,0 +1,13 @@
+name = "Fredericia"
+country = "DEN"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#E00020"]
+
+[stadium]
+name = "Monjasa Park"
+capacity = 6000
+
+[coach]
+name = "Michael Hansen"
+country = "DEN"

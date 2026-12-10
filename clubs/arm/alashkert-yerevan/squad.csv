@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Vlad Chatunts,GK,R,24,ARM,3,true,false,false,penalty-saving,reflexes
+Arsen Beglaryan,GK,R,33,ARM,3,false,false,false,positioning,rushing-out
+Daniil Polyansky,GK,R,25,RUS,5,false,false,false,reflexes,positioning
+Ibrahim Sesay,GK,R,22,SLE,9,false,false,false,penalty-saving,reflexes
+Cézar,CB,R,24,BRA,3,true,false,false,tackling,stamina
+Yaroslav Matyukhin,CB,R,24,RUS,8,true,false,false,tackling,finishing
+Davit Terteryan,CB,R,29,ARM,5,false,false,false,tackling,pace
+Edgar Piloyan,CB,R,24,ARM,5,false,false,false,tackling,finishing
+Arsen Sadoyan,FB,L,24,ARM,7,true,false,false,crossing,pace
+Robert Hakobyan,FB,R,24,ARM,5,true,false,false,tackling,heading
+Stepan Gigolyan,FB,R,24,ARM,8,false,false,false,tackling,stamina
+Hakob Hakobyan,FB,R,29,ARM,9,false,false,false,marking,passing
+Hussein Muiz Adebayo,MF,R,24,ARM,7,true,false,false,playmaking,pace
+Karen Nalbandyan,MF,R,24,ARM,7,true,false,false,finishing,passing
+Ifeanyi David Nduka,MF,R,24,ARM,8,true,false,false,dribbling,passing
+Daouda Togola,MF,R,24,MLI,7,true,false,false,playmaking,pace
+David Kirakosyan,MF,R,20,ARM,5,false,false,false,dribbling,passing
+Daniyel Agbalyan,MF,R,27,ARM,9,false,false,false,playmaking,passing
+Rafael Jesus,MF,R,24,BRA,6,false,false,false,dribbling,passing
+Olawale Farayola,FW,R,24,ARM,7,true,false,false,dribbling,finishing
+Momo Touré,FW,R,24,GUI,8,true,false,false,finishing,dribbling
+Domi Massoumou,FW,R,23,CGO,9,false,false,false,finishing,heading
+Isah Yahaya Buhari,FW,R,24,ARM,7,false,false,false,heading,pace
+Joseph Sabobo Banda,FW,R,21,ZAM,4,false,false,false,finishing,passing
+Philip Ejike,FW,R,24,ARM,7,false,false,false,finishing,passing
+Jefferson Granado,FW,R,24,COL,4,false,false,false,finishing,dribbling
+Obi Chima,FW,R,24,ARM,7,false,false,false,heading,pace

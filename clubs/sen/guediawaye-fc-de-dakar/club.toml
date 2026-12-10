@@ -1,0 +1,13 @@
+name = "Guédiawaye FC de Dakar"
+country = "SEN"
+level = 6
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stade Amadou Barry,"
+capacity = 5000
+
+[coach]
+name = "Abdoulaye Mbow"
+country = "SEN"

@@ -1,0 +1,13 @@
+name = "El Gouna FC"
+country = "EGY"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Khaled Bichara Stadium"
+capacity = 12000
+
+[coach]
+name = "Alaa Abdelaal"
+country = "EGY"

@@ -1,0 +1,13 @@
+name = "Epicentr Kamyanets-Podilskyi"
+country = "UKR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Tonkocheyev Stadium"
+capacity = 2587
+
+[coach]
+name = "Serhiy Nahornyak"
+country = "UKR"

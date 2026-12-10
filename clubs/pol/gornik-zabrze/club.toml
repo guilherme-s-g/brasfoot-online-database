@@ -1,0 +1,13 @@
+name = "Górnik Zabrze"
+country = "POL"
+level = 11
+reputation = 2
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "Ernest Pohl Stadium"
+capacity = 28236
+
+[coach]
+name = "Michal Gašparík"
+country = "SVK"

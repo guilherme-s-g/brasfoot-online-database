@@ -1,0 +1,13 @@
+name = "Kilmarnock"
+country = "SCO"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rugby Park"
+capacity = 15003
+
+[coach]
+name = "Kris Doolan"
+country = "SCO"

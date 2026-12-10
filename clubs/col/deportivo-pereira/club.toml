@@ -1,0 +1,13 @@
+name = "Deportivo Pereira"
+country = "COL"
+level = 12
+reputation = 2
+colors = ["#D00010", "#F0E030"]
+
+[stadium]
+name = "Hernán Ramírez Villegas"
+capacity = 30297
+
+[coach]
+name = "Alexis Márquez"
+country = "COL"

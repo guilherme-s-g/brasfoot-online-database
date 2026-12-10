@@ -1,0 +1,13 @@
+name = "Sporting CP"
+country = "POR"
+level = 20
+reputation = 4
+colors = ["#008050", "#F0F0F0"]
+
+[stadium]
+name = "Estádio José Alvalade"
+capacity = 52095
+
+[coach]
+name = "Paulo Fonseca"
+country = "POR"

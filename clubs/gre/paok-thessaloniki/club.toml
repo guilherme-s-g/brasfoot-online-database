@@ -1,0 +1,13 @@
+name = "PAOK Thessaloniki"
+country = "GRE"
+level = 18
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Toumba Stadium"
+capacity = 28703
+
+[coach]
+name = "Alessio Lisci"
+country = "ITA"

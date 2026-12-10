@@ -1,0 +1,13 @@
+name = "Sheffield United"
+country = "ENG"
+level = 15
+reputation = 3
+colors = ["#E02020", "#000000"]
+
+[stadium]
+name = "Bramall Lane"
+capacity = 32050
+
+[coach]
+name = "Chris Wilder"
+country = "ENG"

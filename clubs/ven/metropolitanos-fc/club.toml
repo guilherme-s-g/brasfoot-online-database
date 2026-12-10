@@ -1,0 +1,13 @@
+name = "Metropolitanos FC"
+country = "VEN"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#004010"]
+
+[stadium]
+name = "Olímpico de la UCV"
+capacity = 23940
+
+[coach]
+name = "Francesco Stifano"
+country = "VEN"

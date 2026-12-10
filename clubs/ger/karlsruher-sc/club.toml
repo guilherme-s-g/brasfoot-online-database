@@ -1,0 +1,13 @@
+name = "Karlsruher SC"
+country = "GER"
+level = 12
+reputation = 2
+colors = ["#004090", "#F0F0F0"]
+
+[stadium]
+name = "BBBank Wildpark"
+capacity = 34302
+
+[coach]
+name = "Maximilian Senft"
+country = "AUT"

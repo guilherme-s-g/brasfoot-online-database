@@ -1,0 +1,13 @@
+name = "CD Mirandés"
+country = "ESP"
+level = 9
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Estadio Municipal de Anduva"
+capacity = 5759
+
+[coach]
+name = "Aday Benítez"
+country = "ESP"

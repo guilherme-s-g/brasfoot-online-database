@@ -1,0 +1,13 @@
+name = "SL Benfica"
+country = "POR"
+level = 20
+reputation = 4
+colors = ["#805000", "#FFFFFF"]
+
+[stadium]
+name = "Estádio da Luz"
+capacity = 68100
+
+[coach]
+name = "Marco Silva"
+country = "POR"

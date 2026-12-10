@@ -1,0 +1,13 @@
+name = "Southampton"
+country = "ENG"
+level = 15
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "St Mary's Stadium"
+capacity = 32384
+
+[coach]
+name = "Tonda Eckert"
+country = "GER"

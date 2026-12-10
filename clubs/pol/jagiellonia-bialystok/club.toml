@@ -1,0 +1,13 @@
+name = "Jagiellonia Białystok"
+country = "POL"
+level = 13
+reputation = 3
+colors = ["#000000", "#F00000"]
+
+[stadium]
+name = "Chorten Arena"
+capacity = 22432
+
+[coach]
+name = "Adrian Siemieniec"
+country = "POL"

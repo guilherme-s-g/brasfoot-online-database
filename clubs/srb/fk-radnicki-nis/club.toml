@@ -1,0 +1,13 @@
+name = "FK Radnicki Nis"
+country = "SRB"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Čair Stadium"
+capacity = 18151
+
+[coach]
+name = "Nikola Drinčić"
+country = "MNE"

@@ -1,0 +1,13 @@
+name = "Al-Sadd SC"
+country = "QAT"
+level = 18
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Jassim bin Hamad Stadium"
+capacity = 13030
+
+[coach]
+name = "Răzvan Lucescu"
+country = "ROU"

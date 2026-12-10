@@ -1,0 +1,13 @@
+name = "JEF United Chiba"
+country = "JPN"
+level = 12
+reputation = 2
+colors = ["#F00000", "#F0E000"]
+
+[stadium]
+name = "Fukuda Denshi Arena"
+capacity = 19470
+
+[coach]
+name = "Yoshiyuki Kobayashi"
+country = "JPN"

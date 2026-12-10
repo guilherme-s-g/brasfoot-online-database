@@ -1,0 +1,13 @@
+name = "Standard de Liège"
+country = "BEL"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#F00000"]
+
+[stadium]
+name = "Stade Maurice Dufrasne"
+capacity = 30023
+
+[coach]
+name = "Vincent Euvrard"
+country = "BEL"

@@ -1,0 +1,13 @@
+name = "Lazio"
+country = "ITA"
+level = 20
+reputation = 4
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Stadio Olimpico"
+capacity = 70634
+
+[coach]
+name = "Gennaro Gattuso"
+country = "ITA"

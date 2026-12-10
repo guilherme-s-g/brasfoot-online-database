@@ -1,0 +1,13 @@
+name = "Real Oruro"
+country = "BOL"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Jesús Bermúdez"
+capacity = 33000
+
+[coach]
+name = "Néstor Colinas"
+country = "BOL"

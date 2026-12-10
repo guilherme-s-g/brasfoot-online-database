@@ -1,0 +1,13 @@
+name = "Stade de Mbour"
+country = "SEN"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stade Municipal de Mbour"
+capacity = 5000
+
+[coach]
+name = "Demba N'Diaye"
+country = "SEN"

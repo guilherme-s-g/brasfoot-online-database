@@ -1,0 +1,13 @@
+name = "Csíkszereda Miercurea Ciuc"
+country = "ROU"
+level = 7
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Miercurea Ciuc Municipal"
+capacity = 2480
+
+[coach]
+name = "Valentin Suciu"
+country = "ROU"

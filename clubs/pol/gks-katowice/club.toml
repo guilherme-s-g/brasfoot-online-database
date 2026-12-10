@@ -1,0 +1,13 @@
+name = "GKS Katowice"
+country = "POL"
+level = 10
+reputation = 2
+colors = ["#007030", "#F0F0F0"]
+
+[stadium]
+name = "Arena Katowice"
+capacity = 15048
+
+[coach]
+name = "Rafał Górak"
+country = "POL"

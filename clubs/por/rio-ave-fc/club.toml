@@ -1,0 +1,13 @@
+name = "Rio Ave FC"
+country = "POR"
+level = 13
+reputation = 3
+colors = ["#000000", "#F08000"]
+
+[stadium]
+name = "Estadio dos Arcos"
+capacity = 5300
+
+[coach]
+name = "Vasco Seabra"
+country = "POR"

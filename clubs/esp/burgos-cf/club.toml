@@ -1,0 +1,13 @@
+name = "Burgos CF"
+country = "ESP"
+level = 13
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Estadio El Plantío"
+capacity = 12194
+
+[coach]
+name = "Sergio Francisco"
+country = "ESP"

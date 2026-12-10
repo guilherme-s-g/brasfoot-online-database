@@ -1,0 +1,13 @@
+name = "Jeju SK"
+country = "KOR"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Jeju World Cup Stadium"
+capacity = 29791
+
+[coach]
+name = "Sérgio Costa"
+country = "POR"

@@ -1,0 +1,13 @@
+name = "Red Star Belgrade"
+country = "SRB"
+level = 19
+reputation = 4
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rajko Mitić Stadium"
+capacity = 49167
+
+[coach]
+name = "Albert Riera"
+country = "ESP"

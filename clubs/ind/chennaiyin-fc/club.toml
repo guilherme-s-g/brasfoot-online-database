@@ -1,0 +1,13 @@
+name = "Chennaiyin FC"
+country = "IND"
+level = 3
+reputation = 1
+colors = ["#004090", "#FFFFFF"]
+
+[stadium]
+name = "Marina Arena"
+capacity = 40000
+
+[coach]
+name = "Clifford Miranda"
+country = "IND"

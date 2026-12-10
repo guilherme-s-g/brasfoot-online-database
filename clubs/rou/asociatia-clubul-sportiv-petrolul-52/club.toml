@@ -1,0 +1,13 @@
+name = "Asociația Clubul Sportiv Petrolul 52"
+country = "ROU"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Ilie Oană"
+capacity = 15073
+
+[coach]
+name = "Ricardo Sousa"
+country = "POR"

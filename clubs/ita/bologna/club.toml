@@ -1,0 +1,13 @@
+name = "Bologna"
+country = "ITA"
+level = 18
+reputation = 4
+colors = ["#002030", "#FFFFFF"]
+
+[stadium]
+name = "Stadio Renato Dall'Ara"
+capacity = 38279
+
+[coach]
+name = "Raffaele Palladino"
+country = "ITA"

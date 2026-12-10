@@ -1,0 +1,13 @@
+name = "FBC Melgar"
+country = "PER"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Virgen de Chapi"
+capacity = 40370
+
+[coach]
+name = "Miguel Rondelli"
+country = "ARG"

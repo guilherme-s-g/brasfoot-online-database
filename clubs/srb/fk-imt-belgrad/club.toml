@@ -1,0 +1,13 @@
+name = "FK IMT Belgrad"
+country = "SRB"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Lagator Stadium"
+capacity = 8030
+
+[coach]
+name = "Zoran Popović"
+country = "SRB"

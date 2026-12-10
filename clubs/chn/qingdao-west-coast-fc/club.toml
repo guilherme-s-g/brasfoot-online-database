@@ -1,0 +1,13 @@
+name = "Qingdao West Coast FC"
+country = "CHN"
+level = 9
+reputation = 2
+colors = ["#F0F0F0", "#102050"]
+
+[stadium]
+name = "Qingdao West Coast University City Sports Center"
+capacity = 27000
+
+[coach]
+name = "Zheng Zhi"
+country = "CHN"

@@ -1,0 +1,13 @@
+name = "Shanghai Port"
+country = "CHN"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Pudong Football Stadium"
+capacity = 37000
+
+[coach]
+name = "Kevin Muscat"
+country = "AUS"

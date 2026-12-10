@@ -1,0 +1,13 @@
+name = "Qatar SC"
+country = "QAT"
+level = 13
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Suheim bin Hamad Stadium"
+capacity = 12000
+
+[coach]
+name = "Rashid Al Kubaisi"
+country = "QAT"

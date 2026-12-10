@@ -1,0 +1,13 @@
+name = "Drogheda United"
+country = "IRL"
+level = 5
+reputation = 1
+colors = ["#80A0C0", "#FFFFFF"]
+
+[stadium]
+name = "Sullivan and Lambe Park"
+capacity = 3500
+
+[coach]
+name = "Kevin Doherty"
+country = "IRL"

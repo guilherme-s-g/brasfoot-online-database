@@ -1,0 +1,13 @@
+name = "Cercle Brugge KSV"
+country = "BEL"
+level = 12
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Jan Breydel Stadium"
+capacity = 29042
+
+[coach]
+name = "Pedro Caixinha"
+country = "POR"

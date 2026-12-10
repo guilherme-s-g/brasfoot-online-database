@@ -1,0 +1,13 @@
+name = "Albirex Niigata"
+country = "JPN"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#0040A0"]
+
+[stadium]
+name = "Denka Big Swan Stadium"
+capacity = 41684
+
+[coach]
+name = "Yuzo Funakoshi"
+country = "JPN"

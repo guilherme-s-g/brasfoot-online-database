@@ -1,0 +1,13 @@
+name = "Cherno More Varna"
+country = "BUL"
+level = 11
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Stadion Ticha"
+capacity = 8250
+
+[coach]
+name = "Ilian Iliev"
+country = "BUL"

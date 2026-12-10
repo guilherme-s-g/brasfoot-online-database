@@ -1,0 +1,13 @@
+name = "Dinamo Bucureşti"
+country = "ROU"
+level = 11
+reputation = 2
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "Arena Națională"
+capacity = 55634
+
+[coach]
+name = "Nuno Campos"
+country = "POR"

@@ -1,0 +1,13 @@
+name = "Wrexham"
+country = "ENG"
+level = 14
+reputation = 3
+colors = ["#F0F0F0", "#007040"]
+
+[stadium]
+name = "Racecourse Ground"
+capacity = 10771
+
+[coach]
+name = "Phil Parkinson"
+country = "ENG"

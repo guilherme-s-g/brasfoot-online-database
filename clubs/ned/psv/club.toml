@@ -1,0 +1,13 @@
+name = "PSV"
+country = "NED"
+level = 19
+reputation = 4
+colors = ["#F0F0F0", "#E01020"]
+
+[stadium]
+name = "Philips Stadion"
+capacity = 35000
+
+[coach]
+name = "Peter Bosz"
+country = "NED"

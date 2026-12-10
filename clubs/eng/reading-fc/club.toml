@@ -1,0 +1,13 @@
+name = "Reading FC"
+country = "ENG"
+level = 10
+reputation = 2
+colors = ["#F0F0F0", "#C00030"]
+
+[stadium]
+name = "Madejski Stadium"
+capacity = 24161
+
+[coach]
+name = "Leam Richardson"
+country = "ENG"

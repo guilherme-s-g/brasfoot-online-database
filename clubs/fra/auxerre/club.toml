@@ -1,0 +1,13 @@
+name = "Auxerre"
+country = "FRA"
+level = 15
+reputation = 3
+colors = ["#0040A0", "#F0F0F0"]
+
+[stadium]
+name = "Stade Abbé Deschamps"
+capacity = 17897
+
+[coach]
+name = "Will Still"
+country = "BEL"

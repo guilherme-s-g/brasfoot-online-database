@@ -1,0 +1,13 @@
+name = "SV Waldhof Mannheim"
+country = "GER"
+level = 9
+reputation = 2
+colors = ["#004090", "#F0F0F0"]
+
+[stadium]
+name = "Carl-Benz-Stadion"
+capacity = 24302
+
+[coach]
+name = "Rui Mota"
+country = "POR"

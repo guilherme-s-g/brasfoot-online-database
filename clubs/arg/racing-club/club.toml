@@ -1,0 +1,14 @@
+name = "Racing Club"
+country = "ARG"
+level = 16
+reputation = 3
+colors = ["#00A0E0", "#FFFFFF"]
+rivals = ["arg/independiente"]
+
+[stadium]
+name = "El Cilindro"
+capacity = 55880
+
+[coach]
+name = "Sebastián Romero"
+country = "ARG"

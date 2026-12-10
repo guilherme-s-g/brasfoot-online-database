@@ -1,0 +1,28 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Andrew Mills,GK,R,32,ENG,7,true,false,false,positioning,rushing-out
+Billy Crellin,GK,R,26,ENG,9,false,false,false,rushing-out,penalty-saving
+Zeno Ibsen Rossi,CB,R,26,ENG,7,true,false,false,tackling,pace
+Daniel Larmour,CB,R,24,NIR,9,true,false,false,heading,stamina
+Jarlath O'Rourke,CB,R,24,NIR,4,false,false,false,tackling,pace
+Ciaran Rogers-Duffy,CB,R,24,NIR,6,false,false,false,tackling,heading
+Marcus Kane,FB,L,31,NIR,9,true,false,false,marking,pace
+Ryan Cooney,MF,R,26,ENG,7,true,false,false,finishing,passing
+Josh Kelly,MF,R,24,NIR,6,true,false,false,playmaking,finishing
+Aaron McEneff,MF,R,31,IRL,5,true,false,false,tackling,marking
+Josh Daniels,MF,R,30,IRL,6,true,false,false,marking,passing
+Greg Sloggett,MF,R,30,IRL,7,false,false,false,passing,finishing
+Liam Burt,MF,R,27,SCO,6,false,false,false,passing,finishing
+Charlie Lindsay,MF,R,24,NIR,4,false,false,false,passing,finishing
+James Singleton,MF,R,24,NIR,4,false,false,false,playmaking,dribbling
+Jack Malone,MF,R,24,NIR,4,false,false,false,tackling,heading
+Jack Faloona,MF,R,24,NIR,4,false,false,false,tackling,marking
+James Douglas,MF,R,24,NIR,6,false,false,false,tackling,passing
+Ross Clarke,FW,R,24,NIR,5,true,false,false,finishing,heading
+Patrick Hoban,FW,R,35,IRL,5,true,false,false,finishing,dribbling
+Jordan Stewart,FW,L,31,NIR,2,true,false,false,finishing,passing
+Lekan Sule,FW,R,24,NIR,8,false,false,false,pace,finishing
+Ben Gallagher,FW,R,24,NIR,4,false,false,false,dribbling,passing
+Jordan Jenkins,FW,R,24,NIR,7,false,false,false,finishing,heading
+Cal Weatherup,FW,R,24,NIR,7,false,false,false,finishing,heading
+Casey Smyth,FW,R,24,NIR,8,false,false,false,finishing,passing
+Nathan Shaw,FW,R,26,ENG,5,false,false,false,heading,pace

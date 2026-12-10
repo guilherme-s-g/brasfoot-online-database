@@ -1,0 +1,13 @@
+name = "1. FSV Mainz 05"
+country = "GER"
+level = 18
+reputation = 4
+colors = ["#F0F0F0", "#C01010"]
+
+[stadium]
+name = "MEWA Arena"
+capacity = 33305
+
+[coach]
+name = "Urs Fischer"
+country = "SUI"

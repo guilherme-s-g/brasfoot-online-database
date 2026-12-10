@@ -1,0 +1,13 @@
+name = "Salford City"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Moor Lane"
+capacity = 5108
+
+[coach]
+name = "Peter Cklamovski"
+country = "AUS"

@@ -1,0 +1,13 @@
+name = "Botev Vratsa"
+country = "BUL"
+level = 10
+reputation = 2
+colors = ["#005020", "#FFFFFF"]
+
+[stadium]
+name = "Stadion Hristo Botev"
+capacity = 25000
+
+[coach]
+name = "Todor Simov"
+country = "BUL"

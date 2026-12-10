@@ -1,0 +1,13 @@
+name = "Club Brugge KV"
+country = "BEL"
+level = 16
+reputation = 3
+colors = ["#000000", "#F0F0F0"]
+
+[stadium]
+name = "Jan Breydel Stadium"
+capacity = 29042
+
+[coach]
+name = "Ivan Leko"
+country = "BEL"

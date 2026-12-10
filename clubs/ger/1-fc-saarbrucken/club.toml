@@ -1,0 +1,13 @@
+name = "1. FC Saarbrücken"
+country = "GER"
+level = 10
+reputation = 2
+colors = ["#101010", "#F0E000"]
+
+[stadium]
+name = "Ludwigsparkstadion"
+capacity = 16003
+
+[coach]
+name = "Argirios Giannikis"
+country = "GER"

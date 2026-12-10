@@ -1,0 +1,13 @@
+name = "FC Cajamarca"
+country = "PER"
+level = 9
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Héroes de San Ramón"
+capacity = 10485
+
+[coach]
+name = "Celso Ayala"
+country = "PAR"

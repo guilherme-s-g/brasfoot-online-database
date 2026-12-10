@@ -1,0 +1,13 @@
+name = "Iwaki FC"
+country = "JPN"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Hawaiians Stadium Iwaki"
+capacity = 5066
+
+[coach]
+name = "Kazuaki Tasaka"
+country = "JPN"

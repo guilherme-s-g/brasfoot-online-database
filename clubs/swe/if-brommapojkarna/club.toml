@@ -1,0 +1,13 @@
+name = "IF Brommapojkarna"
+country = "SWE"
+level = 9
+reputation = 2
+colors = ["#000000", "#E02010"]
+
+[stadium]
+name = "Grimsta IP"
+capacity = 5000
+
+[coach]
+name = "Ulf Kristiansson"
+country = "SWE"

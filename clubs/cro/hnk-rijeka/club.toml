@@ -1,0 +1,13 @@
+name = "HNK Rijeka"
+country = "CRO"
+level = 16
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Rujevica"
+capacity = 8191
+
+[coach]
+name = "Matjaž Kek"
+country = "SVN"

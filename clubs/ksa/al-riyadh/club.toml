@@ -1,0 +1,13 @@
+name = "Al Riyadh"
+country = "KSA"
+level = 12
+reputation = 2
+colors = ["#102020", "#F02010"]
+
+[stadium]
+name = "SHG Arena"
+capacity = 13537
+
+[coach]
+name = "Maurício Dulac"
+country = "BRA"

@@ -1,0 +1,13 @@
+name = "CSKA Moscow"
+country = "RUS"
+level = 19
+reputation = 4
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "VEB Arena"
+capacity = 30457
+
+[coach]
+name = "Dmitry Igdisamov"
+country = "RUS"

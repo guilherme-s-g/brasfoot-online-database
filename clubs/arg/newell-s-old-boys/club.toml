@@ -1,0 +1,13 @@
+name = "Newell's Old Boys"
+country = "ARG"
+level = 14
+reputation = 3
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Marcelo Bielsa"
+capacity = 38095
+
+[coach]
+name = "Frank Kudelka"
+country = "ARG"

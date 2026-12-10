@@ -1,0 +1,13 @@
+name = "TSG 1899 Hoffenheim"
+country = "GER"
+level = 17
+reputation = 3
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "PreZero Arena"
+capacity = 30150
+
+[coach]
+name = "Christian Ilzer"
+country = "AUT"

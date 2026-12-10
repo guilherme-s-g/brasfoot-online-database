@@ -1,0 +1,13 @@
+name = "Swansea City"
+country = "ENG"
+level = 14
+reputation = 3
+colors = ["#000000", "#FFFFFF"]
+
+[stadium]
+name = "Swansea.com Stadium"
+capacity = 21088
+
+[coach]
+name = "Freyr Alexandersson"
+country = "ISL"

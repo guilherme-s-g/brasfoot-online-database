@@ -1,0 +1,13 @@
+name = "Hatta Club"
+country = "UAE"
+level = 6
+reputation = 1
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Hamdan Bin Rashid Stadium"
+capacity = 5141
+
+[coach]
+name = "Waleed Obaid"
+country = "UAE"

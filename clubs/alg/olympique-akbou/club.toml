@@ -1,0 +1,13 @@
+name = "Olympique Akbou"
+country = "ALG"
+level = 10
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Martyrs Stadium"
+capacity = 11500
+
+[coach]
+name = "Abdelkader Amrani"
+country = "ALG"

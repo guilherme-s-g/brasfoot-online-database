@@ -1,0 +1,25 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Yakoub Suleiman Ali,GK,R,24,TAN,7,true,false,false,positioning,rushing-out
+Hussein Abel,GK,R,24,TAN,3,false,false,false,reflexes,positioning
+Djibrilla Kassali,GK,R,24,NIG,3,false,false,false,positioning,penalty-saving
+Nickson Kibabage,CB,R,26,TAN,4,true,false,false,heading,stamina
+Vedastus Masinde,CB,R,24,TAN,5,true,false,false,tackling,heading
+Antony Mligo,CB,R,24,TAN,6,false,false,false,tackling,marking
+Abdulrazack Hamza,CB,R,24,TAN,7,false,false,false,heading,stamina
+David Kameta,CB,R,24,TAN,3,false,false,false,tackling,finishing
+Rushine De Reuck,CB,R,30,RSA,8,false,false,false,tackling,pace
+Shomari Kapombe,FB,L,34,TAN,1,true,false,false,marking,passing
+Nathaniel Chilambo,FB,R,24,TAN,8,true,false,false,tackling,marking
+Wilson Nangu,FB,R,24,TAN,3,false,false,false,tackling,pace
+Ladaki Chasambi,FB,R,24,TAN,9,false,false,false,tackling,heading
+Morice Abraham,MF,R,23,TAN,8,true,false,false,playmaking,pace
+Yusuph Kagoma,MF,R,24,TAN,6,true,false,false,marking,pace
+Hussein Semfuko,MF,R,24,TAN,5,true,false,false,playmaking,passing
+Keletso Makgalwa,MF,R,29,RSA,7,true,false,false,tackling,finishing
+Ibraheem Jabaar,MF,R,24,TAN,3,false,false,false,playmaking,passing
+Kelvin Nashon,MF,R,24,TAN,7,false,false,false,passing,pace
+Inno Loemba,FW,R,24,CGO,7,true,false,false,finishing,passing
+Mohammed Bajaber,FW,R,23,KEN,8,true,false,false,pace,dribbling
+Clatous Chama,FW,R,35,ZAM,4,false,false,false,finishing,heading
+Libasse Gueye,FW,R,24,SEN,4,false,false,false,finishing,dribbling
+Elie Mpanzu,FW,R,24,TAN,4,false,false,false,dribbling,passing

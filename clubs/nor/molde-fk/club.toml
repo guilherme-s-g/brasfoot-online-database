@@ -1,0 +1,13 @@
+name = "Molde FK"
+country = "NOR"
+level = 13
+reputation = 3
+colors = ["#1060C0", "#F0F0F0"]
+
+[stadium]
+name = "Aker Stadion"
+capacity = 11249
+
+[coach]
+name = "Sindre Tjelmeland"
+country = "NOR"

@@ -1,0 +1,13 @@
+name = "Portsmouth"
+country = "ENG"
+level = 13
+reputation = 3
+colors = ["#001080", "#E0E0F0"]
+
+[stadium]
+name = "Fratton Park"
+capacity = 20867
+
+[coach]
+name = "John Mousinho"
+country = "ENG"

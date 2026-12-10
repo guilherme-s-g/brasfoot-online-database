@@ -1,0 +1,13 @@
+name = "SD Aucas"
+country = "ECU"
+level = 12
+reputation = 2
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Cooprogreso Gonzalo Pozo Ripalda"
+capacity = 21689
+
+[coach]
+name = "Norberto Araujo"
+country = "ECU"

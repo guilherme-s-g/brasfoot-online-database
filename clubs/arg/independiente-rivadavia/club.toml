@@ -1,0 +1,13 @@
+name = "Independiente Rivadavia"
+country = "ARG"
+level = 12
+reputation = 2
+colors = ["#201070", "#F0F0F0"]
+
+[stadium]
+name = "Bautista Gargantini"
+capacity = 24000
+
+[coach]
+name = "Alfredo Berti"
+country = "ARG"

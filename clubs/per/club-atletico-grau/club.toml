@@ -1,0 +1,13 @@
+name = "Club Atlético Grau"
+country = "PER"
+level = 10
+reputation = 2
+colors = ["#D00000", "#F0F040"]
+
+[stadium]
+name = "Estadio Miguel Grau"
+capacity = 25500
+
+[coach]
+name = "Gerardo Ameli"
+country = "ARG"

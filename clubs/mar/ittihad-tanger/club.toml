@@ -1,0 +1,13 @@
+name = "Ittihad Tanger"
+country = "MAR"
+level = 11
+reputation = 2
+colors = ["#D0D0D0", "#000000"]
+
+[stadium]
+name = "Grand Stadium"
+capacity = 75000
+
+[coach]
+name = "Abdelhak Benchikha"
+country = "ALG"

@@ -1,0 +1,13 @@
+name = "Antalyaspor"
+country = "TUR"
+level = 12
+reputation = 3
+colors = ["#ffffff", "#000000"]
+
+[stadium]
+name = "Antalya Stadium"
+capacity = 29307
+
+[coach]
+name = "Osman Özköylü"
+country = "TUR"

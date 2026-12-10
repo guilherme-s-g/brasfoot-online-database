@@ -1,0 +1,13 @@
+name = "Mantova"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#F03030"]
+
+[stadium]
+name = "Stadio Danilo Martelli"
+capacity = 14884
+
+[coach]
+name = "Francesco Modesto"
+country = "ITA"

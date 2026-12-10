@@ -1,0 +1,13 @@
+name = "Piast Gliwice"
+country = "POL"
+level = 10
+reputation = 2
+colors = ["#C0C0C0", "#000000"]
+
+[stadium]
+name = "Piotr Wieczorek Stadium"
+capacity = 10037
+
+[coach]
+name = "Daniel Myśliwiec"
+country = "POL"

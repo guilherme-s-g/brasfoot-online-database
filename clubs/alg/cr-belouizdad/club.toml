@@ -1,0 +1,13 @@
+name = "CR Belouizdad"
+country = "ALG"
+level = 12
+reputation = 2
+colors = ["#F0F0F0", "#D00010"]
+
+[stadium]
+name = "Nelson Mandela Stadium"
+capacity = 40000
+
+[coach]
+name = "Nabil Maâloul"
+country = "TUN"

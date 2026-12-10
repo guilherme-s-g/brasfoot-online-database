@@ -1,0 +1,13 @@
+name = "Südtirol"
+country = "ITA"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#B00010"]
+
+[stadium]
+name = "Stadio Marco Druso"
+capacity = 5539
+
+[coach]
+name = "Davide Possanzini"
+country = "ITA"

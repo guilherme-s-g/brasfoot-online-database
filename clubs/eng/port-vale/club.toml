@@ -1,0 +1,13 @@
+name = "Port Vale"
+country = "ENG"
+level = 8
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Vale Park"
+capacity = 16800
+
+[coach]
+name = "Jon Brady"
+country = "AUS"

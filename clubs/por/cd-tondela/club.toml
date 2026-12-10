@@ -1,0 +1,13 @@
+name = "CD Tondela"
+country = "POR"
+level = 11
+reputation = 2
+colors = ["#F0F0F0", "#000000"]
+
+[stadium]
+name = "Estádio João Cardoso"
+capacity = 5000
+
+[coach]
+name = "Ricardo Costa"
+country = "POR"

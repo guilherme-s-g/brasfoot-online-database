@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Matej Kovar,GK,R,26,CZE,6,true,false,false,positioning,rushing-out
+Lutsharel Geertruida,CB,R,26,NED,6,false,false,false,tackling,heading
+Armando Obispo,CB,L,27,CUW,7,true,false,false,passing,heading
+Ryan Flamingo,CB,R,24,NED,8,true,false,false,tackling,stamina
+Adamo Nagalo,CB,R,24,BFA,8,false,false,false,tackling,stamina
+Mauro Júnior,FB,L,27,BRA,6,true,false,false,stamina,pace
+Sergino Dest,FB,R,26,USA,7,true,false,false,pace,dribbling
+Kiliann Sildillia,FB,R,24,FRA,5,false,false,false,tackling,heading
+Ivan Perisic,MF,R,37,CRO,6,true,false,false,crossing,passing
+Paul Wanner,MF,L,21,AUT,6,true,false,false,passing,dribbling
+Filip Kostic,MF,L,34,SRB,8,false,false,false,crossing,pace
+Guus Til,MF,R,29,NED,2,true,false,false,pace,heading
+Sven Mijnans,MF,L,26,NED,6,false,false,false,stamina,playmaking
+Jerdy Schouten,MF,R,29,NED,6,true,false,false,marking,passing
+Kodai Sano,MF,L,23,JPN,4,false,false,false,stamina,passing
+Ruben Van Bommel,FW,L,22,NED,9,false,false,false,pace,dribbling
+Ricardo Pepi,FW,R,23,USA,6,true,false,false,finishing,stamina
+Sami Ouaissa,FW,L,22,NED,5,false,false,false,stamina,pace
+Alassane Plea,FW,R,33,FRA,6,false,false,false,playmaking,dribbling
+Dennis Man,FW,L,28,ROU,5,true,false,false,pace,dribbling
+Sam Lammers,FW,L,29,NED,6,false,false,false,dribbling,stamina

@@ -1,0 +1,22 @@
+name,position,side,age,country,potential,starter,star,world_class,trait1,trait2
+Simone Moschin,GK,R,31,ITA,6,true,false,false,penalty-saving,reflexes
+Artiom Šankin,GK,R,24,LTU,4,false,false,false,positioning,penalty-saving
+Kajus Andraikėnas,GK,R,24,LTU,6,false,false,false,positioning,reflexes
+Dmytro Bondar,CB,R,24,UKR,9,true,false,false,tackling,pace
+Vukašin Bulatović,CB,R,24,USA,4,true,false,false,tackling,heading
+Milanas Rutkovskis,CB,R,24,LTU,5,false,false,false,tackling,heading
+Vasilije Radenović,FB,L,32,MNE,5,true,false,false,tackling,pace
+Daumantas Lipinskas,FB,R,24,LTU,9,true,false,false,tackling,marking
+Petro Harapko,FB,R,24,LTU,5,false,false,false,tackling,heading
+Matas Latvys,FB,R,24,LTU,4,false,false,false,heading,stamina
+Armandas Šveistrys,MF,R,24,LTU,3,true,false,false,finishing,passing
+Simas Civilka,MF,R,24,LTU,6,true,false,false,passing,pace
+Arvydas Novikovas,MF,R,36,LTU,6,true,false,false,playmaking,passing
+Jonas Usavičius,MF,R,24,LTU,7,true,false,false,playmaking,passing
+Leif Estevez,MF,R,24,GER,5,false,false,false,marking,stamina
+Deimantas Rimpa,MF,L,21,LTU,2,false,false,false,marking,passing
+Dominykas Gelombickas,MF,R,24,LTU,4,false,false,false,tackling,pace
+Vakaris Gurkšnys,MF,R,24,LTU,4,false,false,false,finishing,passing
+Tautvydas Alekna,FW,R,24,LTU,4,true,false,false,dribbling,finishing
+Ernestas Zdanovič,FW,R,24,LTU,8,true,false,false,finishing,heading
+Michael Kedman,FW,R,30,TRI,3,false,false,false,finishing,passing

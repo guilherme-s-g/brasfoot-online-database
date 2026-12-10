@@ -1,0 +1,13 @@
+name = "AD Ceuta FC"
+country = "ESP"
+level = 10
+reputation = 2
+colors = ["#D00000", "#F0F0F0"]
+
+[stadium]
+name = "Estadio Alfonso Murube"
+capacity = 6500
+
+[coach]
+name = "Sergio Lobera"
+country = "ESP"
